@@ -17,7 +17,7 @@ Requisitos da Universidade de Brasília (UnB) 2017.2.
 | Vitor Falcão       | vitorfhcosta@gmail.com | [@vitorfhc](https://github.com/vitorfhc) | 
 
 
-#RichPicture
+# RichPicture
 
 <p align="justify">
 Trata-se de uma modelagem cuja a notação permite analisar problemas e expressar ideias. 
