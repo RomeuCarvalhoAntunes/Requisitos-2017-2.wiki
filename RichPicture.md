@@ -12,3 +12,10 @@ Este RichPicture tem como o objetivo representar o processo de encaminhamento de
 tipo de fluxo existem o desenvolvedor Indie e as grandes corporações, ambos retratados neste esquema.
 </p>
 [[https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Desenvolvedor_1.2.jpg]]
+
+## RichPicture Fluxo de Usuário
+<p align="justify">
+Este RichPicture tem como o objetivo representar o processo e as possibilidades disponíveis para o 
+usuário em um nível superficial.
+</p>
+[[https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Cliente_1.3.jpg]]

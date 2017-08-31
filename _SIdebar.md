@@ -3,5 +3,5 @@
 
 ### [RichPicture](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/RichPicture)
 
-### Argumentação
+### [Argumentação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Argumentacao)
 
