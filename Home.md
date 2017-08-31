@@ -10,7 +10,7 @@ Requisitos da Universidade de Brasília (UnB) 2017.2.
 
 | Nome                  | E-mail                     | Github              |
 |-----------------------|----------------------------|---------------------|
-| Arthur Assis     |   | [@arthur0496](https://github.com/arthur0496)     |
+| Arthur Assis     | arthur120496@gmail.com | [@arthur0496](https://github.com/arthur0496)     |
 | Lucas Malta       | lucas50xd@hotmail.com | [@lucasssm](https://github.com/lucasssm) |
 | Romeu Carvalho        | romeucarvalho2009@hotmail.com | [@RomeuCarvalhoAntunes](https://github.com/RomeuCarvalhoAntunes)  |
 | Victor Moura         | victor_cmoura@hotmail.com | [@victorcmoura](https://github.com/victorcmoura)  |
