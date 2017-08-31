@@ -28,3 +28,12 @@ entre processos e atores, e de potenciais problemas e conflitos. Para desenhar, 
 começar com um problema central, bem no centro de uma página em branco, e acrescentar 
 tópicos relacionados no entorno dessa problemática.
 </p>
+
+# Argumentação 
+<p align="justify">
+Segundo Rahwan (2005), a argumentação pode ser vista como uma interação social baseada em
+princípios. Ela é composta de argumentos incompatíveis e almeja chegar a uma conclusão 
+consistente e racional. Uma das principais metas da argumentação é a resolução de pontos
+de vistas controversos. Estes pontos de vistas devem ser justificáveis ou refutáveis, 
+dependendo da informação disponibilizada.
+</p>
