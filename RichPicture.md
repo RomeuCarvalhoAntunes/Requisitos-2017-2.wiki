@@ -11,4 +11,4 @@ um pouco do contexto em que está inserida
 Este RichPicture tem como o objetivo representar o processo de encaminhamento de um jogo à Steam, neste 
 tipo de fluxo existem o desenvolvedor Indie e as grandes corporações, ambos retratados neste esquema.
 </p>
-[[https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Desenvolvedor_1.2.jpg]]
+[[https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Desenvolvedor_1.2.jpeg]]
