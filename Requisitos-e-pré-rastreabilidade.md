@@ -1,9 +1,11 @@
+
 # Requisitos e pré rastreabilidade
-
+<p align="justify">
 Baseado no planejamento para os dias [30 de agosto a 4 de setembro](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/30-de-agosto-a-4-de-setembro), realizou-se um processo inicial de elicitação dos requisitos da Steam.
-
+</p>
 ## Requisitos
 ### Requisitos de Usuário
+<p align="justify">
 Baseado na observação participativa e no questionário, tentamos buscar informações sobre as funcionalidades disponíveis para o usuário e como se dá o processo de se adquirir um jogo. Em relação ao processo de compra de um jogo, temos:
 #### Requisitos de compra
 - O sistema deve fornecer registro de conta para os usuários e, através dessa conta, permitir a compra de jogos.  
@@ -25,10 +27,10 @@ Baseado na observação participativa e no questionário, tentamos buscar inform
 
 - O sistema deve fornecer acesso a jogos gratuitos.  
 [Jogos gratuitos fazem parte da lista dos jogos mais jogados na Steam](http://store.steampowered.com/stats/)
-
+</p>
 
 #### Requisitos sociais
-
+<p align="justify">
 - O sistema deve fornecer plataforma social integrada aos jogos.  
 [Artigo oficial da Steam informando sobre o seu serviço de comunidade](https://support.steampowered.com/kb_article.php?ref=8882-bmxl-0801)
 
@@ -40,11 +42,15 @@ Baseado na observação participativa e no questionário, tentamos buscar inform
 
 - O sistema deve fornecer a possibilidade do usuário compartilhar a sua biblioteca de jogos com outros usuários.  
 [Artigo oficial da Steam informando sobre o compartilhamento de biblioteca](https://support.steampowered.com/kb_article.php?ref=3784-QLBM-5731)
+</p>
 
 ### Requisitos de Desenvolvedor de Jogos
+<p align="justify">
 Baseado na observação participativa, pudemos obter poucas informações oficiais comparado ao material obtido no caso do papel de jogador. Acreditamos que, por conta da falta de produto e orçamento, não pudemos avançar a simulação de uso como acreditávamos que seria possível. Entretanto, por meio de artigos oficiais, obtivemos como resultado alguns requisitos:
+</p>
 
 #### Requisitos técnicos
+<p align="justify">
 - O sistema deve possuir plataforma de envio de jogos com procedimentos e regras definidos antes do envio.  
 [Página oficial do Steam Direct (Plataforma para publicação de jogos na Steam)](https://partner.steamgames.com/steamdirect)
 
@@ -53,9 +59,10 @@ Baseado na observação participativa, pudemos obter poucas informações oficia
 
 - O sistema deve fornecer API para integração dos serviços da Steam com os jogos fornecidos.  
 [Documentação da API fornecida pela Steam](https://partner.steamgames.com/doc/sdk/api)
+</p>
 
 #### Requisitos de marketing
-
+<p align="justify">
 - O sistema deve fornecer espaço para os desenvolvedores responderem às análises feitas por jogadores.  
 [Página oficial que informa, aos desenvolvedores, quais as vantagens do sistema de avaliação](http://store.steampowered.com/reviews/)
 
@@ -76,10 +83,13 @@ Por fim, no caso dos desenvolvedores da aplicação, buscamos procurar informaç
 
 - O sistema deve fornecer mecanismo adicional de segurança para seus usuários.  
 [Página oficial informando sobre o sistema de segurança adicional implementado na Steam](https://support.steampowered.com/kb_article.php?ref=4020-ALZM-5519)
+</p>
 
 ## Análise crítica dos resultados
+<p align="justify">
 Levando em consideração o [planejamento](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/30-de-agosto-a-4-de-setembro), podemos afirmar que a técnica do questionário foi subutilizada. Acredita-se que, pelo foco das perguntas realizadas, obtivemos mais opiniões dos usuários sobre possíveis features, que não fazem parte do foco atual, do que informações que nos guiassem na elicitação de requisitos já existentes. Os resultados, obviamente, poderão ser utilizados futuramente caso haja análise das funcionalidades abordadas e, por isso, serão armazenados e disponibilizados na wiki.
 
 Felizmente, a observação participativa nos possibilitou ter contato com os fluxos realizados pelos usuários e desenvolvedores de jogos. As informações obtidas possuem alta relação com os requisitos elicitados, já que quase todos foram fruto da aplicação dessa técnica.
 
 Como aprendizado, temos identificada a necessidade da aplicação da técnica de entrevista com algum desenvolvedor que já realizou o fluxo de envio de jogo na Steam. A necessidade de se ter uma empresa para enviar o jogo limitou a técnica aplicada já que não pudemos avançar de forma significativa na análise de etapas de envio. Acredita-se que uma entrevista com um desenvolvedor será útil para identificar a parte do fluxo na qual tivemos acesso limitado. Além disso, podemos apontar que as perguntas realizadas no questionário não foram de grande utilidade para o foco dessa etapa inicial. O procedimento correto seria realizar peguntas mais focadas em features já existentes na Steam para se obter informações sobre o que já existe.
+</p>
