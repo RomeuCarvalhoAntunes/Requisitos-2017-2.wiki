@@ -19,4 +19,5 @@ O questionário que será aplicado encontra-se no [repositório oficial do proje
 ### Priorização
 #### MoSCoW
 Para definirmos a prioridade de cada um dos requisitos, utilizaremos a técnica do MoSCoW, que se baseia em algumas peguntas:
+
 ![](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmlAAAAJGM2YmFhNmRiLWUzODctNDliMy04ODQ4LTBmNTI2MzE5NDA3OQ.jpg)
