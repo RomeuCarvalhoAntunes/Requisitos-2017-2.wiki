@@ -21,3 +21,9 @@ O questionário que será aplicado encontra-se no [repositório oficial do proje
 Para definirmos a prioridade de cada um dos requisitos, utilizaremos a técnica do MoSCoW, que se baseia em algumas peguntas:
 
 ![](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmlAAAAJGM2YmFhNmRiLWUzODctNDliMy04ODQ4LTBmNTI2MzE5NDA3OQ.jpg)
+
+Como mostrado na imagem acima, as perguntas são realizadas em relação aos requisitos e, dependendo da pergunta mais adequada, é definido o nível de prioridade. Exemplo:
+
+- O sistema deve possuir plataforma de pagamento online para o usuário.
+
+Temos aqui um "Must have", já que estamos tratando sobre uma plataforma de e-commerce. Portanto temos um requisito de alta prioridade.
