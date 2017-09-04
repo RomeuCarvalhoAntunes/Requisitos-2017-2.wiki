@@ -17,4 +17,4 @@ Esta argumentação visa esclarecer se o governo deverá ou não ganhar um RichP
 <p align="justify">
 Esta argumentação visa esclarecer se os desenvolvedores *Indie* e as grandes corporações devem ou não estar separados no RichPicture.
 </p>
-[[https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Argumentacao/argumentacaoSepararDesenvolvedores_1.2.png]]
+[[https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Argumentacao/argumentacaoSepararDesenvolvedores_1.3.png]]
