@@ -6,13 +6,13 @@ Baseado no planejamento para os dias [30 de agosto a 4 de setembro](https://gith
 ### Requisitos de Usuário
 Baseado na observação participativa e no questionário, tentamos buscar informações sobre as funcionalidades disponíveis para o usuário e como se dá o processo de se adquirir um jogo. Em relação ao processo de compra de um jogo, temos:
 #### Requisitos de compra
-- O sistema deve fornecer registro de conta para os usuários e, através dessa conta, permitir a compra de jogos.(Must Have)  
+- O sistema deve fornecer registro de conta para os usuários e, através dessa conta, permitir a compra de jogos.  
 [Campos de criação de conta](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-53-45.png?raw=true)
 
-- O sistema deve oferecer possibilidade de pagamento online.(Should have)  
+- O sistema deve oferecer possibilidade de pagamento online.  
 [Formas de pagamento oferecidas pela Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-57-02.png?raw=true)
 
-- O sistema deve permitir que usuários enviem presentes para outros usuários.(Could Have)  
+- O sistema deve permitir que usuários enviem presentes para outros usuários.  
 [Artigo oficial da Steam informando sobre o envio de presentes](https://support.steampowered.com/kb_article.php?ref=6262-QXCN-0755)
 
 - O sistema deve fornecer, periodicamente, acesso gratuito e limitado a jogos pagos.  
