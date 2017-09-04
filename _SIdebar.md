@@ -9,3 +9,6 @@
 
 ### [Requisitos e pre rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-e-pr%C3%A9-rastreabilidade)
 
+## Planejamento
+
+### [30 de agosto a 4 de setembro](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/30-de-agosto-a-4-de-setembro)
