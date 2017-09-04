@@ -76,3 +76,10 @@ Por fim, no caso dos desenvolvedores da aplicação, buscamos procurar informaç
 
 - O sistema deve fornecer mecanismo adicional de segurança para seus usuários.  
 [Página oficial informando sobre o sistema de segurança adicional implementado na Steam](https://support.steampowered.com/kb_article.php?ref=4020-ALZM-5519)
+
+## Análise crítica dos resultados
+Levando em consideração o [planejamento](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/30-de-agosto-a-4-de-setembro), podemos afirmar que a técnica do questionário foi subutilizada. Acredita-se que, pelo foco das perguntas realizadas, obtivemos mais opiniões dos usuários sobre possíveis features, que não fazem parte do foco atual, do que informações que nos guiassem na elicitação de requisitos já existentes. Os resultados, obviamente, poderão ser utilizados futuramente caso haja análise das funcionalidades abordadas e, por isso, serão armazenados e disponibilizados na wiki.
+
+Felizmente, a observação participativa nos possibilitou ter contato com os fluxos realizados pelos usuários e desenvolvedores de jogos. As informações obtidas possuem alta relação com os requisitos elicitados, já que quase todos foram fruto da aplicação dessa técnica.
+
+Como aprendizado, temos identificada a necessidade da aplicação da técnica de entrevista com algum desenvolvedor que já realizou o fluxo de envio de jogo na Steam. A necessidade de se ter uma empresa para enviar o jogo limitou a técnica aplicada já que não pudemos avançar de forma significativa na análise de etapas de envio. Acredita-se que uma entrevista com um desenvolvedor será útil para identificar a parte do fluxo na qual tivemos acesso limitado. Além disso, podemos apontar que as perguntas realizadas no questionário não foram de grande utilidade para o foco dessa etapa inicial. O procedimento correto seria realizar peguntas mais focadas em features já existentes na Steam para se obter informações sobre o que já existe.
