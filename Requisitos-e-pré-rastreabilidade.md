@@ -10,10 +10,8 @@ Baseado na observação participativa e no questionário, tentamos buscar inform
 </p> 
 
 #### Requisitos de compra
-<p align="justify">
-- O sistema deve fornecer registro de conta para os usuários e, através dessa conta, permitir a compra de jogos.  
-<a href= "https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-53-45.png?raw=true"> Campos de criação de conta </a>
-</p> 
+
+- O sistema deve fornecer registro de conta para os usuários e, através dessa conta, permitir a compra de jogos.  [Campos de criação de conta](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-53-45.png?raw=true) 
 
 - O sistema deve oferecer possibilidade de pagamento online.  
 [Formas de pagamento oferecidas pela Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-57-02.png?raw=true)
@@ -34,7 +32,7 @@ Baseado na observação participativa e no questionário, tentamos buscar inform
 
 
 #### Requisitos sociais
-<p align="justify">
+
 - O sistema deve fornecer plataforma social integrada aos jogos.  
 [Artigo oficial da Steam informando sobre o seu serviço de comunidade](https://support.steampowered.com/kb_article.php?ref=8882-bmxl-0801)
 
@@ -46,7 +44,7 @@ Baseado na observação participativa e no questionário, tentamos buscar inform
 
 - O sistema deve fornecer a possibilidade do usuário compartilhar a sua biblioteca de jogos com outros usuários.  
 [Artigo oficial da Steam informando sobre o compartilhamento de biblioteca](https://support.steampowered.com/kb_article.php?ref=3784-QLBM-5731)
-</p>
+
 
 ### Requisitos de Desenvolvedor de Jogos
 <p align="justify">
