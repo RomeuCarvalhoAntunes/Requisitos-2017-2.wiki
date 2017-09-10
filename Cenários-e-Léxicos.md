@@ -48,3 +48,17 @@ Cenários de usuário:
 | Episódios 	| Usuário acessa a Steam <br> Usuário busca e acessa página do jogo que deseja ter <br> Usuário clica no botão para adicionar à lista de desejos <br> Jogo é adicionado a sua lista de desejos |
 | Restrição 	| Conexão à internet Usuário ter e-mail Site da Steam estar online                                                                                                                                                                                     	|
 | Exceção   	| Queda/Falta de conexão por parte do Usuário e da Steam <br>
+<br/>
+
+Cenários de desenvolvedor:
+
+| Título    	| Submeter jogo à Steam                                                                                                                                                                                                         	|
+|-----------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Objetivo  	| Submeter jogo para que seja vendido na Steam                                                                                                                                                                                                                                 	|
+| Contexto  	| Local - Qualquer local <br> Tempo - A qualquer horário <br> Pré condição - Computador/Celular/Tablet com Internet, possuir direitos de um jogo que nao foi submetido à Steam                                                                                                                                              	|
+| Atores    	| Desenvolvedor                                                                                                                                                                                                                                              	|
+| Recursos  	| Acesso à internet, jogo que sera submetido                                                                                                                                                                                                                                    	|
+| Episódios 	| Desenvolvedor acessa a Steam <br> Desenvolvedor acessa o Steamworks <br> Desenvolvedor clica no botão para cadastrar-se como Desenvolvedor ou distribuidora de jogos <br> Desenvolvedor preenche formulário com dados da empresa que desenvolveu o jogo <br> Desenvolvedor assina o contrato de confidencialidade e o acordo de distribuição do Steam <br> Desenvolvedor paga a taxa de submissão <br> Desenvolvedor preenche dados de pagamento e tributários <br> Desenvolvedor cria a página do jogo  |
+| Restrição 	| Conexão à internet, o Jogo                                                                                                                                          	|
+| Exceção   	| Queda/Falta de conexão por parte do Desenvolvedor e da Steam, jogo não estar de acordo com os Regulamentos e diretrizes da Steam <br>
+<br/>
