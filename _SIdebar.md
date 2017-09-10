@@ -5,6 +5,8 @@
 
 ### [Argumentação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Argumentacao)
 
+### [Cenários e Léxicos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios-e-L%C3%A9xicos)
+
 ## Documentos
 
 ### [Requisitos e pre rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-e-pr%C3%A9-rastreabilidade)
@@ -12,3 +14,4 @@
 ## Planejamento
 
 ### [30 de agosto a 4 de setembro](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/30-de-agosto-a-4-de-setembro)
+
