@@ -38,3 +38,13 @@ Cenários de usuário:
 | Exceção   	| Queda/Falta de conexão por parte do Usuário e da Steam <br>
 
 <br/>
+
+| Título    	| Adicionar um jogo da Steam à Lista de Desejos                                                                                                                                                                                                          	|
+|-----------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Objetivo  	| Adicionar um jogo à lista de desejos                                                                                                                                                                                                                                 	|
+| Contexto  	| Local - Qualquer local <br> Tempo - A qualquer horário <br> Pré condição - Computador/Celular/Tablet com Internet, não possuir o jogo que deseja adicionar e ele não estar já na lista de desejos do usuário                                                                                                                                              	|
+| Atores    	| Usuário                                                                                                                                                                                                                                              	|
+| Recursos  	| Acesso à internet                                                                                                                                                                                                                                    	|
+| Episódios 	| Usuário acessa a Steam <br> Usuário busca e acessa página do jogo que deseja ter <br> Usuário clica no botão para adicionar à lista de desejos <br> Jogo é adicionado a sua lista de desejos |
+| Restrição 	| Conexão à internet Usuário ter e-mail Site da Steam estar online                                                                                                                                                                                     	|
+| Exceção   	| Queda/Falta de conexão por parte do Usuário e da Steam <br>
