@@ -3,20 +3,7 @@ Inicialmente, para nosso projeto, foram levantados 10 cenários que consideramos
 
 
 
-## Cenários de usuário:
-
-
-| Título | Cadastrar-se na Steam |
-| -------- | ----------------------------------------------------------------------------- | 
-| Objetivo  | Criar uma conta na Steam |
-| Contexto |  Local - Qualquer local <br/> Tempo - A qualquer horário <br/> Pré condição - Computador/Celular/Tablet | 
-| Atores | Usuário |
-| Recursos | Acesso à internet | 
-| Episódios | <p align="justify"> Usuário se conecta a internet <br/> Usuário acessa o site da Steam <br/> Usuário clica em "iniciar sessão" no canto superior direito da tela <br/> Usuário clica em "Cadastrar-se" <br/> Usuário preenche os campos de maneira correta <br/> Usuário aceita os termos de contrato <br/> Usuário clica em "Criar Conta" <br/>Usuário confirma o cadastro <br/> Usuário confirma o email em seu email pessoal.</p> |
-| Restrições | Conexão à internet |
-| Exceção | Queda/Falta de conexão com a internet, preenchimento inválido dos campos |  
-<br/>
-
+## Cenários de usuário
 
 | Título    	| Ter acesso à biblioteca de jogos da Steam |                                                                                                           
 | -------- | ----------------------------------------------------------------------------- |
