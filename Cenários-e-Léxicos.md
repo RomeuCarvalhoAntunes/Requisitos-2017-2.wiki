@@ -37,6 +37,7 @@ Inicialmente, para nosso projeto, foram levantados 10 cenários que consideramos
 | Episódios | Usuário liga o computador <br/> Usuário inicia o aplicativo da Steam <br/> Usuário entra com uma conta criada previamente no aplicativo <br/> Usuário navega pelas barras do menu até a opção "Biblioteca" <br/> Usuário clica na opção expandida do menu "Jogos" <br/> Usuário seleciona o jogo em sua lista de jogos <br/> Usuário clica em Jogar | 
 | Restrições | Usuário sem conta da Steam | 
 | Exceções | Usuário sem jogos em sua biblioteca | 
+<br/>
 
 
 | Título    	| Avaliar um jogo na Steam |
