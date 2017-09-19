@@ -1,24 +1,29 @@
 ## Avaliar um jogo da Steam
 
-**Descrição:** tchatchatcha
+**Descrição:** Permite que o usuário faça sua avaliação quanto a um jogo comprado.
 
-**Ator:** tu madre
+**Ator:** Usuário
 
 **Pré-condições:**
 
-* essa
-* aquela
+* Usuário com _login_ efetuado
+* Conexão estável com a internet
+* Usuário deve possuir o jogo que deseja avaliar
 
 **Pós-condições:** 
 
-* obvio que mais uma
+* Avaliação do usuário enviada para a página de jogo e/ou desenvolvedores
 
 **Fluxo principal:**
 
-    1. faz isso
-    2. faz aquilo
+    1. Usuário acessa página do jogo que deseja avaliar
+    2. É selecionado um botão para efetuar avaliação
+    3. O usuário escolhe entre as opções: gostei ou não gostei
+    4. Ele opcionalmente escreve uma mensagem explicando seu ponto de vista
+    5. Seleciona a opção "tornar avaliação pública para todos" ou não
+    6. Envia a avaliação
 
-**Fluxo de Exceção FE01:**
+**Fluxo de Exceção FE01:** Avaliação cancelada
 
-    1. xablau
-    2. xablei
+    1. Não é feito o envio da avaliação
+    2. Usuário redirecionado para a página do jogo
