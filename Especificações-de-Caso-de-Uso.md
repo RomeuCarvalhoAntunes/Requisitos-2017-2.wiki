@@ -21,9 +21,15 @@
     3. O usuário escolhe entre as opções: gostei ou não gostei
     4. Ele opcionalmente escreve uma mensagem explicando seu ponto de vista
     5. Seleciona a opção "tornar avaliação pública para todos" ou não
-    6. Envia a avaliação
+    6. Envia a avaliação [Possíveis exceções: FE01, FE02]
 
 **Fluxo de Exceção FE01:** Avaliação cancelada
 
     1. Não é feito o envio da avaliação
     2. Usuário redirecionado para a página do jogo
+
+**Fluxo de Exceção FE02:** Conexão de internet instável
+
+    1. O envio não é efetuado por completo
+    2. Cancela todo o envio evitando erros
+    3. Usuário recebe mensagem de problemas na conexão
