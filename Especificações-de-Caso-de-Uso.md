@@ -33,3 +33,28 @@
     1. O envio não é efetuado por completo
     2. Cancela todo o envio evitando erros
     3. Usuário recebe mensagem de problemas na conexão
+
+## Visualizar Loja
+
+**Descrição:** Permite que o usuário visualize a página principal da loja.
+
+**Ator:** Usuário
+
+**Pré-condições:**
+
+* Usuário com _login_ efetuado
+* Conexão estável com a internet
+
+**Pós-condições:** 
+
+* Usuário presente na página da loja Steam
+
+**Fluxo principal:**
+
+    1. Usuário, a partir de qualquer página, seleciona o botão Loja
+    2. Usuário é redirecionado para a loja [Possível exceção: FE01]
+
+**Fluxo de Exceção FE01:** Conexão de internet instável
+
+    1. A página não carrega
+    2. Mensagem de conexão instável é mostrada ao usuário
