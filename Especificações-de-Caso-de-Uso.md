@@ -1,12 +1,17 @@
 ## Avaliar um jogo da Steam
 
-**Descrição:**
+**Descrição:** tchatchatcha
 
-**Ator:**
+**Ator:** tu madre
 
 **Pré-condições:**
 
-**Pós-condições:**
+    1. essa
+    2. aquela
+
+**Pós-condições:** 
+
+    1. obvio que mais uma
 
 **Fluxo principal:**
 
