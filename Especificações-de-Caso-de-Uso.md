@@ -6,12 +6,12 @@
 
 **Pré-condições:**
 
-    1. essa
-    2. aquela
+* essa
+* aquela
 
 **Pós-condições:** 
 
-    1. obvio que mais uma
+* obvio que mais uma
 
 **Fluxo principal:**
 
