@@ -58,3 +58,33 @@
 
     1. A página não carrega
     2. Mensagem de conexão instável é mostrada ao usuário
+
+## Jogar jogo
+
+**Descrição:** Permite que o usuário inicialize e jogue um jogo desejado.
+
+**Ator:** Usuário
+
+**Pré-condições:**
+
+* Usuário com _login_ efetuado
+* Conexão estável com a internet
+* Usuário possuir o jogo desejado
+
+**Pós-condições:** 
+
+* Usuário ter o jogo inicializado
+* Steam reconhecer novo estado do usuário: jogando
+
+**Fluxo principal:**
+
+    1. Usuário, a partir de qualquer página, seleciona o botão Biblioteca
+    2. Usuário é redirecionado para a sua biblioteca
+    3. Usuário seleciona o jogo que deseja jogar
+    4. Usuário clica no botão Jogar
+    5. Jogo é inicializado [Possível exceção: FE01]
+
+**Fluxo de Exceção FE01:** Executável do jogo quebrar
+
+    1. O jogo é fechado
+    2. Steam volta para o usuário o estado de apenas online
