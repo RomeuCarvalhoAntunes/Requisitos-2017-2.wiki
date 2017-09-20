@@ -4,7 +4,7 @@
 
 ## Diagrama Steam E-Commerce
 
-![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteamECommerce2.png?raw=true)
+![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteamECommerce3.png?raw=true)
 
 ## Diagrama Steam Plataforma de Jogos
 
