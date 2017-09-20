@@ -17,7 +17,7 @@
 
 - [UC01 - Avaliar um jogo da Steam](#uc01---avaliar-um-jogo-da-Steam)
 - [UC02 - Visualizar Loja](#uc02---visualizar-Loja)
-- [UC03 - Jogar jogo](#uc02---jogar-jogo)
+- [UC03 - Jogar jogo](#uc03---jogar-jogo)
 - [UC04 - Adicionar amigos](#uc04---adicionar-amigos)
 - [UC05 - Convidar amigo para jogar](#uc05---convidar-amigo-para-jogar)
 - [UC06 - Adicionar à lista de desejos.](#uc06---avaliar-um-jogo-da-Steam)
@@ -26,8 +26,9 @@
 - [UC09 - Instalar Jogo](#uc09---instalar-Jogo)
 - [UC10 - Desinstalar Jogo](#uc10---desinstalar-jogo)
 - [UC11 - Reembolsar jogo](#uc11---reembolsar-jogo)
-- [UC12 - Submeter jogo](#uc13---submeter-jogo)
-- [UC13 - Cadastrar Steamworks](#uc14---cadastrar-steamworks)
+- [UC12 - Submeter jogo](#uc12---submeter-jogo)
+- [UC13 - Cadastrar Steamworks](#uc13---cadastrar-steamworks)
+- [UC14 - Ativar jogo por chave externa](#uc14---ativar-jogo-por-chave-externa)
 
 
 <br />
@@ -465,7 +466,7 @@
 
   **Descrição:** Permite que o usuário seja reembolsado por um jogo comprado na steam.
 
-  **Atores:** Usuário e Funcionário da Steam
+  **Atores:** Usuário
 
   **Pré-condições:**
 
@@ -488,10 +489,8 @@
       1. O usuário acessa a página de suporte da Steam.
       2. O usuário acessa a categoria de reembolso.
       3. O usuário seleciona o produto a ser reembolsado.
-      4. O usuário realiza a solicitação de reembolso.
-      5. O funcionário da Steam analisa o pedido.
-      6. O funcionário da Steam aprova o reembolso[FE01]
-      7. O produto é removido da biblioteca do usuário e o dinheiro é devolvido.
+      4. O usuário realiza a solicitação de reembolso.[FE01]
+      5. O produto é removido da biblioteca do usuário e o dinheiro é devolvido.
 
 
 <br />
@@ -568,7 +567,9 @@
       2. Desenvolvedor clica no botão para cadastrar-se como desenvolvedor ou distribuidora de jogos
       3. Desenvolvedor preenche formulário com dados da empresa
 
-## Ativar jogo por chave externa
+## UC14 Ativar jogo por chave externa
+
+[Clique aqui para voltar ao índice](#Índice)
 
   **Descrição:** Permite que o usuário comprado fora da loja steam à biblioteca de jogos
 
@@ -600,6 +601,40 @@
       1. Usuário recebe mensagem informando que sua chave é invalida.
       2. O campo de inserção de chave é limpo.
       3. Vota para passo 5 do Fluxo principal.
+
+<br />
+<br />
+
+## UC15 Realizar pagamento
+
+[Clique aqui para voltar ao índice](#Índice)
+
+  **Descrição:** Permite que o usuário pague pelos jogos comprados
+
+  **Ator:** Usuário.
+
+  **Pré-condições:**
+
+  * Usuário com _login_ efetuado
+  * Conexão estável com a internet
+
+
+  **Pós-condições:**
+
+  * O valor da compra é transferido para steam
+
+
+  **Fluxo principal:**
+
+      1. Usuário seleciona metodo de pagamento.
+      2. Usuário insere informações sobre metodo de pagamento.
+      3. O valor é tranferido para Steam. [FE01]
+
+<br />
+  **Fluxo de Exceção FE01:** Tranferencia não autorizada.
+
+      1. Usuário recebe mensagem informando que a transferencia não foi autorizada.
+      2. O pagamento é cancelado.
 
 <br />
 <br />
