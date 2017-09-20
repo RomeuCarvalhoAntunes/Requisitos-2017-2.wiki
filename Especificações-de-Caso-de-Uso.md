@@ -10,7 +10,7 @@
 * Conexão estável com a internet
 * Usuário deve possuir o jogo que deseja avaliar
 
-**Pós-condições:** 
+**Pós-condições:**
 
 * Avaliação do usuário enviada para a página de jogo e/ou desenvolvedores
 
@@ -45,7 +45,7 @@
 * Usuário com _login_ efetuado
 * Conexão estável com a internet
 
-**Pós-condições:** 
+**Pós-condições:**
 
 * Usuário presente na página da loja Steam
 
@@ -71,7 +71,7 @@
 * Conexão estável com a internet
 * Usuário possuir o jogo desejado
 
-**Pós-condições:** 
+**Pós-condições:**
 
 * Usuário ter o jogo inicializado
 * Steam reconhecer novo estado do usuário: jogando
@@ -100,7 +100,7 @@
 * Usuário com _login_ efetuado
 * Conexão estável com a internet
 
-**Pós-condições:** 
+**Pós-condições:**
 
 * Usuário ter o amigo adicionado à sua lista de amigos.
 * Amigo (Usuário) ter o Usuário ator adicionado à sua lista de amigos.
@@ -135,7 +135,7 @@
 * Usuário deve possuir o jogo que deseja jogar com seu amigo.
 * Usuário deve estar jogando o jogo que deseja.
 
-**Pós-condições:** 
+**Pós-condições:**
 
 * Amigo do Usuário ator ter um convite recebido.
 
@@ -144,7 +144,7 @@
     1. Usuário, já dentro do jogo, abre o painel Steam através das teclas (Shift + Tab).
     2. Usuário seleciona o botão Ver todos os amigos.
     3. Usuário seleciona o amigo (Usuário) com o botão direito ou com o botão seta para baixo ao lado do nome do amigo (Usuário).
-    4. Usuário seleciona a opção convidar para a partida. 
+    4. Usuário seleciona a opção convidar para a partida.
     5. Um convite é enviado ao amigo selecionado. [Possível exceção: FE01, FE02].
 
 **Fluxo de Exceção FE01:** Amigo (usuário) não possui o jogo.
@@ -169,7 +169,7 @@
 * Usuário com _login_ efetuado
 * Conexão estável com a internet
 
-**Pós-condições:** 
+**Pós-condições:**
 
 * Amigo do usuário ator ter recebido uma notificação de presente.
 
@@ -200,3 +200,96 @@
 **Fluxo de Exceção FE01:** Amigo (usuário) já possui o jogo.
 
     1. No lugar do botão, uma mensagem avisando que o amigo já possui o jogo é mostrada.
+
+## Instalar Jogo
+
+  **Descrição:** Permite que o usuário instale um jogo comprado em seu computador.
+
+  **Ator:** Usuário
+
+  **Pré-condições:**
+
+  * Usuário com _login_ efetuado
+  * Conexão estável com a internet
+  * Usuário deve possuir o jogo que deseja Instalar
+  * O computador em que o jogo será instalado deve possuir espaço de memoria compatível com o tamanho do jogo
+
+  **Pós-condições:**
+
+  * O jogo está instalado no computador do usuário e está pronto para ser jogado.
+
+
+  **Fluxo principal:**
+
+      1. O usuário entra sua biblioteca e escolhe o jogo que deseja instalar
+      2. O usuário entra na página do jogo selecionado e clica em jogar
+      3. O usuário escolhe o onde deseja instalar o jogo e se deseja cria atalhos para o mesmo e clica no botão "próximo"
+      4. O download do jogo é realizado [FA01,FE01,FE02]
+      5. Após o término do download do jogo ele é instalado
+      no computador do usuário
+      6. O usuário recebe uma mensagem que o informa sobre o sucesso na instalação.
+
+
+  **Fluxo Alternativo FA01:** Download é pausado
+
+      1. O usuário clica em pausar.
+      2. O download permanece pausado até que o usuário clique em retomar
+      3. O usuário clica em retomar e o download continua
+
+  **Fluxo de Exceção FE01:** Espaço de memoria insuficiente
+
+      1. O download e a instalação são canceladas
+      2. O usuário recebe uma mensagem de erro informando-o que seu espaço de memoria é insuficiente
+
+
+  **Fluxo de Exceção FE02:** Conexão de internet instável
+
+      1. O download é pausado enquanto a conexão permanece instável
+      2. Quando a conexão é estabilizada o download é reiniciado
+
+
+## Instalar Jogo
+
+  **Descrição:** Permite que o usuário instale um jogo comprado em seu computador.
+
+  **Ator:** Usuário
+
+  **Pré-condições:**
+
+  * Usuário com _login_ efetuado
+  * Conexão estável com a internet
+  * Usuário deve possuir o jogo que deseja Instalar
+  * O computador em que o jogo será instalado deve possuir espaço de memoria compatível com o tamanho do jogo
+
+  **Pós-condições:**
+
+  * O jogo está instalado no computador do usuário e está pronto para ser jogado.
+
+
+  **Fluxo principal:**
+
+      1. O usuário entra sua biblioteca e escolhe o jogo que deseja instalar
+      2. O usuário entra na página do jogo selecionado e clica em jogar
+      3. O usuário escolhe o onde deseja instalar o jogo e se deseja cria atalhos para o mesmo e clica no botão "próximo"
+      4. O download do jogo é realizado [FA01,FE01,FE02]
+      5. Após o término do download do jogo ele é instalado
+      no computador do usuário
+      6. O usuário recebe uma mensagem que o informa sobre o sucesso na instalação.
+
+
+  **Fluxo Alternativo FA01:** Download é pausado
+
+      1. O usuário clica em pausar.
+      2. O download permanece pausado até que o usuário clique em retomar
+      3. O usuário clica em retomar e o download continua
+
+  **Fluxo de Exceção FE01:** Espaço de memoria insuficiente
+
+      1. O download e a instalação são canceladas
+      2. O usuário recebe uma mensagem de erro informando-o que seu espaço de memoria é insuficiente
+
+
+  **Fluxo de Exceção FE02:** Conexão de internet instável
+
+      1. O download é pausado enquanto a conexão permanece instável
+      2. Quando a conexão é estabilizada o download é reiniciado
