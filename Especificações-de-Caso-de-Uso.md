@@ -284,6 +284,7 @@
   * Usuário deve possuir o jogo que deseja Instalar
   * O computador em que o jogo será instalado deve possuir espaço de memoria compatível com o tamanho do jogo
 
+
   **Pós-condições:**
 
   * O jogo está instalado no computador do usuário e está pronto para ser jogado.
@@ -294,17 +295,10 @@
       1. O usuário entra sua biblioteca e escolhe o jogo que deseja instalar
       2. O usuário entra na página do jogo selecionado e clica em jogar
       3. O usuário escolhe o onde deseja instalar o jogo e se deseja cria atalhos para o mesmo e clica no botão "próximo"
-      4. O download do jogo é realizado [FA01,FE01,FE02]
+      4. O download do jogo é realizado [FE01,FE02]
       5. Após o término do download do jogo ele é instalado
       no computador do usuário
       6. O usuário recebe uma mensagem que o informa sobre o sucesso na instalação.
-
-
-  **Fluxo Alternativo FA01:** Download é pausado
-
-      1. O usuário clica em pausar.
-      2. O download permanece pausado até que o usuário clique em retomar
-      3. O usuário clica em retomar e o download continua
 
   **Fluxo de Exceção FE01:** Espaço de memoria insuficiente
 
@@ -359,41 +353,42 @@
 
   **Descrição:** Permite que o usuário seja reembolsado por um jogo comprado na steam.
 
-  **Ator:** Usuário
+  **Atores:** Usuário e Funcionário da Steam
 
   **Pré-condições:**
 
   * Usuário com _login_ efetuado
   * Conexão estável com a internet
-  * Usuário deve possuir o jogo pelo qual deseja ser reembolsado
-  * Usuário deve ter jogado o jogo por menos de duas horas
-  * Usuário deve ter comprado o jogo a menos de catorze dias
+  * O usuário deve ter comprado o produto na loja steam
+  * Tempo de uso do produto inferior à 2 horas
+  * A compra do produto ter acontecido a menos 14 dias
 
 
   **Pós-condições:**
 
-  * O jogo será removido da biblioteca do usuário
-  * O usuário será reembolsado na quantia referente ao valor do jogo
+  * Remoção do produto da biblioteca do usuário.
+  * Reembolso de 100% do valor do produto na carteira Steam
+
 
 
   **Fluxo principal:**
 
-      1. Usuário entra na aba "SUPORTE" no site da steam
-      2. Usuário clica em no botão "Uma compra"
-      3. Usuário cliaca na compra que deseja ser reembolsado na lista "COMPRAS NOS ÚLTIMOS SEIS MESES"
-      4. Usuário é redirecionado para a página de suporte daquele jogo
-      5. Usuário clica no botão "Desejo ser reembolsado"
-      6. Usuário preenche o formulário informando o motivo do reembolso
-      7. Usuário recebe um e-mail confirmando a solicitação de reembolso
-      8. Usuário recebe, em até sete dias, um e-mail  informando que o reembolso foi aprovado
-      9. Usuário recebe o valor do jogo em creditos na sua carteira steam
+      1. O usuário acessa a página de suporte da Steam.
+      2. O usuário acessa a categoria de reembolso.
+      3. O usuário seleciona o produto a ser reembolsado.
+      4. O usuário realiza a solicitação de reembolso.
+      5. O funcionário da Steam analisa o pedido.
+      6. O funcionário da Steam aprova o reembolso[FE01]
+      7. O produto é removido da biblioteca do usuário e o dinheiro é devolvido.
 
 
-  **Fluxo Exceção FE01:** Reembolso invalido
+
+  **Fluxo Exceção FE01:** Reembolso negado
 
       1. Usuário recebe um e-mail informando que seu pedido não foi aceito, pois não cumpre as regras de reembolso.
       2. O processo de reembolso é cancelado.
 
+<<<<<<< 2060433d4cd78c93c9d96c9ffb624043a2ac2688
 
 
 
@@ -401,3 +396,59 @@
 
 
 
+=======
+## Submeter jogo
+
+  **Descrição:** Permite ao desenvolvedor submeter um jogo a stem para que seja vendido
+
+  **Atores:** Desenvolvedor
+
+  **Pré-condições:**
+
+  * Desenvolvedor com _login_ efetuado na Steam
+  * Conexão estável com a internet
+  * O jogo não pode ter sido submetido previamente
+  * Desenvolvedor possui direitos autorais do jogo
+
+
+  **Pós-condições:**
+  * O jogo esta disponível na loja
+
+
+  **Fluxo principal:**
+
+      1. Desenvolvedor acessa o Steamworks
+      2. Desenvolvedor assina o contrato de confidencialidade.[FA01]
+      3. Desenvolvedor assina o acordo de distribuição.
+      4. Desenvolvedor paga a taxa de submissão
+      5. Desenvolvedor preenche dados de pagamento e tributários .
+      6. Desenvolvedor cria a página do jogo
+
+
+  **Fluxo Alternativo FE01:** Cadastrar na Steamworks
+
+      1. Desenvolvedor clica no botão para cadastrar-se como desenvolvedor ou distribuidora de jogos
+      2. Desenvolvedor preenche formulário com dados da empresa
+
+## Cadastrar Steamworks
+
+  **Descrição:** Permite ao desenvolvedor cadastrar-se na Steamworks
+
+  **Atores:** Desenvolvedor
+
+  **Pré-condições:**
+  * Desenvolvedor com _login_ efetuado na Steam
+  * Conexão estável com a internet
+  * Desenvolvedor ainda não Cadastrado na Steamworks
+
+
+  **Pós-condições:**
+  * Desenvolvedor cadastrado na Steamworks
+
+
+  **Fluxo principal:**
+
+      1. Desenvolvedor acessa o Steamworks
+      2. Desenvolvedor clica no botão para cadastrar-se como desenvolvedor ou distribuidora de jogos
+      3. Desenvolvedor preenche formulário com dados da empresa
+>>>>>>> Escreve Submeter jogo e Cadastrar Steamworks
