@@ -33,7 +33,9 @@
 <br />
 <br />
 
-## Avaliar um jogo da Steam
+## UC01 - Avaliar um jogo da Steam
+
+[Clique aqui para voltar ao índice](#Índice)
 
 **Descrição:** Permite que o usuário faça sua avaliação quanto a um jogo comprado.
 
@@ -59,12 +61,15 @@
     6. Envia a avaliação [Possíveis exceções: FE01, FE02]
 
 <br />
+
 **Fluxo de Exceção FE01:** Avaliação cancelada
 
     1. Não é feito o envio da avaliação
     2. Usuário redirecionado para a página do jogo
 
+
 <br />
+
 **Fluxo de Exceção FE02:** Conexão de internet instável
 
     1. O envio não é efetuado por completo
@@ -74,7 +79,9 @@
 <br />
 <br />
 
-## Visualizar Loja
+## UC02 - Visualizar Loja
+
+[Clique aqui para voltar ao índice](#Índice)
 
 **Descrição:** Permite que o usuário visualize a página principal da loja.
 
@@ -95,6 +102,7 @@
     2. Usuário é redirecionado para a loja [Possível exceção: FE01]
 
 <br />
+
 **Fluxo de Exceção FE01:** Conexão de internet instável
 
     1. A página não carrega
@@ -103,7 +111,9 @@
 <br />
 <br />
 
-## Jogar jogo
+## UC03 - Jogar jogo
+
+[Clique aqui para voltar ao índice](#Índice)
 
 **Descrição:** Permite que o usuário inicialize e jogue um jogo desejado.
 
@@ -129,6 +139,7 @@
     5. Jogo é inicializado [Possível exceção: FE01]
 
 <br />
+
 **Fluxo de Exceção FE01:** Executável do jogo quebrar
 
     1. O jogo é fechado
@@ -138,7 +149,9 @@
 <br />
 
 
-## Adicionar amigos
+## UC04 - Adicionar amigos
+
+[Clique aqui para voltar ao índice](#Índice)
 
 **Descrição:** Permite que o usuário inclua um amigo à sua lista de amigos.
 
@@ -165,6 +178,7 @@
     7. O amigo (Usuário) recebe a notificação de convite de amizade.
 
 <br />
+
 **Fluxo de Exceção FE01:** Usuário não encontrado
 
     1. A página retorna: "Não há usuários que correspondem à sua busca"
@@ -172,7 +186,9 @@
 <br />
 <br />
 
-## Convidar amigo para jogar
+## UC05 - Convidar amigo para jogar
+
+[Clique aqui para voltar ao índice](#Índice)
 
 **Descrição:** Permite que o usuário convide seus amigos para jogar com ele.
 
@@ -201,6 +217,7 @@
 **Fluxo de Exceção FE01:** Amigo (usuário) não possui o jogo.
 
     1. Ao aceitar o convite, o amigo é redirecionado para a página de compra do jogo.
+
 <br />
 
 **Fluxo de Exceção FE02:** A sala do jogo já se encontra cheia
@@ -211,7 +228,9 @@
 <br />
 
 
-## Adicionar à lista de desejos.
+## UC06 - Adicionar à lista de desejos.
+
+[Clique aqui para voltar ao índice](#Índice)
 
 **Descrição:** Permite que o usuário adicione um aplicativo a sua lista de desejos.
 
@@ -245,7 +264,9 @@
 <br />
 
 
-## Comprar jogo
+## UC07 - Comprar jogo
+
+[Clique aqui para voltar ao índice](#Índice)
 
 **Descrição:** Permite que o usuário compre um jogo na loja.
 
@@ -275,11 +296,13 @@
 
 
 <br />
+
 **Fluxo de Exceção FE01:** Usuário já possui o jogo.
 
     1. O Botão de compra se encontra inacessível, podendo somente ser presenteado (UC Comprar jogo como presente) .
 
 <br />
+
 **Fluxo Alternativo FA02:** Continuar comprando
 
     1. O usuário seleciona o botão Continuar comprando.
@@ -289,7 +312,9 @@
 <br />
 
 
-## Comprar jogo como presente
+## UC08 - Comprar jogo como presente
+
+[Clique aqui para voltar ao índice](#Índice)
 
 **Descrição:** Permite que o usuário envie presentes para um amigo.
 
@@ -317,17 +342,21 @@
     9. Usuário é redirecionado para forma de compra (UC Comprar jogo)
 
 <br />
+
 **Fluxo Alternativo FA01:** Comprar para si
 
     1. O usuário seleciona o botão Comprar para a minha conta.
     2. O usuário é redirecionado para forma de compra (UC Comprar jogo).
+
 <br />
+
 **Fluxo Alternativo FA02:** Continuar comprando
 
     1. O usuário seleciona o botão Continuar comprando.
     2. O usuário é redirecionado para a página principal da Loja.
 
 <br />
+
 **Fluxo de Exceção FE01:** Amigo (usuário) já possui o jogo.
 
     1. No lugar do botão, uma mensagem avisando que o amigo já possui o jogo é mostrada.
@@ -336,7 +365,9 @@
 <br />
 
 
-## Instalar Jogo
+## UC09 - Instalar Jogo
+
+[Clique aqui para voltar ao índice](#Índice)
 
   **Descrição:** Permite que o usuário instale um jogo comprado em seu computador.
 
@@ -364,13 +395,16 @@
       5. Após o término do download do jogo ele é instalado
       no computador do usuário
       6. O usuário recebe uma mensagem que o informa sobre o sucesso na instalação.
+
 <br />
+
   **Fluxo de Exceção FE01:** Espaço de memoria insuficiente
 
       1. O download e a instalação são canceladas
       2. O usuário recebe uma mensagem de erro informando-o que seu espaço de memoria é insuficiente
 
 <br />
+
   **Fluxo de Exceção FE02:** Conexão de internet instável
 
       1. O download é pausado enquanto a conexão permanece instável
@@ -381,7 +415,9 @@
 <br />
 
 
-## Desinstalar Jogo
+## UC10 - Desinstalar Jogo
+
+[Clique aqui para voltar ao índice](#Índice)
 
   **Descrição:** Permite que o usuário desinstale um jogo comprado em seu computador.
 
@@ -404,12 +440,15 @@
       3. O usuário seleciona a opção "Desisntalar" .
       4. O usuário confirma a opção de desistalação na nova janela [FA01].
       5. O jogo é removido do computador do usuário.
+
 <br />
+
   **Fluxo de Exceção FE01:** Jogo não instalado.
 
       1. O Jogo não está instalado no computador.
 
 <br />
+
   **Fluxo Alternativo FA01:** O usuário desiste da desinstalação.
 
       1. O usuário não confirma a desinstalação do jogo.
@@ -420,7 +459,9 @@
 <br />
 
 
-## Reembolsar jogo
+## UC11 - Reembolsar jogo
+
+[Clique aqui para voltar ao índice](#Índice)
 
   **Descrição:** Permite que o usuário seja reembolsado por um jogo comprado na steam.
 
@@ -454,6 +495,7 @@
 
 
 <br />
+
   **Fluxo Exceção FE01:** Reembolso negado
 
       1. Usuário recebe um e-mail informando que seu pedido não foi aceito, pois não cumpre as regras de reembolso.
@@ -463,7 +505,9 @@
 <br />
 
 
-## Submeter jogo
+## UC12 - Submeter jogo
+
+[Clique aqui para voltar ao índice](#Índice)
 
   **Descrição:** Permite ao desenvolvedor submeter um jogo a stem para que seja vendido
 
@@ -491,6 +535,7 @@
       6. Desenvolvedor cria a página do jogo
 
 <br />
+
   **Fluxo Alternativo FE01:** Cadastrar na Steamworks
 
       1. Desenvolvedor clica no botão para cadastrar-se como desenvolvedor ou distribuidora de jogos
@@ -499,7 +544,9 @@
 <br />
 
 
-## Cadastrar Steamworks
+## UC13 - Cadastrar Steamworks
+
+[Clique aqui para voltar ao índice](#Índice)
 
   **Descrição:** Permite ao desenvolvedor cadastrar-se na Steamworks
 
