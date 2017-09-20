@@ -567,3 +567,39 @@
       1. Desenvolvedor acessa o Steamworks
       2. Desenvolvedor clica no botão para cadastrar-se como desenvolvedor ou distribuidora de jogos
       3. Desenvolvedor preenche formulário com dados da empresa
+
+## Ativar jogo por chave externa
+
+  **Descrição:** Permite que o usuário comprado fora da loja steam à biblioteca de jogos
+
+  **Ator:** Usuário.
+
+  **Pré-condições:**
+
+  * Usuário com _login_ efetuado
+  * Conexão estável com a internet
+  * Usuário não possuir o jogo na biblioteca
+
+
+  **Pós-condições:**
+
+  * O jogo adicionado à biblioteca do usuário.
+
+
+  **Fluxo principal:**
+
+      1. Usuário acessa a Steam.
+      2. Usuário clica na opção "biblioteca".
+      3. Usuário clica na opção "Ativar um código de produto"
+      4. Usuário aceita os termos de compromisso.
+      5. Usuário insere a chave do produto.[FE01]
+      6. Produto é adicionado à biblioteca.
+<br />
+  **Fluxo de Exceção FE01:** Chave invalida.
+
+      1. Usuário recebe mensagem informando que sua chave é invalida.
+      2. O campo de inserção de chave é limpo.
+      3. Vota para passo 5 do Fluxo principal.
+
+<br />
+<br />
