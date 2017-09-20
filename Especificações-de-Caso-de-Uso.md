@@ -7,13 +7,13 @@
 | 19/09/2017 | 0.0    | Criação do documento | Vitor Falcão      |
 | 19/09/2017 | 1.0    | UC04, UC05, UC08     | Lucas Henrique    |
 | 19/09/2017 | 1.1    | UC11, UC09           | Arthur Assis      |
-| 20/09/2017 | 1.2    | UC06, UC07, UC10     | Romeu Antunes     | 
-| 20/09/2017 | 1.3    | Histórico de reviões | Romeu Antunes     | 
+| 20/09/2017 | 1.2    | UC06, UC07, UC10     | Romeu Antunes     |
+| 20/09/2017 | 1.3    | Histórico de reviões | Romeu Antunes     |
 | 20/09/2017 | 1.4    | Índice               | Romeu Antunes     |
-| 20/09/2017 | 1.5    | UC12, UC13           | Arthur Assis      | 
+| 20/09/2017 | 1.5    | UC12, UC13           | Arthur Assis      |
 
 
-# Índice 
+# Índice
 
 - [UC01 - Avaliar um jogo da Steam](#uc01---avaliar-um-jogo-da-Steam)
 - [UC02 - Visualizar Loja](#uc02---visualizar-Loja)
@@ -245,7 +245,7 @@
 <br />
 
 
-## Comprar jogo 
+## Comprar jogo
 
 **Descrição:** Permite que o usuário compre um jogo na loja.
 
@@ -408,7 +408,7 @@
   **Fluxo de Exceção FE01:** Jogo não instalado.
 
       1. O Jogo não está instalado no computador.
-      
+
 <br />
   **Fluxo Alternativo FA01:** O usuário desiste da desinstalação.
 
