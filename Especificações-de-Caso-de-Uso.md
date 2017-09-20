@@ -120,8 +120,6 @@
     1. A página retorna: "Não há usuários que correspondem à sua busca"
 
 
-
-
 ## Convidar amigo para jogar
 
 **Descrição:** Permite que o usuário convide seus amigos para jogar com ele.
@@ -156,6 +154,76 @@
     1. Ao aceitar o convite, o amigo recebe uma notificação de Sala cheia.
 
 
+
+## Adicionar à lista de desejos.
+
+**Descrição:** Permite que o usuário adicione um aplicativo a sua lista de desejos.
+
+**Ator:** Usuário
+
+**Pré-condições:**
+
+* Usuário com _login_ efetuado
+* Conexão estável com a internet
+
+**Pós-condições:**
+
+* Botão de adicionar à lista de desejos com a marcação de _CheckList_.
+
+**Fluxo principal:**
+
+    1. Usuário, a partir de qualquer página, seleciona o botão Loja.
+    2. Usuário pesquisa e seleciona o jogo/software desejado [FE01].
+    3. Usuário seleciona o botão Adicionar à list de desejos.
+    4. O jogo é marcado com o _CheckList_ e já está adicionado a sua lista de desejos
+
+
+
+**Fluxo de Exceção FE01:** Usuário já possui o jogo.
+
+    1. O Botão de Adicionar à lista de desejos não será exibido na página.
+
+
+
+## Comprar jogo 
+
+**Descrição:** Permite que o usuário compre um jogo na loja.
+
+**Ator:** Usuário
+
+**Pré-condições:**
+
+* Usuário com _login_ efetuado
+* Conexão estável com a internet
+
+**Pós-condições:**
+
+* Receber a notificação de que a compra foi realizada com sucesso.
+
+**Fluxo principal:**
+
+    1. Usuário, a partir de qualquer página, seleciona o botão Loja.
+    2. Usuário pesquisa e seleciona o jogo/software desejado [FE01].
+    3. Usuário seleciona o botão Carrinho+ dentro da página do jogo desejado.
+    4. Usuário é redirecionado para a página do seu carrinho. [FA01]
+    5. Usuário seleciona o botão comprar para minha conta.
+    6. Usuário é redirecionado para a página de forma de compra.
+    7. Usuário seleciona a forma de pagamento desejada.
+    8. Usuário aceita os termos e condições do aplicativo Steam.
+    9. Usuário efetua o pagamento da compra.
+    10. O Jogo aparece disponível para download na sua biblioteca Steam.
+
+
+
+**Fluxo de Exceção FE01:** Usuário já possui o jogo.
+
+    1. O Botão de compra se encontra inacessível, podendo somente ser presenteado (UC Comprar jogo como presente) .
+
+
+**Fluxo Alternativo FA02:** Continuar comprando
+
+    1. O usuário seleciona o botão Continuar comprando.
+    2. O usuário é redirecionado para a página principal da Loja.
 
 
 ## Comprar jogo como presente
@@ -200,6 +268,8 @@
 **Fluxo de Exceção FE01:** Amigo (usuário) já possui o jogo.
 
     1. No lugar do botão, uma mensagem avisando que o amigo já possui o jogo é mostrada.
+
+
 
 ## Instalar Jogo
 
@@ -248,6 +318,43 @@
       2. Quando a conexão é estabilizada o download é reiniciado
 
 
+
+## Desinstalar Jogo
+
+  **Descrição:** Permite que o usuário desinstale um jogo comprado em seu computador.
+
+  **Ator:** Usuário.
+
+  **Pré-condições:**
+
+  * Usuário com _login_ efetuado
+  * O computador deve possuir o jogo instalado.
+
+  **Pós-condições:**
+
+  * O jogo será desinstalado do computador do usuário.
+
+
+  **Fluxo principal:**
+
+      1. O usuário entra sua biblioteca e escolhe o jogo que deseja desinstalar
+      2. O usuário clica com o botão direito do mouse sobre o nome do jogo [FE01].
+      3. O usuário seleciona a opção "Desisntalar" .
+      4. O usuário confirma a opção de desistalação na nova janela [FA01].
+      5. O jogo é removido do computador do usuário.
+
+  **Fluxo de Exceção FE01:** Jogo não instalado.
+
+      1. O Jogo não está instalado no computador.
+      
+
+  **Fluxo Alternativo FA01:** O usuário desiste da desinstalação.
+
+      1. O usuário não confirma a desinstalação do jogo.
+      2. O Jogo não é removido do computador.
+
+
+
 ## Reembolsar jogo
 
   **Descrição:** Permite que o usuário seja reembolsado por um jogo comprado na steam.
@@ -286,3 +393,11 @@
 
       1. Usuário recebe um e-mail informando que seu pedido não foi aceito, pois não cumpre as regras de reembolso.
       2. O processo de reembolso é cancelado.
+
+
+
+
+
+
+
+
