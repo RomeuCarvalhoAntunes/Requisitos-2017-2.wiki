@@ -248,9 +248,9 @@
       2. Quando a conexão é estabilizada o download é reiniciado
 
 
-## Instalar Jogo
+## Reembolsar jogo
 
-  **Descrição:** Permite que o usuário instale um jogo comprado em seu computador.
+  **Descrição:** Permite que o usuário seja reembolsado por um jogo comprado na steam.
 
   **Ator:** Usuário
 
@@ -258,38 +258,31 @@
 
   * Usuário com _login_ efetuado
   * Conexão estável com a internet
-  * Usuário deve possuir o jogo que deseja Instalar
-  * O computador em que o jogo será instalado deve possuir espaço de memoria compatível com o tamanho do jogo
+  * Usuário deve possuir o jogo pelo qual deseja ser reembolsado
+  * Usuário deve ter jogado o jogo por menos de duas horas
+  * Usuário deve ter comprado o jogo a menos de catorze dias
+
 
   **Pós-condições:**
 
-  * O jogo está instalado no computador do usuário e está pronto para ser jogado.
+  * O jogo será removido da biblioteca do usuário
+  * O usuário será reembolsado na quantia referente ao valor do jogo
 
 
   **Fluxo principal:**
 
-      1. O usuário entra sua biblioteca e escolhe o jogo que deseja instalar
-      2. O usuário entra na página do jogo selecionado e clica em jogar
-      3. O usuário escolhe o onde deseja instalar o jogo e se deseja cria atalhos para o mesmo e clica no botão "próximo"
-      4. O download do jogo é realizado [FA01,FE01,FE02]
-      5. Após o término do download do jogo ele é instalado
-      no computador do usuário
-      6. O usuário recebe uma mensagem que o informa sobre o sucesso na instalação.
+      1. Usuário entra na aba "SUPORTE" no site da steam
+      2. Usuário clica em no botão "Uma compra"
+      3. Usuário cliaca na compra que deseja ser reembolsado na lista "COMPRAS NOS ÚLTIMOS SEIS MESES"
+      4. Usuário é redirecionado para a página de suporte daquele jogo
+      5. Usuário clica no botão "Desejo ser reembolsado"
+      6. Usuário preenche o formulário informando o motivo do reembolso
+      7. Usuário recebe um e-mail confirmando a solicitação de reembolso
+      8. Usuário recebe, em até sete dias, um e-mail  informando que o reembolso foi aprovado
+      9. Usuário recebe o valor do jogo em creditos na sua carteira steam
 
 
-  **Fluxo Alternativo FA01:** Download é pausado
+  **Fluxo Exceção FE01:** Reembolso invalido
 
-      1. O usuário clica em pausar.
-      2. O download permanece pausado até que o usuário clique em retomar
-      3. O usuário clica em retomar e o download continua
-
-  **Fluxo de Exceção FE01:** Espaço de memoria insuficiente
-
-      1. O download e a instalação são canceladas
-      2. O usuário recebe uma mensagem de erro informando-o que seu espaço de memoria é insuficiente
-
-
-  **Fluxo de Exceção FE02:** Conexão de internet instável
-
-      1. O download é pausado enquanto a conexão permanece instável
-      2. Quando a conexão é estabilizada o download é reiniciado
+      1. Usuário recebe um e-mail informando que seu pedido não foi aceito, pois não cumpre as regras de reembolso.
+      2. O processo de reembolso é cancelado.
