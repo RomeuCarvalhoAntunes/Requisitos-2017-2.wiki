@@ -60,23 +60,14 @@
     3. O usuário escolhe entre as opções: gostei ou não gostei
     4. Ele opcionalmente escreve uma mensagem explicando seu ponto de vista
     5. Seleciona a opção "tornar avaliação pública para todos" ou não
-    6. Envia a avaliação [Possíveis exceções: FE01, FE02]
+    6. Envia a avaliação [FA01]
 
 <br />
 
-**Fluxo de Exceção FE01:** Avaliação cancelada
+**Fluxo Alternativo FA01:** Avaliação cancelada
 
     1. Não é feito o envio da avaliação
     2. Usuário redirecionado para a página do jogo
-
-
-<br />
-
-**Fluxo de Exceção FE02:** Conexão de internet instável
-
-    1. O envio não é efetuado por completo
-    2. Cancela todo o envio evitando erros
-    3. Usuário recebe mensagem de problemas na conexão
 
 <br />
 <br />
@@ -85,30 +76,22 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Permite que o usuário visualize a página principal da loja.
+**Descrição:** Permite que o usuário visualize a loja Steam.
 
 **Ator:** Usuário
 
 **Pré-condições:**
 
-* Usuário com _login_ efetuado
 * Conexão estável com a internet
 
 **Pós-condições:**
 
-* Usuário presente na página da loja Steam
+* Visualização das páginas da loja Steam
 
 **Fluxo principal:**
 
-    1. Usuário, a partir de qualquer página, seleciona o botão Loja
-    2. Usuário é redirecionado para a loja [Possível exceção: FE01]
-
-<br />
-
-**Fluxo de Exceção FE01:** Conexão de internet instável
-
-    1. A página não carrega
-    2. Mensagem de conexão instável é mostrada ao usuário
+    1. Usuário acessa a opção "Loja"
+    2. Usuário é redirecionado para a loja
 
 <br />
 <br />
@@ -123,19 +106,16 @@
 
 **Pré-condições:**
 
-* Usuário com _login_ efetuado
-* Conexão estável com a internet
 * Usuário possuir o jogo desejado
 
 **Pós-condições:**
 
 * Usuário ter o jogo inicializado
-* Steam reconhecer novo estado do usuário: jogando
 
 **Fluxo principal:**
 
-    1. Usuário, a partir de qualquer página, seleciona o botão Biblioteca
-    2. Usuário é redirecionado para a sua biblioteca
+    1. Usuário seleciona a opção "Biblioteca"
+    2. Usuário é redirecionado para a Biblioteca
     3. Usuário seleciona o jogo que deseja jogar
     4. Usuário clica no botão Jogar
     5. Jogo é inicializado [Possível exceção: FE01]
