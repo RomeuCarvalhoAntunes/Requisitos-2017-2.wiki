@@ -29,7 +29,8 @@
 - [UC12 - Submeter jogo](#uc12---submeter-jogo)
 - [UC13 - Cadastrar Steamworks](#uc13---cadastrar-steamworks)
 - [UC14 - Ativar jogo por chave externa](#uc14---ativar-jogo-por-chave-externa)
-
+- [UC15 - Realizar pagamento](#uc15---realizar-pagamento)
+- [UC16 - Responder avaliação](#uc16---responder-avaliação)
 
 <br />
 <br />
@@ -605,6 +606,7 @@
 <br />
 <br />
 
+
 ## UC15 Realizar pagamento
 
 [Clique aqui para voltar ao índice](#Índice)
@@ -635,6 +637,36 @@
 
       1. Usuário recebe mensagem informando que a transferencia não foi autorizada.
       2. O pagamento é cancelado.
+
+<br />
+<br />
+
+## UC16 Responder avaliação
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição:** Permite que o desenvolvedor responda avaliações relativas a seus jogos
+
+**Ator:** Desenvolvedor.
+
+**Pré-condições:**
+
+* Desenvolvedor com _login_ efetuado
+* Conexão estável com a internet
+* Desenvolvedor possuir um ou mais jogos na loja steam
+* Jogo possuir avaliação
+
+**Pós-condições:**
+
+* A resposta do desnvolvedor é publicada
+
+
+**Fluxo principal:**
+
+1. Desenvolvedor entra na página do jogo.
+2. Desenvolvedor escolhe a analize que deseja responder.
+3. Desenvolvedor escreve a resposta para a analize selecionada.
+4. A analize é enviada.
 
 <br />
 <br />
