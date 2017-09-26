@@ -5,7 +5,8 @@
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 24/09/2017 | 0.0    | Criação do documento | Lucas Henrique    |
 | 24/09/2017 | 1.0    | Introdução, Finalidade, Escopo. Visão Geral     | Lucas Henrique    |
-| 25/09/2017 | 1.1    | Usabilidade, Suportabilidade, Confiabilidade, Informações legais             | Romeu Antunes      |
+| 25/09/2017 | 1.1    | Usabilidade, Suportabilidade, Confiabilidade, Informações legais             | Romeu Antunes     |
+| 26/09/2017 | 1.1    | Menores correções e  melhorias na definição de usabilidade | Lucas Henrique
 
 
 ### 1. Introdução 
@@ -53,7 +54,7 @@ Se o usuário tentar realizar uma ação inválida ou falha, o sistema deverá e
 
 #### 3.2 Facilidade de Uso.
 <p align="justify">
-O aplicativo é intuitivo o suficiente para que possa ser utilizado sem nenhum tipo de tratamento especial. A interetividade da aplicação permite com que os usuários baixem jogos ou aplicativos utilizando a loja steam para facilitar o acesso a tais produtos visto que todos são vendidos online e de pronta entrega. 
+O aplicativo é intuitivo o suficiente para que possa ser utilizado sem nenhum tipo de tratamento especial. A interatividade da aplicação permite com que os usuários baixem jogos ou aplicativos utilizando a loja Steam para facilitar o acesso a tais produtos visto que todos são vendidos online e de pronta entrega. Além disso, qualquer outra funcionalidade da aplicação deve ser clara e objetiva, de modo que qualquer usuário tenha uma curva de aprendizado mínima e uma experiência agradável desde o primeiro uso.
 </p>
 
 ### 4.0 Confiabilidade
