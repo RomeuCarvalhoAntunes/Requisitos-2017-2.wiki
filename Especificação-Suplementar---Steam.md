@@ -35,7 +35,7 @@ O <i>software</i> Steam visa unificar a ideia de rede social, loja virtual e pla
 Este documento contém uma breve introdução ao software Steam, levantando alguns pontos necessários para o entendimento do processo como um todo. Após isso, os requisitos não abordados em outros artefatos são apresentados e definidos formalmente para que sejam devidamente considerados na fase de desenvolvimento.
 </p>
 
-### 3.0 Usabilidade
+### 2. Usabilidade
 #### 3.1 Mensagens de Erro. 
 <p align="justify">
 Se o usuário tentar realizar uma ação inválida ou falha, o sistema deverá exibir mensagens de erro com conteúdo suficiente para ajudá-lo a contornar o problema.
@@ -46,81 +46,81 @@ Se o usuário tentar realizar uma ação inválida ou falha, o sistema deverá e
 A aplicação deve ser intuitiva o suficiente para que possa ser utilizada sem nenhum tipo de treinamento. A interatividade da aplicação deve permitir que os usuários baixem e joguem jogos ou aplicativos, facilitando o acesso a tais produtos visto que todos são vendidos online e não geram a necessidade de estoque, sendo fornecidos à pronta entrega. Além disso, qualquer outra funcionalidade da aplicação deve ser clara e objetiva, de modo que o usuário tenha uma curva de aprendizado mínima e uma experiência agradável desde o primeiro uso.
 </p>
 
-### 4.0 Confiabilidade
-#### 4.1 Garantia de Armazenamento de Dados
+### 3. Confiabilidade
+#### 3.1 Garantia de Armazenamento de Dados
 <p align="justify">
 A aplicação deve ser capaz de manter dados pessoais dos usuários, jogos e aplicações oferecidos na loja e dados de configurações feitas pelos usuários.
 </p>
 
-#### 4.2 Garantia de Confidencialidade de Dados
+#### 3.2 Garantia de Confidencialidade de Dados
 <p align="justify">
 A aplicação deve manter o controle dos dados de cada usuário de tal forma que as informações privadas não estejam disponíveis para outros usuários.
 </p>
 
-#### 4.3 Garantia de Disponibilidade
+#### 3.3 Garantia de Disponibilidade
 <p align="justify">
 O sistema deve permanecer disponível sempre que possível, tendo o mínimo de interrupções o possível para não prejudicar a experiência de usuário. Apenas problemas no servidor e manutenções podem interromper o fornecimento do serviço. Para o caso de manutenções imprevistas, as mesmas devem ser resolvidas o mais rápido possível.
 </p>
 
-### 5.0 Desempenho
+### 4. Desempenho
 <p align="justify">
 A aplicação, sempre que executada em hardware adequado, não deve interferir de forma negativa na experiência do usuário durante o seu uso.
 </p>
 
-### 6.0 Suportabilidade
+### 5. Suportabilidade
 <p align="justify">
 A aplicação deve funcionar nos sistemas operacionais: Windows XP ou superior, MacOS X 10.7 ou superior e Linux.
 </p>
 
-### 7.0 Restrições de Design
+### 6. Restrições de Design
 <p align="justify">
 O design do sistema deverá estar em conformidade com os padrões pré-definidos pela empresa.
 </p>
 
-#### 7.1 Navegação web
+#### 6.1 Navegação web
 A aplicação deverá possibilitar a navegação de páginas web para que haja interação direta com o site da Steam.
 
 
-### 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+### 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 <p align="justify">
 Além do aplicativo geral, uma página de suporte ao usuário deverá ser mantida para eventuais dúvidas. Essa página deve cobrir dúvidas gerais sobre a aplicação e suas funcionalidades, além de um fórum exclusivo para cada jogo distribuido pela aplicação.
 </p>
 
-### 9. Componentes Adquiridos
+### 8. Componentes Adquiridos
 Não especificado
 
 
-### 10. Interfaces
+### 9. Interfaces
 <p align="justify">
 
 </p>
 
-#### 10.1 Interfaces de usuário
+#### 9.1 Interfaces de usuário
 <p align="justify">
 Terá uma interface gráfica que permita que o usuário realize todas as funcionalidades necessárias para o funcionamento da aplicação.
 </p>
 
-#### 10.2 Interfaces de hardware
+#### 9.2 Interfaces de hardware
 <p align="justify">
 O servidor da aplicação deverá ser capaz de manter uma conexão estável com todos os usuários da aplicação.
 </p>
 
-#### 10.3 Interfaces de software
+#### 9.3 Interfaces de software
 <p align="justify">
 A aplicação deverá ser construída em C++.
 </p>
 
-#### 10.4 Interfaces de comunicação
+#### 9.4 Interfaces de comunicação
 <p align="justify">
 A comunicação entre os usuários da aplicação se dará através de um ambiente gráfico e interativo.
 </p>
 
-### 11.0 Requisitos de Licenciamento
+### 10. Requisitos de Licenciamento
 <p align="justify">
 Software com linceça exclusiva do proprietário. Neste caso a companhia <a href="http://www.valvesoftware.com/"> Valve </a>
 </p>
 
-### 12.0 Informações Legais
+### 11. Informações Legais
 #### Copyright
 <p align="justify">
 © 2017 Valve Corporation. Todos os direitos reservados. Valve, o logótipo da Valve, Half-Life, o logótipo de Half-Life, o logótipo de Lambda, Steam, o logótipo do Steam, Team Fortress, o logótipo de Team Fortress, Opposing Force, Day of Defeat, o logótipo de Day of Defeat, Counter-Strike, o logótipo de Counter-Strike, Source, o logótipo de Source, Counter-Strike: Condition Zero, Portal, o logótipo de Portal, Dota, o logótipo de Dota 2 e Defense of the Ancients são marcas comerciais e/ou marcas comerciais registadas da Valve Corporation. Todas as outras marcas comerciais são propriedade dos respetivos titulares.
@@ -153,6 +153,6 @@ A Valve respeita os direitos de propriedade intelectual de terceiros, e nós ped
 O utilizador pode obter mais informações sobre a lei de direitos autorais dos EUA no Departamento de Direitos Autorais dos Estados Unidos http://lcweb.loc.gov/copyright/ 
 </p>
 
-### 13.0 Padrões Aplicáveis
+### 12. Padrões Aplicáveis
 <p align="justify">
 </p>
