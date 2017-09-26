@@ -6,7 +6,8 @@
 | 24/09/2017 | 0.0    | Criação do documento | Lucas Henrique    |
 | 24/09/2017 | 1.0    | Introdução, Finalidade, Escopo. Visão Geral     | Lucas Henrique    |
 | 25/09/2017 | 1.1    | Usabilidade, Suportabilidade, Confiabilidade, Informações legais             | Romeu Antunes     |
-| 26/09/2017 | 1.1    | Menores correções e  melhorias na definição de usabilidade | Lucas Henrique
+| 26/09/2017 | 1.1    | Menores correções e  melhorias na definição de usabilidade | Lucas Henrique |
+| 26/09/2017 | 1.2    | Revisão do documento | Victor Moura |
 
 
 ### 1. Introdução 
@@ -15,56 +16,49 @@
 
 - Funcionalidade 
 - Usabilidade
-- Reliabidade
+- _Reliability_ (Confiabilidade)
 - Performance
 - Suportabilidade
 - Adicionais: Restrições de design, requisitos de implementação, requisitos de interface e requisitos físicos.
 
 #### 1.1 Finalidade
-<p align="justify"> A finalidade deste documento é listar os requisitos da plataforma de jogos Steam  que não estão explicitamente expostos no Documento de Especificação de Casos de Uso.</p>
+<p align="justify"> A finalidade deste documento é listar e caracterizar os requisitos não funcionais da plataforma de jogos Steam. Os requisitos funcionais são apresentados na Especificação de Casos de Uso.</p>
  
 #### 1.2 Escopo 
 <p align="justify">
-O Software Steam visa unificar a ideia de "rede social" e de "loja virtual" em uma só aplicação. Desse modo, a interação e a integração entre os jogos e os jogadores é amplificada de modo a garantir uma melhor experiência para o usuário que busca entretenimento no meio digital.
+O _software_ Steam visa unificar a ideia de rede social, loja virtual e plataforma de jogos em uma só aplicação. Dessa forma, é possível oferecer um serviço que unifica, da forma mais adequada, ambientes que compõem um ecossistema de lazer para seus usuários.
 </p>
 
 #### 1.3 Visão Geral
 <p align="justify">
-Este documento contém uma breve introdução ao Software Steam, levantando alguns pontos necessários para o entendimento do processo como um todo. Após isso, os requisitos definidos são expostos, de modo que este documenta sirva como uma base para o entendimento geral do Software Steam e suas necessidades.
-</p>
-
-
-### 2.0 Funcionalidade
-
-#### 2.1 Requisitos funcionais
-<p align="justify">
-
-</p>
-
-#### 2.2 Requisitos não funcionais
-<p align="justify">
-
+Este documento contém uma breve introdução ao software Steam, levantando alguns pontos necessários para o entendimento do processo como um todo. Após isso, os requisitos não abordados em outros artefatos são apresentados e definidos formalmente para que sejam devidamente considerados na fase de desenvolvimento.
 </p>
 
 ### 3.0 Usabilidade
 #### 3.1 Mensagens de Erro. 
 <p align="justify">
-Se o usuário tentar realizar uma ação inválida ou falha, o sistema deverá exibir mensagens de erro, com conteúdo suficiente para ajudá-lo a contornar o problema.
+Se o usuário tentar realizar uma ação inválida ou falha, o sistema deverá exibir mensagens de erro com conteúdo suficiente para ajudá-lo a contornar o problema.
 </p>
 
 #### 3.2 Facilidade de Uso.
 <p align="justify">
-O aplicativo é intuitivo o suficiente para que possa ser utilizado sem nenhum tipo de tratamento especial. A interatividade da aplicação permite com que os usuários baixem jogos ou aplicativos utilizando a loja Steam para facilitar o acesso a tais produtos visto que todos são vendidos online e de pronta entrega. Além disso, qualquer outra funcionalidade da aplicação deve ser clara e objetiva, de modo que qualquer usuário tenha uma curva de aprendizado mínima e uma experiência agradável desde o primeiro uso.
+A aplicação deve ser intuitiva o suficiente para que possa ser utilizada sem nenhum tipo de treinamento. A interatividade da aplicação deve permitir que os usuários baixem e joguem jogos ou aplicativos, facilitando o acesso a tais produtos visto que todos são vendidos online e não geram a necessidade de estoque, sendo fornecidos à pronta entrega. Além disso, qualquer outra funcionalidade da aplicação deve ser clara e objetiva, de modo que o usuário tenha uma curva de aprendizado mínima e uma experiência agradável desde o primeiro uso.
 </p>
 
 ### 4.0 Confiabilidade
+#### 4.1 Garantia de Armazenamento de Dados
 <p align="justify">
-A aplicação deve ser confiante o suficiente para que o usuário possa inserir dados pessoais com a garantia de que não haverá a o vazamento destes dados para terceiros e que seus dados monetários serão verificados e validados de maneira adequada.
+A aplicação deve ser capaz de manter dados pessoais dos usuários, jogos e aplicações oferecidos na loja e dados de configurações feitas pelos usuários.
 </p>
 
-#### 4.1 ...
+#### 4.2 Garantia de Confidencialidade de Dados
+<p align="justify">
+A aplicação deve manter o controle dos dados de cada usuário de tal forma que as informações privadas não estejam disponíveis para outros usuários.
+</p>
+
 ### 5.0 Desempenho
 <p align="justify">
+A aplicação, sempre que executada em hardware adequado, não deve interferir de forma negativa na experiência do usuário durante o seu uso.
 </p>
 
 #### 5.1 ...
@@ -73,13 +67,12 @@ A aplicação deve ser confiante o suficiente para que o usuário possa inserir 
 
 ### 6.0 Suportabilidade
 <p align="justify">
-A aplicação possui suporte para os seguintes sistemas operacionais e seus derivados: Mac OS, Linux, Windows 
+A aplicação deve funcionar nos sistemas operacionais: Windows XP ou superior, MacOS X 10.7 ou superior e Linux.
 </p>
 
-
-#### 6.1 ...
 ### 7.0 Restrições de Design
 <p align="justify">
+
 </p>
 
 #### 7.1...
