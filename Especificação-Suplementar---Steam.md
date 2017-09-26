@@ -57,7 +57,7 @@ A aplicação deve ser capaz de manter dados pessoais dos usuários, jogos e apl
 A aplicação deve manter o controle dos dados de cada usuário de tal forma que as informações privadas não estejam disponíveis para outros usuários.
 </p>
 
-#### 4.2 Garantia de Disponibilidade
+#### 4.3 Garantia de Disponibilidade
 <p align="justify">
 O sistema deve permanecer disponível sempre que possível, tendo o mínimo de interrupções o possível para não prejudicar a experiência de usuário. Apenas problemas no servidor e manutenções podem interromper o fornecimento do serviço. Para o caso de manutenções imprevistas, as mesmas devem ser resolvidas o mais rápido possível.
 </p>
