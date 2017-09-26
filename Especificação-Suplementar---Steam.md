@@ -1,9 +1,17 @@
-# Documento de especificação Suplementar
-# Steam  
-#### Data: 25/09/2017 - Versão: 1.0
-***
-### 1. Introdução
-Este documento tem como objetivo relatar os requisitos de sistema não cobertos pelo casos de uso no modelo de casos de uso. Esses requisitos são capturados com o auxílio do FURPS+:
+# Especificação Suplementar
+
+### Histórico de Revisões
+| Data       | Versão | Descrição            | Autor             |
+|:----------:|:------:|:--------------------:|:-----------------:|
+| 24/09/2017 | 0.0    | Criação do documento | Lucas Henrique    |
+| 24/09/2017 | 1.0    | Introdução, Finalidade, Escopo. Visão Geral     | Lucas Henrique    |
+| 25/09/2017 | 1.1    | Usabilidade, Suportabilidade, Confiabilidade, Informações legais             | Romeu Antunes      |
+
+
+### 1. Introdução 
+<p align="justify"> Este documento tem como objetivo relatar os requisitos de sistema não cobertos pelo casos de uso no modelo de casos de uso. Esses requisitos são capturados com o auxílio do FURPS+:
+</p>
+
 - Funcionalidade 
 - Usabilidade
 - Reliabidade
@@ -12,71 +20,133 @@ Este documento tem como objetivo relatar os requisitos de sistema não cobertos 
 - Adicionais: Restrições de design, requisitos de implementação, requisitos de interface e requisitos físicos.
 
 #### 1.1 Finalidade
-Primordialmente, têm-se como necessidade a complementação dos requisitos já definidos pelo modelo de casos de uso.
-
+<p align="justify"> A finalidade deste documento é listar os requisitos da plataforma de jogos Steam  que não estão explicitamente expostos no Documento de Especificação de Casos de Uso.</p>
+ 
 #### 1.2 Escopo 
+<p align="justify">
 O Software Steam visa unificar a ideia de "rede social" e de "loja virtual" em uma só aplicação. Desse modo, a interação e a integração entre os jogos e os jogadores é amplificada de modo a garantir uma melhor experiência para o usuário que busca entretenimento no meio digital.
+</p>
 
 #### 1.3 Visão Geral
+<p align="justify">
 Este documento contém uma breve introdução ao Software Steam, levantando alguns pontos necessários para o entendimento do processo como um todo. Após isso, os requisitos definidos são expostos, de modo que este documenta sirva como uma base para o entendimento geral do Software Steam e suas necessidades.
-***
+</p>
+
+
 ### 2.0 Funcionalidade
 
 #### 2.1 Requisitos funcionais
-Os requisitos funcionais foram levantados através do modelo de casos de uso.
+<p align="justify">
+
+</p>
 
 #### 2.2 Requisitos não funcionais
-placeholder
-***
-### 3.0 Usabilidade
-placeholder
+<p align="justify">
 
-#### 3.1 ...
-***
+</p>
+
+### 3.0 Usabilidade
+#### 3.1 Mensagens de Erro. 
+<p align="justify">
+Se o usuário tentar realizar uma ação inválida ou falha, o sistema deverá exibir mensagens de erro, com conteúdo suficiente para ajudá-lo a contornar o problema.
+</p>
+
+#### 3.2 Facilidade de Uso.
+<p align="justify">
+O aplicativo é intuitivo o suficiente para que possa ser utilizado sem nenhum tipo de tratamento especial. A interetividade da aplicação permite com que os usuários baixem jogos ou aplicativos utilizando a loja steam para facilitar o acesso a tais produtos visto que todos são vendidos online e de pronta entrega. 
+</p>
+
 ### 4.0 Confiabilidade
-placeholder
+<p align="justify">
+A aplicação deve ser confiante o suficiente para que o usuário possa inserir dados pessoais com a garantia de que não haverá a o vazamento destes dados para terceiros e que seus dados monetários serão verificados e validados de maneira adequada.
+</p>
 
 #### 4.1 ...
-***
 ### 5.0 Desempenho
-placeholder
+<p align="justify">
+</p>
 
 #### 5.1 ...
-***
+<p align="justify">
+</p>
+
 ### 6.0 Suportabilidade
-placeholder
+<p align="justify">
+A aplicação possui suporte para os seguintes sistemas operacionais e seus derivados: Mac OS, Linux, Windows 
+</p>
+
 
 #### 6.1 ...
-***
 ### 7.0 Restrições de Design
-placeholder
+<p align="justify">
+</p>
 
 #### 7.1...
-***
 ### 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
-placeholder
-***
+<p align="justify">
+</p>
+
 ### 9. Componentes Adquiridos
-??? placeholder
-***
+
 ### 10. Interfaces
-placeholder
+<p align="justify">
+
+</p>
 
 #### 10.1 Interfaces de usuário
-placeholder
-#### 10.2 Interfaces de hardware
-placeholder
-#### 10.3 Interfaces de software
-placeholder
-#### 10.4 Interfaces de comunicação
-placeholder
-***
-### 11.0 Requisitos de Licenciamento
-placeholder
-***
-### 12.0 Observações Legais, de Copyright e Outras
-placeholder
+<p align="justify">
+</p>
 
-***
+#### 10.2 Interfaces de hardware
+<p align="justify">
+</p>
+
+#### 10.3 Interfaces de software
+<p align="justify">
+</p>
+
+#### 10.4 Interfaces de comunicação
+<p align="justify">
+</p>
+
+### 11.0 Requisitos de Licenciamento
+<p align="justify">
+Software com linceça exclusiva do proprietário. Neste caso a companhia <a href="http://www.valvesoftware.com/"> Valve </a>
+</p>
+
+### 12.0 Informações Legais
+#### Copyright
+<p align="justify">
+© 2017 Valve Corporation. Todos os direitos reservados. Valve, o logótipo da Valve, Half-Life, o logótipo de Half-Life, o logótipo de Lambda, Steam, o logótipo do Steam, Team Fortress, o logótipo de Team Fortress, Opposing Force, Day of Defeat, o logótipo de Day of Defeat, Counter-Strike, o logótipo de Counter-Strike, Source, o logótipo de Source, Counter-Strike: Condition Zero, Portal, o logótipo de Portal, Dota, o logótipo de Dota 2 e Defense of the Ancients são marcas comerciais e/ou marcas comerciais registadas da Valve Corporation. Todas as outras marcas comerciais são propriedade dos respetivos titulares.
+</p>
+
+#### Política da Valve Referente a Vídeos
+<p align="justify">
+Incentivamos nossos usuários a fazer vídeos usando o conteúdo de jogos da Valve, como detonados e vídeos instrucionais ou filmes SFM. Não temos problemas em publicar esses vídeos em nosso site, YouTube ou serviços semelhantes de compartilhamento de vídeos. Não temos problemas com o uso dos recursos de nossos jogos (ex.: voz, música, itens) e sua distribuição separada.
+</p>
+<p align="justify">
+O uso de nosso conteúdo em vídeos deve ser não comercial. Com isso, queremos dizer que você não pode cobrar para que os usuários assistam ou acessem seus vídeos. Você também não pode vender nem licenciar seus vídeos a terceiros em troca de pagamento de qualquer espécie.
+</p>
+<p align="justify">
+Você tem a liberdade de monetizar seus vídeos por meio do programa de parcerias do YouTube e de programas semelhantes em outros sites de compartilhamento de vídeos. Não peça que escrevamos para o YouTube e que digamos que não temos problemas com a publicação de um vídeo específico que usa conteúdo da Valve. Não é possível responder a todas as solicitações desse tipo. Indique-os para esta página.
+</p>
+<p align="justify">
+É claro que esta política se aplica somente ao conteúdo da Valve. Se você incluir o conteúdo de outra pessoa em seu vídeo, como música, terá que obter permissão de seu proprietário. 
+</p>
+
+#### Avisos Legais de Terceiros
+<p align="justify">
+O Steam e outros produtos da Valve distribuídos pelo Steam utilizam alguns materiais de terceiros que exigem notificações sobre os seus termos de licenciamento. 
+Podes encontrar uma lista destas notificações no ficheiro ThirdPartyLegalNotices.doc, distribuído com o cliente Steam e/ou um produto específico da Valve. Nas situações em que os termos de licenciamento exigirem que a Valve disponibilize o código-fonte para redistribuição, o código pode ser encontrado aqui.
+</p>
+
+#### Alegações de Violação dos Direitos Autorais
+<p align="justify">
+A Valve respeita os direitos de propriedade intelectual de terceiros, e nós pedimos a todos os utilizadores dos nossos serviços e sites de internet que procedam da mesma forma. Se o utilizador achar que o seu trabalho foi reproduzido num dos nossos serviços ou sites de internet de maneira que constitua violação de direitos autorais, o utilizador pode notificar a Valve através desta página.
+
+O utilizador pode obter mais informações sobre a lei de direitos autorais dos EUA no Departamento de Direitos Autorais dos Estados Unidos http://lcweb.loc.gov/copyright/ 
+</p>
+
 ### 13.0 Padrões Aplicáveis
-placeholder
+<p align="justify">
+</p>

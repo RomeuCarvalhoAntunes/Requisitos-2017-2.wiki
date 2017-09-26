@@ -9,6 +9,8 @@
 
 ### [Especificações de Caso de Uso](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%B5es-de-Caso-de-Uso)
 
+### [Especificação Suplementar](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%A3o-Suplementar---Steam)
+
 ### [Diagramas de Caso de Uso](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Diagramas-de-Caso-de-Uso)
 
 ## Documentos
