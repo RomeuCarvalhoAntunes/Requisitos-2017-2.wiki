@@ -65,7 +65,6 @@ O sistema deve permanecer disponível sempre que possível, tendo o mínimo de i
 ### 5.0 Desempenho
 <p align="justify">
 A aplicação, sempre que executada em hardware adequado, não deve interferir de forma negativa na experiência do usuário durante o seu uso.
-O tempo de resposta para um comando da aplicação não deve exceder 5 segundos.
 </p>
 
 ### 6.0 Suportabilidade
@@ -77,6 +76,10 @@ A aplicação deve funcionar nos sistemas operacionais: Windows XP ou superior, 
 <p align="justify">
 O design do sistema deverá estar em conformidade com os padrões pré-definidos pela empresa.
 </p>
+
+#### 7.1 Navegação web
+A aplicação deverá possibilitar a navegação de páginas web para que haja interação direta com o site da Steam.
+
 
 ### 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 <p align="justify">
@@ -104,7 +107,7 @@ O servidor da aplicação deverá ser capaz de manter uma conexão estável com 
 
 #### 10.3 Interfaces de software
 <p align="justify">
-A aplicação deverá ser construida em C++.
+A aplicação deverá ser construída em C++.
 </p>
 
 #### 10.4 Interfaces de comunicação
