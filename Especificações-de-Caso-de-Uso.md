@@ -8,7 +8,7 @@
 | 19/09/2017 | 1.0    | UC04, UC05, UC08     | Lucas Henrique    |
 | 19/09/2017 | 1.1    | UC11, UC09           | Arthur Assis      |
 | 20/09/2017 | 1.2    | UC06, UC07, UC10     | Romeu Antunes     |
-| 20/09/2017 | 1.3    | Histórico de reviões | Romeu Antunes     |
+| 20/09/2017 | 1.3    | Histórico de revisões | Romeu Antunes     |
 | 20/09/2017 | 1.4    | Índice               | Romeu Antunes     |
 | 20/09/2017 | 1.5    | UC12, UC13           | Arthur Assis      |
 
