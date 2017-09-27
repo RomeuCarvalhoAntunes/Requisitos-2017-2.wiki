@@ -1,6 +1,6 @@
-Duração da Sprint: 2 Semanas
+##### Duração da Sprint: 2 Semanas
 
-Scrum Master: Victor Moura
+##### Scrum Master: Victor Moura
 
 ## _User Stories_
 
