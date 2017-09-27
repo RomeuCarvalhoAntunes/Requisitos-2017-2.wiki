@@ -14,7 +14,7 @@
 | | Loja | jogador | realizar pagamento | poder finalizar minha compra | | Alta | Não implementado |
 | | Loja | jogador | buscar jogos do meu interesse | que eu possa ter acesso à página do jogo | | Alta | Não implementado |
 | | Loja | jogador | adicionar um jogo ao meu carrinho de compras | poder comprar o jogo | | Alta | Não implementado |
-| | Loja | jogador | buscar jogos de interesse dos meus amigos | eu poder comprar o jogo para ele | | Media | Não implementado |
+| | Loja | jogador | buscar jogos de interesse dos meus amigos | eu poder comprar o jogo para ele | | Baixa | Não implementado |
 | | Loja | jogador | comprar jogo como presente | poder enviar a um amigo meu | | Baixa | Não implementado |
 | | Loja | jogador | solicitar reembolso de um jogo | poder ter meu dinheiro de volta | | Media | Não implementado |
 | | Loja | jogador | ativar um jogo por chave externa | não precisar comprar o jogo pela loja Steam | | Media | Não implementado |
