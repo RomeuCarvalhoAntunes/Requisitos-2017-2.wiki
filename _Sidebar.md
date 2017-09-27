@@ -25,3 +25,4 @@
 
 ### [Backlog da Sprint #1](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-da-Sprint-%231)
 
+### [Backlog da Sprint #2](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-da-Sprint-%232)
