@@ -4,13 +4,23 @@
 | | Lista de desejos | jogador | visualizar a minha lista de desejos | poder comprar um item previamente salvo | | Baixa | Não implementado |
 | | Lista de desejos | jogador | visualizar a lista de desejos dos meus amigos | poder comprar um item previamente salvo por ele | | Baixa | Não implementado |
 | | Jogos | jogador | ver a lista de amigos que possuem os jogos que eu quero jogar | convidá-los a jogar comigo | | Media | Não implementado |
+| | Jogos | jogador | instalar um jogo no meu computador | que eu possa jogá-lo | | Alta | Não implementado |
+| | Jogos | jogador | desinstalar um jogo do meu computador | que eu possa liberar armazenamento | | Alta | Não implementado |
+| | Jogos | jogador | iniciar um jogo da minha biblioteca | que eu possa jogar o jogo | | Alta | Não implementado |
 | | Jogos | jogador | enviar convite para um amigo | podermos jogar juntos | | Media | Não implementado |
 | | Jogos | jogador | aceitar convite de um amigo | podermos jogar juntos | | Media | Não implementado |
 | | Jogos | jogador | adicionar um amigo | podermos interagir por meio da Steam | | Media | Não implementado |
+| | Loja | jogador | comprar jogo | poder ter acesso à ele | | Alta | Não implementado |
+| | Loja | jogador | realizar pagamento | poder finalizar minha compra | | Alta | Não implementado |
 | | Loja | jogador | buscar jogos do meu interesse | que eu possa ter acesso à página do jogo | | Alta | Não implementado |
 | | Loja | jogador | adicionar um jogo ao meu carrinho de compras | poder comprar o jogo | | Alta | Não implementado |
 | | Loja | jogador | buscar jogos de interesse dos meus amigos | eu poder comprar o jogo para ele | | Media | Não implementado |
 | | Loja | jogador | comprar jogo como presente | poder enviar a um amigo meu | | Baixa | Não implementado |
+| | Loja | jogador | solicitar reembolso de um jogo | poder ter meu dinheiro de volta | | Media | Não implementado |
+| | Loja | jogador | ativar um jogo por chave externa | não precisar comprar o jogo pela loja Steam | | Media | Não implementado |
+| | Loja | jogador | visualizar avaliação dos jogos que eu pretendo comprar | ter acesso à opinião de outros jogadores | | Media | Não implementado |
+| | Loja | jogador | avaliar um jogo que eu comprei | outros jogadores terem acesso à minha opinião | | Media | Não implementado |
+| | Loja | desenvolvedor | responder às avaliações do meu jogo | responder questionamentos dos avaliadores | | Media | Não implementado |
 | | Conta Steam | usuário | criar uma conta Steam | ter acesso aos recursos do meu interesse | | Alta | Não implementado |
 | | Conta Steam | usuário | realizar login na minha conta Steam | ter acesso aos recursos do meu interesse | | Alta | Não implementado |
 | | Steam Direct | desenvolvedor | participar de um processo de envio de jogo à Steam | disponibilizar meu produto na Steam | | Alta | Não implementado |
