@@ -1,8 +1,8 @@
-## _User Stories_
-
 Duração da Sprint: 2 Semanas
 
 Scrum Master: Victor Moura
+
+## _User Stories_
 
 #### Eu, como usuário, desejo criar uma minha conta Steam para ter acesso aos recursos do meu interesse
 - Criar conta Steam
