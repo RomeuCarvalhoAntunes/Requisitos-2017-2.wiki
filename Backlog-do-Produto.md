@@ -1,5 +1,16 @@
 Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor Falcão
-
+## _Épicas_
+- Como um usuário, eu desejo ter uma lista de desejos para poder manter meus produtos favoritos e comprá-los mais tarde.
+- Como um usuário, eu desejo jogar jogos para meu entretenimento.
+- Como um usuário, eu desejo convidar meus amigos para jogar comigo.
+- Como um usuário, eu desejo comprar jogos do meu interesse.
+- Como um usuário, eu desejo comprar jogos para os meus amigos.
+- Como um usuário, eu desejo ter uma conta Steam.
+- Como um desenvolvedor, desejo integrar meu jogo com os serviços Steam.
+- Como um desenvolvedor, desejo disponibilizar um jogo meu na Steam.
+- Como um jogador, desejo participar de um sistema de avaliação de jogos.
+ 
+## _User Stories_
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
 | | Lista de desejos | jogador | adicionar jogo à lista de desejos | poder salvar meus produtos desejados e comprá-los posteriormente | | Baixa | Não implementado |
