@@ -15,7 +15,7 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 | | Loja | visitante | visualizar loja Steam | poder ter acesso aos produtos oferecidos | | Alta | Não implementado |
 | | Loja | jogador | comprar jogo | poder ter acesso à ele | | Alta | Não implementado |
 | | Loja | jogador | realizar pagamento | poder finalizar minha compra | | Alta | Não implementado |
-| | Loja | jogador | buscar jogos do meu interesse | que eu possa ter acesso à página do jogo | | Alta | Não implementado |
+| | Loja | visitante | buscar jogos do meu interesse | que eu possa ter acesso à página do jogo | | Alta | Não implementado |
 | | Loja | jogador | adicionar um jogo ao meu carrinho de compras | poder comprar o jogo | | Alta | Não implementado |
 | | Loja | jogador | buscar jogos de interesse dos meus amigos | eu poder comprar o jogo para ele | | Baixa | Não implementado |
 | | Loja | jogador | comprar jogo como presente | poder enviar a um amigo meu | | Baixa | Não implementado |
