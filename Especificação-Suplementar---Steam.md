@@ -9,10 +9,11 @@
 | 26/09/2017 | 1.1    | Menores correções e  melhorias na definição de usabilidade | Lucas Henrique |
 | 26/09/2017 | 1.2    | Revisão do documento | Victor Moura |
 | 26/09/2017 | 1.3    | Revisão do documento | Lucas Henrique |
+| 27/09/2017 | 1.4    | Revisão e preparação para apresentação | Vitor Falcão |
 
 
 ### 1. Introdução 
-<p align="justify"> Este documento tem como objetivo relatar os requisitos de sistema não cobertos pelo casos de uso no modelo de casos de uso. Esses requisitos são capturados com o auxílio do FURPS+:
+<p align="justify"> Este documento tem como objetivo relatar os requisitos de sistema não cobertos pelo casos de uso. Esses requisitos são capturados com o auxílio do FURPS+:
 </p>
 
 - Funcionalidade 
@@ -43,7 +44,7 @@ Se o usuário tentar realizar uma ação inválida ou falha, o sistema deverá e
 
 #### 3.2 Facilidade de Uso.
 <p align="justify">
-A aplicação deve ser intuitiva o suficiente para que possa ser utilizada sem nenhum tipo de treinamento. A interatividade da aplicação deve permitir que os usuários baixem e joguem jogos ou aplicativos, facilitando o acesso a tais produtos visto que todos são vendidos online e não geram a necessidade de estoque, sendo fornecidos à pronta entrega. Além disso, qualquer outra funcionalidade da aplicação deve ser clara e objetiva, de modo que o usuário tenha uma curva de aprendizado mínima e uma experiência agradável desde o primeiro uso.
+A aplicação deve ser intuitiva o suficiente para que possa ser utilizada sem nenhum tipo de treinamento. A interatividade da aplicação deve permitir que os usuários baixem e joguem ou utilizem aplicativos, facilitando o acesso a tais produtos visto que todos são vendidos online e não geram a necessidade de estoque, sendo fornecidos à pronta entrega. Além disso, qualquer outra funcionalidade da aplicação deve ser clara e objetiva, de modo que o usuário tenha uma curva de aprendizado mínima e uma experiência agradável desde o primeiro uso.
 </p>
 
 ### 3. Confiabilidade
