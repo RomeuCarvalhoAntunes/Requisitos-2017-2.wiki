@@ -12,6 +12,33 @@
 | 27/09/2017 | 1.4    | Revisão e preparação para apresentação | Vitor Falcão |
 | 28/09/2017 | 1.4    | Revisão Geral | Romeu Antunes |
 
+---
+### Índice
+[1. Introdução](#1-introdução)
+
+[2. Usabilidade](#2-usabilidade)
+
+[3. Confiabilidade](#3-confiabilidade)
+
+[4. Desempenho](#4-desempenho)
+
+[5. Suportabilidade](#5-suportabilidade)
+
+[6. Restrições de Design](#6-restrições-de-design)
+
+[7. Requisitos de Sistema](#7requisitos-de-sistema)
+
+[8. Componentes Adquiridos](#8-componentes-adquiridos)
+
+[9. Interfaces](#9-interfaces)
+
+[10. Requisitos de Licenciamento](#10-requisitos-de-licenciamento)
+
+[11. Informações Legais](#11-informações-legais)
+
+[12. Padrões Aplicáveis](#12-padrões-aplicáveis)
+
+------
 
 ### 1. Introdução 
 <p align="justify"> Este documento tem como objetivo relatar os requisitos de sistema não cobertos pelo casos de uso. Esses requisitos são capturados com o auxílio do FURPS+:
@@ -88,7 +115,8 @@ O design do sistema deverá estar em conformidade com os padrões pré-definidos
 A aplicação deverá possibilitar a navegação de páginas web para que haja interação direta com o site da Steam.
 
 
-### 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+### 7. Requisitos de Sistema 
+#### 7.1 Ajuda e de Documentação de Usuário On-line
 <p align="justify">
 Além do aplicativo geral, uma página de suporte ao usuário deverá ser mantida para eventuais dúvidas. Essa página deve cobrir dúvidas gerais sobre a aplicação e suas funcionalidades, além de um fórum exclusivo para cada jogo distribuído pela aplicação.
 </p>
