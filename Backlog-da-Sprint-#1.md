@@ -4,12 +4,12 @@
 
 ## _User Stories_
 
-#### Eu, como usuário, desejo criar uma minha conta Steam para ter acesso aos recursos do meu interesse
+#### Eu, como usuário, desejo criar uma conta Steam para ter acesso aos recursos do meu interesse
 - Criar conta Steam
 
 Prioridade: Alta
 #### Eu, como usuário, desejo acessar minha conta Steam para ter acesso aos recursos do meu interesse
-- Login na conta Steam
+- *Login* na conta Steam
 
 Prioridade: Alta
 #### Eu, como visitante, desejo visualizar loja Steam para ter acesso aos produtos oferecidos
