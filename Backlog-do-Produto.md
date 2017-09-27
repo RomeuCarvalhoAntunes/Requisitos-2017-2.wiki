@@ -10,6 +10,7 @@
 | | Jogos | jogador | enviar convite para um amigo | podermos jogar juntos | | Media | Não implementado |
 | | Jogos | jogador | aceitar convite de um amigo | podermos jogar juntos | | Media | Não implementado |
 | | Jogos | jogador | adicionar um amigo | podermos interagir por meio da Steam | | Media | Não implementado |
+| | Loja | visitante | visualizar loja Steam | poder ter acesso aos produtos oferecidos | | Alta | Não implementado |
 | | Loja | jogador | comprar jogo | poder ter acesso à ele | | Alta | Não implementado |
 | | Loja | jogador | realizar pagamento | poder finalizar minha compra | | Alta | Não implementado |
 | | Loja | jogador | buscar jogos do meu interesse | que eu possa ter acesso à página do jogo | | Alta | Não implementado |
