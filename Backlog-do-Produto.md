@@ -11,3 +11,7 @@
 | | Loja | jogador | adicionar um jogo ao meu carrinho de compras | poder comprar o jogo | | Alta | Não implementado |
 | | Loja | jogador | buscar jogos de interesse dos meus amigos | eu poder comprar o jogo para ele | | Media | Não implementado |
 | | Loja | jogador | comprar jogo como presente | poder enviar a um amigo meu | | Baixa | Não implementado |
+| | Conta Steam | usuário | criar uma conta Steam | ter acesso aos recursos do meu interesse | | Alta | Não implementado |
+| | Conta Steam | usuário | realizar login na minha conta Steam | ter acesso aos recursos do meu interesse | | Alta | Não implementado |
+| | Steam Direct | desenvolvedor | participar de um processo de envio de jogo à Steam | disponibilizar meu produto na Steam | | Alta | Não implementado |
+| | Steamworks | desenvolvedor | vincular meu jogo aos serviços Steam | tornar meu jogo compatível com a Steam | | Alta | Não implementado |
