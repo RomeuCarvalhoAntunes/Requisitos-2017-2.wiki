@@ -10,6 +10,7 @@
 | 26/09/2017 | 1.2    | Revisão do documento | Victor Moura |
 | 26/09/2017 | 1.3    | Revisão do documento | Lucas Henrique |
 | 27/09/2017 | 1.4    | Revisão e preparação para apresentação | Vitor Falcão |
+| 28/09/2017 | 1.4    | Revisão Geral | Romeu Antunes |
 
 
 ### 1. Introdução 
@@ -36,6 +37,11 @@ O <i>software</i> Steam visa unificar a ideia de rede social, loja virtual e pla
 Este documento contém uma breve introdução ao software Steam, levantando alguns pontos necessários para o entendimento do processo como um todo. Após isso, os requisitos não abordados em outros artefatos são apresentados e definidos formalmente para que sejam devidamente considerados na fase de desenvolvimento.
 </p>
 
+#### 1.4 Definições, Acrônimos e Abreviações
+* <p align="justify">FURPS+ - Acrônimo para Funcionalidade, Usabilidade, _Reliability_ (Confiabilidade), Performance e Suportabilidade, o “+” do acrônimo engloba outros requisitos não-funcionais.
+
+
+ 
 ### 2. Usabilidade
 #### 3.1 Mensagens de Erro. 
 <p align="justify">
@@ -60,7 +66,7 @@ A aplicação deve manter o controle dos dados de cada usuário de tal forma que
 
 #### 3.3 Garantia de Disponibilidade
 <p align="justify">
-O sistema deve permanecer disponível sempre que possível, tendo o mínimo de interrupções o possível para não prejudicar a experiência de usuário. Apenas problemas no servidor e manutenções podem interromper o fornecimento do serviço. Para o caso de manutenções imprevistas, as mesmas devem ser resolvidas o mais rápido possível.
+O sistema deve permanecer disponível sempre que possível, tendo o mínimo de interrupções  possível para não prejudicar a experiência de usuário. Apenas problemas no servidor e manutenções podem interromper o fornecimento do serviço. Para o caso de manutenções imprevistas, as mesmas devem ser resolvidas o mais rápido possível.
 </p>
 
 ### 4. Desempenho
@@ -84,7 +90,7 @@ A aplicação deverá possibilitar a navegação de páginas web para que haja i
 
 ### 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 <p align="justify">
-Além do aplicativo geral, uma página de suporte ao usuário deverá ser mantida para eventuais dúvidas. Essa página deve cobrir dúvidas gerais sobre a aplicação e suas funcionalidades, além de um fórum exclusivo para cada jogo distribuido pela aplicação.
+Além do aplicativo geral, uma página de suporte ao usuário deverá ser mantida para eventuais dúvidas. Essa página deve cobrir dúvidas gerais sobre a aplicação e suas funcionalidades, além de um fórum exclusivo para cada jogo distribuído pela aplicação.
 </p>
 
 ### 8. Componentes Adquiridos
