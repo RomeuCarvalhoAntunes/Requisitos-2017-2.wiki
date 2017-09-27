@@ -5,11 +5,11 @@
 ## _User Stories_
 
 #### Eu, como usuário, desejo comprar jogo para poder ter acesso à ele
-- Realizar compra dos itens no carrinho
+- Realizar compra dos itens do carrinho
 
 Prioridade: Alta
 #### Eu, como visitante, desejo buscar jogos do meu interesse para que eu possa ter acesso à página do jogo
-- Busca na loja Steam
+- Buscar na loja Steam
 
 Prioridade: Alta
 #### Eu, como jogador, desejo instalar um jogo no meu computador para que eu possa jogá-lo
