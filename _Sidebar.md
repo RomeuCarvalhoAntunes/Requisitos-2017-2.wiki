@@ -19,6 +19,8 @@
 
 ### [Backlog do Produto](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto)
 
+### [I* Goals](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-iStar---Goals)
+
 ## Planejamento
 
 ### [30 de agosto a 4 de setembro](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/30-de-agosto-a-4-de-setembro)
