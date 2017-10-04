@@ -4,4 +4,4 @@
 
 ## Hardgoal - Jogos Sejam comprados pelo Usuário.  
 
-![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/commit/39a0d000399cf23b579c941ab64cc6a66459c048)
+![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Strategic%20Dependency%20Diagram/-Hardgoal%20-%20Jogos%20Sejam%20comprados%20pelo%20Usu%C3%A1rio.png)
