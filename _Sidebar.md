@@ -13,6 +13,8 @@
 
 ### [Diagramas de Caso de Uso](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Diagramas-de-Caso-de-Uso)
 
+### [Diagramas I*](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Diagramas-I*)
+
 ## Documentos
 
 ### [Requisitos e pre rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-e-pr%C3%A9-rastreabilidade)
