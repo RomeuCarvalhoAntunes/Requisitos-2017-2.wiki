@@ -1,6 +1,7 @@
-De acordo com a metodologia iStar, os requisitos foram classificados como "Objetivos". Esses objetivos foram divididos entre Hardgoals e Softgoals.
-Os Hardgoals são definidos como objetivos binários, ou seja, objetivos que são ou não cumpridos, sem nenhum tipo de contestação.
+<p align="justify"> De acordo com a metodologia iStar, os requisitos foram classificados como "Objetivos". Esses objetivos foram divididos entre Hardgoals e Softgoals.
+Os Hardgoals são definidos como objetivos binários, ou seja, objetivos que são ou não cumpridos, sem nenhum tipo de contestação. 
 Já os softgoals tem um viés mais subjetivo, de modo que o seu cumprimento possa ser discutido e reavaliado por diferentes pontos de vista.
+</p>
 
 # Steam
 
