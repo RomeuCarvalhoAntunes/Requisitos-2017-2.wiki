@@ -76,9 +76,9 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Permite que o usuário visualize a loja Steam.
+**Descrição:** Permite que o visitante visualize a loja Steam.
 
-**Ator:** Usuário
+**Ator:** Visitante
 
 **Pré-condições:**
 
@@ -90,8 +90,8 @@
 
 **Fluxo principal:**
 
-    1. Usuário acessa a opção "Loja"
-    2. Usuário é redirecionado para a loja
+    1. Visitante acessa a opção "Loja"
+    2. Visitante é redirecionado para a loja
 
 <br />
 <br />
