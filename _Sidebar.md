@@ -15,6 +15,8 @@
 
 ### [Diagramas I*](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Diagramas-I*)
 
+### [NFR Framework](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/NFR-Framework)
+
 ## Documentos
 
 ### [Requisitos e pre rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-e-pr%C3%A9-rastreabilidade)
