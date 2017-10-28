@@ -19,3 +19,10 @@ Este RichPicture tem como o objetivo representar o processo e as possibilidades 
 usuário em um nível superficial.
 </p>
 [[https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Cliente_1.3.jpg]]
+
+## RichPicture Fluxo de Visitante
+<p align="justify">
+Este RichPicture tem como o objetivo representar o processo e as possibilidades disponíveis para o 
+visitante em um nível superficial.
+</p>
+[[https://raw.githubusercontent.com/RomeuCarvalhoAntunes/Requisitos-2017-2/master/RichPicture/RichPicture-Steam-Visitante_1.0.png]]
