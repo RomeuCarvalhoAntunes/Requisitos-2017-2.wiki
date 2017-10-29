@@ -12,6 +12,7 @@ Inicialmente, a equipe revisou todo o documento, de modo que cada um redigisse u
 Por fim, identificou-se como falhas ou erros:
 - Falta do caso de uso: Criar conta
 - Links errados
+- Inconsistência entre termos: Usuário/Jogador
 
 # Validação
 #todo
