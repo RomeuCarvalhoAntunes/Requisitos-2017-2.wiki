@@ -12,6 +12,7 @@
 | 20/09/2017 | 1.4    | Índice               | Romeu Antunes     |
 | 20/09/2017 | 1.5    | UC12, UC13           | Arthur Assis      |
 | 29/10/2017 | 1.6    | UC17, revisões       | Lucas Henrique    |
+| 29/10/2017 | 1.7    | Trocando termo Usuário -> Jogador   | Lucas Henrique    |
 
 
 # Índice
@@ -41,25 +42,25 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Permite que o usuário faça sua avaliação quanto a um jogo comprado.
+**Descrição:** Permite que o jogador faça sua avaliação quanto a um jogo comprado.
 
-**Ator:** Usuário
+**Ator:** Jogador
 
 **Pré-condições:**
 
-* Usuário com _login_ efetuado
+* Jogador com _login_ efetuado
 * Conexão estável com a internet
-* Usuário deve possuir o jogo que deseja avaliar
+* Jogador deve possuir o jogo que deseja avaliar
 
 **Pós-condições:**
 
-* Avaliação do usuário enviada para a página de jogo e/ou desenvolvedores
+* Avaliação do jogador enviada para a página de jogo e/ou desenvolvedores
 
 **Fluxo principal:**
 
-    1. Usuário acessa página do jogo que deseja avaliar
+    1. O jogador acessa página do jogo que deseja avaliar
     2. É selecionado um botão para efetuar avaliação
-    3. O usuário escolhe entre as opções: gostei ou não gostei
+    3. O jogador escolhe entre as opções: gostei ou não gostei
     4. Ele opcionalmente escreve uma mensagem explicando seu ponto de vista
     5. Seleciona a opção "tornar avaliação pública para todos" ou não
     6. Envia a avaliação [FA01]
@@ -69,7 +70,7 @@
 **Fluxo Alternativo FA01:** Avaliação cancelada
 
     1. Não é feito o envio da avaliação
-    2. Usuário redirecionado para a página do jogo
+    2. O jogador redirecionado para a página do jogo
 
 <br />
 <br />
@@ -102,24 +103,24 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Permite que o usuário inicialize e jogue um jogo desejado.
+**Descrição:** Permite que o jogador inicialize e jogue um jogo desejado.
 
-**Ator:** Usuário
+**Ator:** Jogador
 
 **Pré-condições:**
 
-* Usuário possuir o jogo desejado
+* Jogador possuir o jogo desejado
 
 **Pós-condições:**
 
-* Usuário ter o jogo inicializado
+* Jogador ter o jogo inicializado
 
 **Fluxo principal:**
 
-    1. Usuário seleciona a opção "Biblioteca"
-    2. Usuário é redirecionado para a Biblioteca
-    3. Usuário seleciona o jogo que deseja jogar
-    4. Usuário clica no botão Jogar [FA01]
+    1. Jogador seleciona a opção "Biblioteca"
+    2. Jogador é redirecionado para a Biblioteca
+    3. Jogador seleciona o jogo que deseja jogar
+    4. Jogador clica no botão Jogar [FA01]
     6. Abre-se uma janela com informações da execução
     5. Jogo é inicializado [Possível exceção: FE01]
 
@@ -135,7 +136,7 @@
 **Fluxo de Exceção FE01:** Jogo não pode ser executado
 
     1. A janela com informações de execução é encerrada
-    2. O motivo da não execução é apresentada em forma de alerta ao usuário
+    2. O motivo da não execução é apresentada em forma de alerta ao jogador
     3. O caso de uso é encerrado
 
 <br />
@@ -146,29 +147,29 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Permite que o usuário inclua um usuário à sua lista de amigos.
+**Descrição:** Permite que o jogador inclua um jogador à sua lista de amigos.
 
-**Ator:** Usuário
+**Ator:** Jogador
 
 **Pré-condições:**
 
-* Usuário com _login_ efetuado
+* Jogador com _login_ efetuado
 * Conexão estável com a internet
 
 **Pós-condições:**
 
-* Usuário envia pedido de amizade ao seu amigo.
+* Jogador envia pedido de amizade ao seu amigo.
 
 **Fluxo principal:**
 
-    1. Usuário seleciona opção "Adicionar à lista de amigos".
-    2. Usuário busca pelo usuário a ser adicionado [FE01].
-    3. Usuário seleciona o botão Adicionar como amigo.
-    4. O amigo (Usuário) recebe a notificação de convite de amizade.
+    1. Jogador seleciona opção "Adicionar à lista de amigos".
+    2. Jogador busca pelo jogador a ser adicionado [FE01].
+    3. Jogador seleciona o botão Adicionar como amigo.
+    4. O amigo (jogador) recebe a notificação de convite de amizade.
 
 <br />
 
-**Fluxo de Exceção FE01:** Usuário não encontrado
+**Fluxo de Exceção FE01:** Jogador não encontrado
 
     1. Não é exibido nenhum resultado na tela
     2. Retoma-se o fluxo principal na etapa 2
@@ -180,24 +181,24 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Permite que o usuário convide seus amigos para jogar com ele.
+**Descrição:** Permite que o jogador convide seus amigos para jogar com ele.
 
-**Ator:** Usuário
+**Ator:** Jogador
 
 **Pré-condições:**
 
-* Usuário com _login_ efetuado
+* Jogador com _login_ efetuado
 * Conexão estável com a internet
-* Usuário deve possuir o jogo que deseja jogar com seu amigo.
+* Jogador deve possuir o jogo que deseja jogar com seu amigo.
 * O jogo deve estar em execução.
 
 **Pós-condições:**
 
-* Amigo do usuário ter um convite recebido.
+* Amigo do jogador ter um convite recebido.
 
 **Fluxo principal:**
 
-    1. Usuário seleciona a opção "Convidar para jogar".
+    1. Jogador seleciona a opção "Convidar para jogar".
     2. Um convite é enviado ao amigo selecionado.
 
 <br />
@@ -208,29 +209,29 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Permite que o usuário adicione um produto da loja à lista de desejos.
+**Descrição:** Permite que o jogador adicione um produto da loja à lista de desejos.
 
-**Ator:** Usuário
+**Ator:** Jogador
 
 **Pré-condições:**
 
-* Usuário com _login_ efetuado
+* Jogador com _login_ efetuado
 * Conexão estável com a internet
 
 **Pós-condições:**
 
-* Produto adicionado na lista de desejos do usuário.
+* Produto adicionado na lista de desejos do jogador.
 
 **Fluxo principal:**
 
-    1. Usuário acessa a pagina do produto na loja Steam.
-    2. Usuário seleciona opção "Adicionar à lista de desejos". [FE01]
+    1. Jogador acessa a pagina do produto na loja Steam.
+    2. Jogador seleciona opção "Adicionar à lista de desejos". [FE01]
     3. O jogo é adicionado à lista de desejos.
 
 
 <br />
 
-**Fluxo de Exceção FE01:** Usuário já possui o jogo.
+**Fluxo de Exceção FE01:** Jogador já possui o jogo.
 
     1. Não será apresentada opção "Adicionar à lista de desejos"
     2. O caso de uso é encerrado.
@@ -244,42 +245,42 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Permite que o usuário compre um jogo na loja Steam.
+**Descrição:** Permite que o jogador compre um jogo na loja Steam.
 
-**Ator:** Usuário
+**Ator:** Jogador
 
 **Pré-condições:**
 
-* Usuário com _login_ efetuado
+* Jogador com _login_ efetuado
 * Conexão estável com a internet
-* Usuário não possuir o jogo
+* Jogador não possuir o jogo
 
 **Pós-condições:**
 
-* Jogo adicionado à biblioteca do usuário
+* Jogo adicionado à biblioteca do jogador
 
 **Fluxo principal:**
 
-    1. Usuário acessa a página do produto na loja Steam.
-    2. Usuário adiciona o produto ao carrinho.
-    3. Usuário visualiza o carrinho. [FA01]
-    4. Usuário aceita os termos e condições do aplicativo Steam. [FA02]
-    5. Usuário [realiza pagamento]().
-    6. O jogo é adicionado à biblioteca do usuário.
+    1. Jogador acessa a página do produto na loja Steam.
+    2. Jogador adiciona o produto ao carrinho.
+    3. Jogador visualiza o carrinho. [FA01]
+    4. Jogador aceita os termos e condições do aplicativo Steam. [FA02]
+    5. Jogador [realiza pagamento]().
+    6. O jogo é adicionado à biblioteca do jogador.
 
 
 <br />
 
 **Fluxo Alternativo FA01:** Continuar comprando
 
-    1. O usuário seleciona o botão Continuar comprando.
-    2. O usuário é redirecionado para a página principal da Loja.
+    1. O jogador seleciona o botão Continuar comprando.
+    2. O jogador é redirecionado para a página principal da Loja.
 
 <br />
 
 **Fluxo Alternativo FA02:** Comprar como presente
 
-    1. O usuário seleciona a opção "Comprar como presente".
+    1. O jogador seleciona a opção "Comprar como presente".
     2. O caso de uso [comprar jogo como presente]() é iniciado.
 
 <br />
@@ -290,31 +291,31 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Permite que o usuário envie presentes para um amigo.
+**Descrição:** Permite que o jogador envie presentes para um amigo.
 
-**Ator:** Usuário
+**Ator:** Jogador
 
 **Pré-condições:**
 
-* Usuário com _login_ efetuado
+* Jogador com _login_ efetuado
 * Conexão estável com a internet
 
 **Pós-condições:**
 
-* Amigo do usuário ator ter recebido uma notificação de presente.
+* Amigo do jogador ator ter recebido uma notificação de presente.
 
 **Fluxo principal:**
 
-    1. Usuário seleciona para qual amigo deseja enviar o presente. [FA01]
-    2. Usuário insere saudações que serão mostradas ao amigo quando o presente for recebido.
-    3. Usuário [realiza pagamento]().
+    1. Jogador seleciona para qual amigo deseja enviar o presente. [FA01]
+    2. Jogador insere saudações que serão mostradas ao amigo quando o presente for recebido.
+    3. Jogador [realiza pagamento]().
     4. Caso de uso é encerrado.
 
 <br />
 
 **Fluxo Alternativo FA01:** Comprar para presentear depois
 
-    1. O usuário seleciona o opção para enviar o presente depois.
+    1. O jogador seleciona o opção para enviar o presente depois.
     2. Caso de uso é retomado na etapa 3.
 
 <br />
@@ -325,32 +326,32 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-  **Descrição:** Permite que o usuário instale um jogo comprado em seu computador.
+  **Descrição:** Permite que o jogador instale um jogo comprado em seu computador.
 
-  **Ator:** Usuário
+  **Ator:** Jogador
 
   **Pré-condições:**
 
-  * Usuário com _login_ efetuado
+  * Jogador com _login_ efetuado
   * Conexão estável com a internet
-  * Usuário deve possuir o jogo que deseja Instalar
+  * Jogador deve possuir o jogo que deseja Instalar
   * O computador em que o jogo será instalado deve possuir espaço de memoria compatível com o tamanho do jogo
 
 
   **Pós-condições:**
 
-  * O jogo está instalado no computador do usuário e está pronto para ser jogado.
+  * O jogo está instalado no computador do jogador e está pronto para ser jogado.
 
 
   **Fluxo principal:**
 
-      1. O usuário entra sua biblioteca e escolhe o jogo que deseja instalar
-      2. O usuário entra na página do jogo selecionado e seleciona a opção "Instalar"
-      3. O usuário escolhe o onde deseja instalar o jogo e se deseja cria atalhos para o mesmo e clica no botão "próximo"
+      1. O jogador entra sua biblioteca e escolhe o jogo que deseja instalar
+      2. O jogador entra na página do jogo selecionado e seleciona a opção "Instalar"
+      3. O jogador escolhe o onde deseja instalar o jogo e se deseja cria atalhos para o mesmo e clica no botão "próximo"
       4. O download do jogo é realizado [FE01]
       5. Após o término do download do jogo ele é instalado
-      no computador do usuário
-      6. O usuário recebe uma mensagem que o informa sobre o sucesso na instalação.
+      no computador do jogador
+      6. O jogador recebe uma mensagem que o informa sobre o sucesso na instalação.
 
 <br />
 
@@ -368,27 +369,27 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-  **Descrição:** Permite que o usuário desinstale um jogo comprado em seu computador.
+  **Descrição:** Permite que o jogador desinstale um jogo comprado em seu computador.
 
-  **Ator:** Usuário.
+  **Ator:** Jogador.
 
   **Pré-condições:**
 
-  * Usuário com _login_ efetuado
+  * Jogador com _login_ efetuado
   * O computador deve possuir o jogo instalado.
 
   **Pós-condições:**
 
-  * O jogo será desinstalado do computador do usuário.
+  * O jogo será desinstalado do computador do jogador.
 
 
   **Fluxo principal:**
 
-      1. O usuário entra sua biblioteca e escolhe o jogo que deseja desinstalar
-      2. O usuário clica com o botão direito do mouse sobre o nome do jogo [FE01].
-      3. O usuário seleciona a opção "Desisntalar" .
-      4. O usuário confirma a opção de desistalação na nova janela [FA01].
-      5. O jogo é removido do computador do usuário.
+      1. O jogador entra sua biblioteca e escolhe o jogo que deseja desinstalar
+      2. O jogador clica com o botão direito do mouse sobre o nome do jogo [FE01].
+      3. O jogador seleciona a opção "Desisntalar" .
+      4. O jogador confirma a opção de desistalação na nova janela [FA01].
+      5. O jogo é removido do computador do jogador.
 
 <br />
 
@@ -398,9 +399,9 @@
 
 <br />
 
-  **Fluxo Alternativo FA01:** O usuário desiste da desinstalação.
+  **Fluxo Alternativo FA01:** O jogador desiste da desinstalação.
 
-      1. O usuário não confirma a desinstalação do jogo.
+      1. O jogador não confirma a desinstalação do jogo.
       2. O Jogo não é removido do computador.
 
 
@@ -412,40 +413,40 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-  **Descrição:** Permite que o usuário seja reembolsado por um jogo comprado na steam.
+  **Descrição:** Permite que o jogador seja reembolsado por um jogo comprado na steam.
 
-  **Atores:** Usuário
+  **Atores:** Jogador
 
   **Pré-condições:**
 
-  * Usuário com _login_ efetuado
+  * Jogador com _login_ efetuado
   * Conexão estável com a internet
-  * O usuário deve ter comprado o produto na loja steam
+  * O jogador deve ter comprado o produto na loja steam
   * Tempo de uso do produto inferior à 2 horas
   * A compra do produto ter acontecido a menos 14 dias
 
 
   **Pós-condições:**
 
-  * Remoção do produto da biblioteca do usuário.
+  * Remoção do produto da biblioteca do jogador.
   * Reembolso de 100% do valor do produto na carteira Steam
 
 
 
   **Fluxo principal:**
 
-      1. O usuário acessa a página de suporte da Steam.
-      2. O usuário acessa a categoria de reembolso.
-      3. O usuário seleciona o produto a ser reembolsado.
-      4. O usuário realiza a solicitação de reembolso.[FE01]
-      5. O produto é removido da biblioteca do usuário e o dinheiro é devolvido.
+      1. O jogador acessa a página de suporte da Steam.
+      2. O jogador acessa a categoria de reembolso.
+      3. O jogador seleciona o produto a ser reembolsado.
+      4. O jogador realiza a solicitação de reembolso.[FE01]
+      5. O produto é removido da biblioteca do jogador e o dinheiro é devolvido.
 
 
 <br />
 
   **Fluxo Exceção FE01:** Reembolso negado
 
-      1. Usuário recebe um e-mail informando que seu pedido não foi aceito, pois não cumpre as regras de reembolso.
+      1. jogador recebe um e-mail informando que seu pedido não foi aceito, pois não cumpre as regras de reembolso.
       2. O processo de reembolso é cancelado.
 
 <br />
@@ -519,34 +520,34 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-  **Descrição:** Permite que o usuário comprado fora da loja steam à biblioteca de jogos
+  **Descrição:** Permite que o jogador comprado fora da loja steam à biblioteca de jogos
 
-  **Ator:** Usuário.
+  **Ator:** Jogador.
 
   **Pré-condições:**
 
-  * Usuário com _login_ efetuado
+  * Jogador com _login_ efetuado
   * Conexão estável com a internet
-  * Usuário não possuir o jogo na biblioteca
+  * Jogador não possuir o jogo na biblioteca
 
 
   **Pós-condições:**
 
-  * O jogo adicionado à biblioteca do usuário.
+  * O jogo adicionado à biblioteca do jogador.
 
 
   **Fluxo principal:**
 
-      1. Usuário acessa a Steam.
-      2. Usuário clica na opção "biblioteca".
-      3. Usuário clica na opção "Ativar um código de produto"
-      4. Usuário aceita os termos de compromisso.
-      5. Usuário insere a chave do produto.[FE01]
-      6. Produto é adicionado à biblioteca.
+      1. O jogador acessa a Steam.
+      2. O jogador clica na opção "biblioteca".
+      3. O jogador clica na opção "Ativar um código de produto"
+      4. O jogador aceita os termos de compromisso.
+      5. O jogador insere a chave do produto.[FE01]
+      6. O produto é adicionado à biblioteca.
 <br />
   **Fluxo de Exceção FE01:** Chave invalida.
 
-      1. Usuário recebe mensagem informando que sua chave é invalida.
+      1. jogador recebe mensagem informando que sua chave é invalida.
       2. O campo de inserção de chave é limpo.
       3. Vota para passo 5 do Fluxo principal.
 
@@ -558,13 +559,13 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-  **Descrição:** Permite que o usuário pague pelos jogos comprados
+  **Descrição:** Permite que o jogador pague pelos jogos comprados
 
-  **Ator:** Usuário.
+  **Ator:** Jogador.
 
   **Pré-condições:**
 
-  * Usuário com _login_ efetuado
+  * Jogador com _login_ efetuado
   * Conexão estável com a internet
 
 
@@ -575,14 +576,14 @@
 
   **Fluxo principal:**
 
-      1. Usuário seleciona metodo de pagamento.
-      2. Usuário insere informações sobre metodo de pagamento.
+      1. O jogador seleciona metodo de pagamento.
+      2. O jogador insere informações sobre metodo de pagamento.
       3. O valor é tranferido para Steam. [FE01]
 
 <br />
   **Fluxo de Exceção FE01:** Tranferencia não autorizada.
 
-      1. Usuário recebe mensagem informando que a transferencia não foi autorizada.
+      1. O jogador recebe mensagem informando que a transferencia não foi autorizada.
       2. O pagamento é cancelado.
 
 <br />
@@ -631,7 +632,7 @@
 **Pós-condições:**
 
 * A conta do Visitante é criada.
-* O Visitante se torna Cliente.
+* O Visitante se torna Jogador.
 
 
 **Fluxo principal:**
@@ -639,12 +640,12 @@
 1. Visitante acessa a página da Steam.
 2. Visitante acessa a página de log-in e seleciona o botão "Cadastrar-se"
 3. Visitante preenche os dados requeridos para o cadastro e aceita o acordo de assinatura do Steam ®.
-4. Usuário confere os dados e pressiona o botão "Criar conta" [FE01]
+4. Visitante confere os dados e pressiona o botão "Criar conta" [FE01]
 5. Visitante confirma sua conta no e-mail passado durante o cadastro.
 
 <br />
   **Fluxo de Exceção FE01:** Conta já existente.
-      1. Usuário recebe mensagem informando que o e-mail utilizado no cadastro já possui uma conta Steam.
-      2. A conta não é criada e a página é mantida para que o usuário faça as devidas alterações.
+      1. Visitante recebe mensagem informando que o e-mail utilizado no cadastro já possui uma conta Steam.
+      2. A conta não é criada e a página é mantida para que o jogador faça as devidas alterações.
 
 <br />
