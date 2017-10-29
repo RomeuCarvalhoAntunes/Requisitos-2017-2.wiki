@@ -11,26 +11,28 @@
 | 20/09/2017 | 1.3    | Histórico de revisões | Romeu Antunes     |
 | 20/09/2017 | 1.4    | Índice               | Romeu Antunes     |
 | 20/09/2017 | 1.5    | UC12, UC13           | Arthur Assis      |
+| 29/10/2017 | 1.6    | UC17, revisões       | Lucas Henrique    |
 
 
 # Índice
 
-- [UC01 - Avaliar um jogo da Steam](#uc01---avaliar-um-jogo-da-Steam)
-- [UC02 - Visualizar Loja](#uc02---visualizar-Loja)
+- [UC01 - Avaliar um jogo da Steam](#uc01---avaliar-um-jogo-da-steam)
+- [UC02 - Visualizar Loja](#uc02---visualizar-loja)
 - [UC03 - Jogar jogo](#uc03---jogar-jogo)
 - [UC04 - Adicionar amigos](#uc04---adicionar-amigos)
 - [UC05 - Convidar amigo para jogar](#uc05---convidar-amigo-para-jogar)
-- [UC06 - Adicionar à lista de desejos.](#uc06---avaliar-um-jogo-da-Steam)
+- [UC06 - Adicionar à lista de desejos.](#uc06---adicionar-à-lista-de-desejos)
 - [UC07 - Comprar jogo](#uc07---comprar-jogo)
 - [UC08 - Comprar jogo como presente](#uc08---comprar-jogo-como-presente)
-- [UC09 - Instalar Jogo](#uc09---instalar-Jogo)
+- [UC09 - Instalar Jogo](#uc09---instalar-jogo)
 - [UC10 - Desinstalar Jogo](#uc10---desinstalar-jogo)
 - [UC11 - Reembolsar jogo](#uc11---reembolsar-jogo)
 - [UC12 - Submeter jogo](#uc12---submeter-jogo)
 - [UC13 - Cadastrar Steamworks](#uc13---cadastrar-steamworks)
-- [UC14 - Ativar jogo por chave externa](#uc14---ativar-jogo-por-chave-externa)
-- [UC15 - Realizar pagamento](#uc15---realizar-pagamento)
-- [UC16 - Responder avaliação](#uc16---responder-avaliação)
+- [UC14 - Ativar jogo por chave externa](#uc14-ativar-jogo-por-chave-externa)
+- [UC15 - Realizar pagamento](#uc15-realizar-pagamento)
+- [UC16 - Responder avaliação](#uc16-responder-avaliação)
+- [UC17 - Criar conta](#uc17-criar-conta)
 
 <br />
 <br />
@@ -603,7 +605,7 @@
 
 **Pós-condições:**
 
-* A resposta do desnvolvedor é publicada
+* A resposta do desenvolvedor é publicada
 
 
 **Fluxo principal:**
@@ -612,6 +614,37 @@
 2. Desenvolvedor escolhe a analize que deseja responder.
 3. Desenvolvedor escreve a resposta para a analize selecionada.
 4. A analize é enviada.
+<br />
+
+## UC17 Criar Conta
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição:** Permite que o visitante crie sua conta Steam.
+
+**Ator:** Visitante.
+
+**Pré-condições:**
+
+* Conexão estável com a internet
+
+**Pós-condições:**
+
+* A conta do Visitante é criada.
+* O Visitante se torna Cliente.
+
+
+**Fluxo principal:**
+
+1. Visitante acessa a página da Steam.
+2. Visitante acessa a página de log-in e seleciona o botão "Cadastrar-se"
+3. Visitante preenche os dados requeridos para o cadastro e aceita o acordo de assinatura do Steam ®.
+4. Usuário confere os dados e pressiona o botão "Criar conta" [FE01]
+5. Visitante confirma sua conta no e-mail passado durante o cadastro.
 
 <br />
+  **Fluxo de Exceção FE01:** Conta já existente.
+      1. Usuário recebe mensagem informando que o e-mail utilizado no cadastro já possui uma conta Steam.
+      2. A conta não é criada e a página é mantida para que o usuário faça as devidas alterações.
+
 <br />
