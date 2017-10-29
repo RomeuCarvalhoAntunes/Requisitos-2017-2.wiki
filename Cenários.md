@@ -1,5 +1,5 @@
 # Cenários
-Inicialmente, para nosso projeto, foram levantados 10 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
+Inicialmente, para o projeto steam, foram levantados 10 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
 
 
 
