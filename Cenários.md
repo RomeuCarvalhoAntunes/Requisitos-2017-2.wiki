@@ -71,8 +71,7 @@ Aqui estão listados e descritos os cenários que o Ator Usuário pode realizar.
 | Contexto  	|Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré condição 2 - Possuir o jogo/aplicativo que deseja avaliar <br/> Pós condição - avaliação publicada. |
 | Atores    	| Usuário |
 | Recursos  	| 1 - Acesso à internet.  <br/> 2 - Conta validada Steam. |
-| Episódios 	| Usuário acessa a Steam. <br/>  Usuário busca e acessa página/aplicativo do jogo que deseja avaliar. <br/> Usuário rola a página até a área de avaliação. <br/> Usuário escreve a avaliação sobre o produto. <br/> Usuário seleciona se sua avaliação será visível para todo público ou apenas para amigos. <br/> 
-Usuário seleciona se recomendaria ou não o produto. <br/> Usuário envia sua avaliação. <br/> Avaliação é enviado e se mantém visível na página do jogo para o público selecionado. |
+| Episódios 	| Usuário acessa a Steam. <br/>  Usuário busca e acessa página/aplicativo do jogo que deseja avaliar. <br/> Usuário rola a página até a área de avaliação. <br/> Usuário escreve a avaliação sobre o produto. <br/> Usuário seleciona se sua avaliação será visível para todo público ou apenas para amigos. <br/> Usuário seleciona se recomendaria ou não o produto. <br/> Usuário envia sua avaliação. <br/> Avaliação é enviado e se mantém visível na página do jogo para o público selecionado. |
 | Restrição 	| 1 - Conexão à internet  <br/> 2 - Usuário não possuir o jogo que deseja avaliar. |
 | Exceção   	| 1 - Queda/Falta de conexão por parte do Usuário ou da Steam  |
 
@@ -83,7 +82,7 @@ Usuário seleciona se recomendaria ou não o produto. <br/> Usuário envia sua a
 | Obejtivo | Jogar um jogo disponível em sua biblioteca |
 | Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário <br/> Pré condição 1 - Jogo disponível na biblioteca pessoal do usuário <br/> Pós condição 1 - Jogo ser jogado. |
 | Atores | Usuário |
-| Recursos | 1 - Acesso à internet <br/> 2 - Conta validade Steam | 
+| Recursos | 1 - Acesso à internet <br/> 2 - Conta validade Steam |
 | Episódios | Usuário liga o computador. <br/> Usuário inicia o aplicativo da Steam. <br/> Usuário entra com a conta criada previamente no aplicativo. <br/> Usuário navega pelas barras do menu até a opção "biblioteca". <br/> Usuário clica na opção expandida do menu "jogos". <br/> Usuário seleciona o jogo em sua lista de jogos. <br/> Usuário clica em Jogar. |
 | Restrições | 1 - Usuário sem conta da Steam |
 | Exceções | 1 - Usuário sem jogos em sua biblioteca |
