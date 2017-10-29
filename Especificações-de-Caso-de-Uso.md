@@ -128,7 +128,7 @@
 
 **Fluxo Alternativo FA01:** Jogo não está instalado
 
-    1. Inicia-se o caso de uso [instalar jogo](#UC09 - Instalar Jogo)
+    1. Inicia-se o caso de uso instalar jogo [UC09]
     2. Retoma-se o fluxo principal na etapa 4
 
 <br />
@@ -140,6 +140,9 @@
     3. O caso de uso é encerrado
 
 <br />
+
+Referências:
+- [instalar jogo](#UC09 - Instalar Jogo)
 <br />
 
 
@@ -265,10 +268,8 @@
     2. Jogador adiciona o produto ao carrinho.
     3. Jogador visualiza o carrinho. [FA01]
     4. Jogador aceita os termos e condições do aplicativo Steam. [FA02]
-    5. Jogador [realiza pagamento]().
+    5. Jogador realiza pagamento [UC15].
     6. O jogo é adicionado à biblioteca do jogador.
-
-
 <br />
 
 **Fluxo Alternativo FA01:** Continuar comprando
@@ -281,9 +282,14 @@
 **Fluxo Alternativo FA02:** Comprar como presente
 
     1. O jogador seleciona a opção "Comprar como presente".
-    2. O caso de uso [comprar jogo como presente]() é iniciado.
+    2. O caso de uso comprar jogo como presente é iniciado. [UC08]
 
 <br />
+
+
+Referências: 
+- [UC15 - Realizar pagamento](#uc15-realizar-pagamento)
+- [UC08 - Comprar jogo como presente](#uc08---comprar-jogo-como-presente)
 <br />
 
 
@@ -308,7 +314,7 @@
 
     1. Jogador seleciona para qual amigo deseja enviar o presente. [FA01]
     2. Jogador insere saudações que serão mostradas ao amigo quando o presente for recebido.
-    3. Jogador [realiza pagamento]().
+    3. Jogador realiza pagamento.[UC15]
     4. Caso de uso é encerrado.
 
 <br />
@@ -319,6 +325,10 @@
     2. Caso de uso é retomado na etapa 3.
 
 <br />
+
+Referências: 
+- [UC15 - Realizar pagamento](#uc15-realizar-pagamento)
+
 <br />
 
 
@@ -545,9 +555,10 @@
       5. O jogador insere a chave do produto.[FE01]
       6. O produto é adicionado à biblioteca.
 <br />
-  **Fluxo de Exceção FE01:** Chave invalida.
 
-      1. jogador recebe mensagem informando que sua chave é invalida.
+  **Fluxo de Exceção FE01:** Chave inválida.
+
+      1. jogador recebe mensagem informando que sua chave é inválida.
       2. O campo de inserção de chave é limpo.
       3. Vota para passo 5 do Fluxo principal.
 
@@ -581,6 +592,7 @@
       3. O valor é tranferido para Steam. [FE01]
 
 <br />
+
   **Fluxo de Exceção FE01:** Tranferencia não autorizada.
 
       1. O jogador recebe mensagem informando que a transferencia não foi autorizada.
@@ -644,6 +656,7 @@
 5. Visitante confirma sua conta no e-mail passado durante o cadastro.
 
 <br />
+
   **Fluxo de Exceção FE01:** Conta já existente.
       1. Visitante recebe mensagem informando que o e-mail utilizado no cadastro já possui uma conta Steam.
       2. A conta não é criada e a página é mantida para que o jogador faça as devidas alterações.
