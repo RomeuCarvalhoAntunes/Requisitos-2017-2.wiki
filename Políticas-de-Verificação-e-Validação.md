@@ -6,6 +6,12 @@ Vale ressaltar que além da verificação feita pela equipe, os professores resp
 
 # Verificação do documento de especificação de casos de uso
 
+As etapas percorridas na Verificação por Inspeção foram as mesmas contidas no "Fagan Inspection":
+- Visão geral (overview): Onde foi relembrada a estrutura do artefato;
+- Preparação para a inspeção (Preparation for inspection): Onde cada membro analisou o artefato;
+- Inspeção (Inspection): Onde inspecionou-se os resultados de cada membro;
+- Correção (Follow-up): Onde as correções foram feitas no artefato original;
+
 Como um exemplo de verificação, utilizamos o [Documento de especificação de casos de uso](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%B5es-de-Caso-de-Uso). Este documento foi criado com auxílio de toda a equipe nas fases iniciais do projeto. Como a criação do documento foi feita há bastante tempo, os integrantes da equipe tem uma visão diferente dos requisitos, seja pela proximidade maior do domínio ou pela maturidade em relação ao processo de elicitação de requisitos. Desse modo, a inspeção desse documento visa encontrar falhas e erros na especificação de casos de uso.
 
 Inicialmente, a equipe revisou todo o documento, de modo que cada um redigisse uma lista de falhas e erros encontradas. Com todas as listas prontas, foi realizada uma revisão de todas as listas, buscando encontrar os pontos em comum, como mudanças necessárias.
@@ -13,6 +19,8 @@ Por fim, identificou-se como falhas ou erros:
 - Falta do caso de uso: Criar conta
 - Links errados
 - Inconsistência entre termos: Usuário/Jogador
+
+Os pontos identificados foram, posteriormente, modificados no documento original.
 
 # Validação
 Somente é possível realizar a validação junto ao cliente. Como no estudo atual, não estamos desenvolvendo uma aplicação, mas apenas estudando uma já existente, não temos como realizar a validação junto à Steam.
