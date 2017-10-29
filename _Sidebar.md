@@ -19,6 +19,8 @@
 
 ### [NFR Framework](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/NFR-Framework)
 
+### [Políticas de Verificação e Validação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Pol%C3%ADticas-de-Verifica%C3%A7%C3%A3o-e-Valida%C3%A7%C3%A3o)
+
 ## Documentos
 
 ### [Requisitos e pre rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-e-pr%C3%A9-rastreabilidade)
