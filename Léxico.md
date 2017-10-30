@@ -7,67 +7,84 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|----------------------------------------|
 | NOÇÃO         | Produto comercializado pelo sistema.   |
 | CLASSIFICAÇÃO | Sujeito                                |
-| IMPACTO(S)    | 1 - Usuário inicia o aplicativo Steam. |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) inicia o aplicativo Steam. |
 | SINÔNIMO(S)   | Aplicação                              |
+
+<br />
 
 ## Avaliação
 
 | NOME          | Avaliação                                                               |
 |---------------|-------------------------------------------------------------------------|
-| NOÇÃO         | Avaliação realizada pelo usuário a respeito de um aplicativo adquirido. |
+| NOÇÃO         | Avaliação realizada pelo [usuário](#usuário) a respeito de um [aplicativo](#aplicativo) adquirido. |
 | CLASSIFICAÇÃO | Objeto                                                                  |
-| IMPACTO(S)    | 1 - Usuário realiza uma avaliação de algum jogo.                        |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) realiza uma avaliação de algum jogo.                        |
 | SINÔNIMO(S)   | Review                                                                  |
+
+<br />
 
 ## Biblioteca
 
 | NOME          | Biblioteca                                                          |
 |---------------|---------------------------------------------------------------------|
-| NOÇÃO         | Funcionalidade da Steam que permite o catálogo de jogos do usuário. |
+| NOÇÃO         | Funcionalidade da Steam que permite o catálogo de jogos do [usuário](#usuário). |
 | CLASSIFICAÇÃO | Objeto                                                              |
-| IMPACTO(S)    | 1 - Usuário acessa a biblioteca de jogos.                           |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) acessa a biblioteca de jogos.                           |
 | SINÔNIMO(S)   | Library                                                             |
+
+<br />
+
 ## Carrinho da Steam
 
 | NOME          | Carrinho da Steam                                                          |
 |---------------|----------------------------------------------------------------------------|
 | NOÇÃO         | Funcionalidade da Steam que permite colocar vários jogos em uma só compra. |
 | CLASSIFICAÇÃO | Objeto                                                                     |
-| IMPACTO(S)    | 1- Usuário adiciona produto ao carrinho.                                   |
+| IMPACTO(S)    | 1- [Usuário](#usuário) adiciona produto ao carrinho.                                   |
 | SINÔNIMO(S)   | Cart                                                                       |
+
+
+<br />
 
 ## Carteira da Steam
 | NOME          | Carteira da Steam                                               |
 |---------------|-----------------------------------------------------------------|
 | NOÇÃO         | Espaço onde fica guardado o dinheiro depositado na conta steam. |
 | CLASSIFICAÇÃO | Objeto                                                          |
-| IMPACTO(S)    | 1 - Usuário adicona fundos a sua carteira Steam.                |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) adicona fundos a sua carteira Steam.                |
 | SINÔNIMO(S)   | Steam Wallet                                                    |
 
+<br />
 
 ## Chave do Jogo
 | NOME          | Chave do Jogo                                              |
 |---------------|------------------------------------------------------------|
 | NOÇÃO         | Chave utilizada para ativar um jogo comprado externamente. |
 | CLASSIFICAÇÃO | Objeto                                                     |
-| IMPACTO(S)    | 1 - Usuário utiliza a chave do jogo.                       |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) utiliza a chave do jogo.                       |
 | SINÔNIMO(S)   | Key, Game key                                              |
+
+<br />
 
 ## Comunidade
 | NOME          | Comunidade                                        |
 |---------------|---------------------------------------------------|
-| NOÇÃO         | Grupo de usuários que usam a Steam.               |
+| NOÇÃO         | Grupo de [usuários] que usam a Steam.               |
 | CLASSIFICAÇÃO | Sujeito                                           |
 | IMPACTO(S)    | 1 - Comunidade da feedback de lançamento do jogo. |
 | SINÔNIMO(S)   | Community                                         |
 
+<br />
+
 ## Desenvolvedor
 | NOME          | Desenvolvedor                                    |
 |---------------|--------------------------------------------------|
-| NOÇÃO         | Usuário que produz o jogo.                       |
+| NOÇÃO         | [Usuário](#usuário) que produz o jogo.                       |
 | CLASSIFICAÇÃO | Sujeito                                          |
-| IMPACTO(S)    | Desenvolvedor desenvolve jogo para a comunidade. |
+| IMPACTO(S)    | Desenvolvedor desenvolve jogo para a [comunidade](#comunidade). |
 | SINÔNIMO(S)   | Dev, developer                                   |
+
+<br />
 
 ## Gameplay
 | NOME          | Gameplay                                 |
@@ -77,37 +94,47 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 | IMPACTO(S)    | 1 - O jogo é jogado em primeira pessoa.  |
 | SINÔNIMO(S)   |                                          |
 
+<br />
+
 ## Inventário
 | NOME          | Inventário                                                                  |
 |---------------|-----------------------------------------------------------------------------|
 | NOÇÃO         | Funcionalidade da Steam que permite visualizar os itens adquiridos em jogo. |
 | CLASSIFICAÇÃO | Objeto                                                                      |
-| IMPACTO(S)    | 1 - Usuário vende um item de seu inventário.                                |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) vende um item de seu inventário.                                |
 | SINÔNIMO(S)   |                                                                             |
+
+<br />
 
 ## Lista de Desejos
 | NOME          | Lista de Desejos                                     |
 |---------------|------------------------------------------------------|
-| NOÇÃO         | Jogos adicionados para futura compra do usuário.     |
+| NOÇÃO         | Jogos adicionados para futura compra do [usuário](#usuário).     |
 | CLASSIFICAÇÃO | Objeto                                               |
-| IMPACTO(S)    | 1 - Usuário adiciona produto a sua lista de desejos. |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) adiciona produto a sua lista de desejos. |
 | SINÔNIMO(S)   | Wishlist                                             |
+
+<br />
 
 ## Loja Steam
 | NOME          | Loja Steam                                                |
 |---------------|-----------------------------------------------------------|
-| NOÇÃO         | Local onde o usuário tem acesso aos aplicativos da steam. |
+| NOÇÃO         | Local onde o [usuário](#usuário) tem acesso aos [aplicativos](#aplicativo) da steam. |
 | CLASSIFICAÇÃO | Objeto                                                    |
-| IMPACTO(S)    | 1 - Usuário acessa loja steam.                            |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) acessa loja steam.                            |
 | SINÔNIMO(S)   | Steam store                                               |
+
+<br />
 
 ## Mercado Steam
 | NOME          | Mercado Steam                                  |
 |---------------|------------------------------------------------|
 | NOÇÃO         | Local onde itens ganhos em jogo são ofertados. |
 | CLASSIFICAÇÃO | Objeto                                         |
-| IMPACTO(S)    | 1 - Usuário acessa o mercado Steam.            |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) acessa o mercado Steam.            |
 | SINÔNIMO(S)   | Market                                         |
+
+<br />
 
 ## Multiplayer
 | NOME          | Multiplayer                                                                              |
@@ -116,21 +143,29 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 | CLASSIFICAÇÃO | Sujeito                                                                                  |
 | IMPACTO(S)    | 1 - O jogo é jogado em modo Multiplayer.                                                 |
 | SINÔNIMO(S)   | Multijogador                                                                             |
+
+<br />
+
 ## Página do Jogo
-| NOME          | Multiplayer                                                                    |
+| NOME          | Página do Jogo                                                                    |
 |---------------|--------------------------------------------------------------------------------|
 | NOÇÃO         | Página na plataforma onde é possível comprar e visualizar informações do jogo. |
 | CLASSIFICAÇÃO | Objeto                                                                         |
-| IMPACTO(S)    | 1 - Usuário acessa a página do jogo.                                           |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) acessa a página do jogo.                                           |
 | SINÔNIMO(S)   |                                                                                |
+
+
+<br />
 
 ## Perfil Steam
 | NOME          | Perfil Steam                                                                                          |
 |---------------|-------------------------------------------------------------------------------------------------------|
-| NOÇÃO         | Espaço público ou privado, definido pelo usuário, onde é possível exibir informações sobre o usuário. |
+| NOÇÃO         | Espaço público ou privado, definido pelo [usuário(#usuário), onde é possível exibir informações sobre o [usuário](#usuário). |
 | CLASSIFICAÇÃO | Objeto                                                                                                |
-| IMPACTO(S)    | 1 - Usuário altera seus dados no perfil da steam.                                                     |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) altera seus dados no perfil da steam.                                                     |
 | SINÔNIMO(S)   | Steam Profile                                                                                         |
+
+<br />
 
 ## Singleplayer
 | NOME          | Singleplayer                                                          |
@@ -140,26 +175,32 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 | IMPACTO(S)    | 1 - O jogo é jogado em modo Singleplayer.                             |
 | SINÔNIMO(S)   |                                                                       |
 
+<br />
+
 ## Steamworks
 | NOME          | Steamworks                                                 |
 |---------------|------------------------------------------------------------|
-| NOÇÃO         | Plataforma paralela à Steam utilizada por desenvolvedores. |
+| NOÇÃO         | Plataforma paralela à Steam utilizada por [desenvolvedores](#desenvolvedor). |
 | CLASSIFICAÇÃO | Objeto                                                     |
-| IMPACTO(S)    | 1 - Desenvolvedor se cadastra na Steamworks.               |
+| IMPACTO(S)    | 1 - [Desenvolvedor](#desenvolvedor) se cadastra na Steamworks.               |
 | SINÔNIMO(S)   |                                                            |
+
+<br />
 
 ## Usuário
 | NOME          | Usuário                                              |
 |---------------|------------------------------------------------------|
 | NOÇÃO         | Pessoa que utiliza as funcionalidades do sistema.    |
 | CLASSIFICAÇÃO | Sujeito                                              |
-| IMPACTO(S)    | 1 - Visitante se torna usuário após cadastrar conta. |
+| IMPACTO(S)    | 1 - [Visitante](#visitante) se torna usuário após cadastrar conta. |
 | SINÔNIMO(S)   |                                                      |
+
+<br />
 
 ## Visitante
 | NOME          | Visitante                                            |
 |---------------|------------------------------------------------------|
-| NOÇÃO         | Pessoa que acessa a aplicação sem estar logado.      |
+| NOÇÃO         | Pessoa que acessa a [aplicação](#aplicativo) sem estar logado.      |
 | CLASSIFICAÇÃO | Sujeito                                              |
-| IMPACTO(S)    | 1 - Visitante se torna usuário após cadastrar conta. |
+| IMPACTO(S)    | 1 - Visitante se torna [usuário](#usuário) após cadastrar conta. |
 | SINÔNIMO(S)   |                                                      |
