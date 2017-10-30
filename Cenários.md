@@ -82,10 +82,22 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Obejtivo | Jogar um jogo disponível em sua [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) |
 | Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário <br/> Pré condição 1 - Jogo disponível na [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) pessoal do [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) <br/> Pós condição 1 - Jogo ser jogado. |
 | Atores | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
-| Recursos | 1 - Acesso à internet <br/> 2 - Conta validade Steam |
+| Recursos | 1 - Acesso à internet <br/> 2 - Conta validada Steam |
 | Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) liga o computador. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) inicia o [aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo) da Steam. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) entra com a conta criada previamente no [aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo). <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) navega pelas barras do menu até a opção "[biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca)". <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica na opção expandida do menu "jogos". <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona o jogo em sua lista de jogos. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica em Jogar. |
 | Restrições | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem conta da Steam |
 | Exceções | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem jogos em sua [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) |
+
+<br/>
+
+| Título | Realizar pagamento |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Realizar o pagamento de forma válida, de forma que o produto desejado seja comprado |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário <br/> Pré condição 1 - Jogo disponível na loja Steam <br/> Pós Condição 1 - Jogo ser comprado. |
+| Atores   | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
+| Recursos | 1 - Acesso à internet <br/> 2 - Conta validada Steam <br/> 3 - Meio de pagamento válido |
+| Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) liga o computador <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) inicia o [aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo) da Steam. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica no botão "Loja" <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) Seleciona o jogo desejado <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica no botão "Comprar" <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) preenche os dados de pagamento <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) tem o jogo comprado com sucesso. |
+| Restrições | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem conta da Steam <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem forma de pagamento válida |
+| Exceções | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) com o pagamento rejeitado |  
 
 <br/>
 
@@ -94,7 +106,7 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Objetivo | Receber o dinheiro gasto na compra do [aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo) de volta, caso desejado. |
 | Contexto | Local - Qualquer local. <br/> Tempo - 14 dias após a compra do produto. <br/> Pré condição 1 - O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) deve ter comprado o produto na [loja steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#loja-steam). <br/> Pré condição 2 - Tempo de uso do [aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo) inferior à 2 horas. <br/> Pós-condição 1 - Reembolso de 100% do valor do produto na [carteira Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#carteira-da-steam). <br/> Pós condição 2 - Remoção do produto da [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) do [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário). |
 | Atores | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário). |
-| Recursos | 1 - Acesso à internet <br/> 2 - Conta validade Steam  |
+| Recursos | 1 - Acesso à internet <br/> 2 - Conta validada Steam  |
 | Episódios | O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa a página de suporte da Steam. <br/> O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) loga com a sua conta Steam. <br/> O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa a categoria de reembolso. <br/> O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona o produto a ser reembolsado. <br/> O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) realiza a solicitação de reembolso. <br/> O funcionário da Steam analisa o pedido. <br/> O funcionário da Steam aprova o reembolso. <br/> O jogo é removido da [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) do [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) e o dinheiro é devolvido. |
 | Restrição | 1 - O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) utilizou o produto por mais de 2h. |
 | Exceção | 1 - Reembolso negado. |
