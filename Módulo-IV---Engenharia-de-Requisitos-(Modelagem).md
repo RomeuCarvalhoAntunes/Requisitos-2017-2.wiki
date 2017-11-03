@@ -37,7 +37,7 @@ Cada palavra (símbolo) contém noção e impacto. Noção é o sentido literal 
 
 ### Casos de uso e Especificação suplementar
 
-<p align="justify">
+<p align="justify">&emsp;&emsp; 
 Os casos de uso são divididos em 2 artefatos: Diagrama de casos de uso e Especificação de casos de uso. Ambos pertencem a uma abordagem de modelo tradicional chamada UML (Unified Modeling Language). Os casos de uso, também chamados de diagramas comportamentais, tem um foco específico nos requisitos funcionais. Ele é utilizado para descrever um conjunto de ações que um ou mais sistemas devem desempenhar com influência de um ou mais usuários externos a esse sistema. O sistema pode ser referido como o sujeito, enquanto o usuário é definido como ator.<br />
 A especificação dos casos de uso busca esclarecer e detalhar maior o caso de uso, utilizando de linguagem natural. Essa especificação contém algumas abstrações necessárias, como por exemplo:
 </p>
@@ -50,20 +50,22 @@ A especificação dos casos de uso busca esclarecer e detalhar maior o caso de u
 - Fluxo alternativo -> Caminho alternativo que o caso de uso pode seguir para também alcançar sucesso.
 - Fluxo de exceção -> Possível caminho que finalizará o caso de uso com exceção. Esses fluxos devem ser tratados.
 
-<p align="justify">
+<p align="justify">&emsp;&emsp; 
 Também existem os relacionamentos entre casos de uso:
 </p>
 
 - Include -> Quando um caso de uso deve ser realizado após um caso de uso prévio obter sucesso.
 - Extend -> Quando um caso de uso pode ser realizado após um caso de uso prévio obter sucesso.
 
-#link para especificação e diagramas de caso de uso
+[Diagramas de Caso de Uso](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Diagramas-de-Caso-de-Uso)
 
-<p align="justify">
+[Especificações de Caso de Uso](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%B5es-de-Caso-de-Uso)
+
+<p align="justify">&emsp;&emsp; 
 A especificação suplementar é dada por um documento em linguagem que foca em especificar os requisitos não funcionais. Esse artefato é orientado pelo FURPS+: Functionality, Usability, Reliability, Performance, Supportability, plus: design constraints, implementation constraints, interface constraints, physical constraints.
 </p>
 
-#link para especificação suplementar
+[Especificação Suplementar](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 ### User stories e backlog
 <p align="justify">&emsp;&emsp; 
@@ -74,4 +76,6 @@ No product backlog, temos uma lista contendo todas as funcionalidades que o prod
 Já o sprint backlog é definido como uma lista parcial do product backlog, contendo funcionalidades priorizadas pelo product Owner. Os itens contidos nessas listas são especificados através das histórias de usuário (User stories). As histórias tem um forte foco no usuário final, podendo conter também critérios de aceitação. Essas histórias partem de épicas. Épicas são uma visão maior que uma história de usuário. As épicas normalmente são definidas através de um tema anteriormente dado. Desse modo, se define um tema, e a partir dele, são definidos épicas que englobem as necessidades de tal tema. Por fim, se quebra essa épica em várias funcionalidades, para assim criar as histórias de usuário.
 </p>
 
-#links para os backlogs 
+* [Backlog do Produto](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto)
+* [Backlog da Sprint #1](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-da-Sprint-%231)
+* [Backlog da Sprint #2](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-da-Sprint-%232)
