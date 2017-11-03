@@ -11,6 +11,7 @@ Um projeto rastreável é mais facilmente gerenciado e evoluído, pois o rastro 
 A pré-rastreabilidade é a rastreabilidade relacionada com o contexto que existia antes da implementação da aplicação. Ela ajuda a entender os problemas que o produto desenvolvido busca resolver e os possíveis problemas criados pela sua implementação.
 </p>
 
+[Requisitos e pré rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-e-pr%C3%A9-rastreabilidade)
 ### RichPicture.
 
 <p align="justify">&emsp;&emsp;
@@ -23,6 +24,8 @@ começar com uma entidade foco, bem no centro de uma página em branco, e acresc
 tópicos relacionados no entorno dessa problemática.
 </p>
 
+[RichPicture](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/RichPicture)
+
 ### Argumentação. 
 <p align="justify">&emsp;&emsp;
 Segundo Rahwan (2005), a argumentação pode ser vista como uma interação social baseada em
@@ -31,3 +34,5 @@ consistente e racional. Uma das principais metas da argumentação é a resoluç
 de vistas controversos. Estes pontos de vistas devem ser justificáveis ou refutáveis,
 dependendo da informação disponibilizada.
 </p>
+
+[Argumentação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Argumenta%C3%A7%C3%A3o)
