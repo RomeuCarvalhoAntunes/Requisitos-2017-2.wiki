@@ -35,7 +35,7 @@
 ### [Módulo V - Engenharia de Requisitos (Análise) :x: ](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-V---Engenharia-de-Requisitos-(An%C3%A1lise))
 #### [Políticas de Verificação e Validação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Pol%C3%ADticas-de-Verifica%C3%A7%C3%A3o-e-Valida%C3%A7%C3%A3o)
 ---
-### [Módulo VI - Engenharia de Requisitos (Pós-Rastreabilidade - Gerência II) :soon: ] (https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo6)
+### [Módulo VI - Engenharia de Requisitos (Pós-Rastreabilidade - Gerência II) :soon: ] (https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-VI---Engenharia-de-Requisitos-(P%C3%B3s-Rastreabilidade---Ger%C3%AAncia-II)
 #### Baseline
 ---
 
