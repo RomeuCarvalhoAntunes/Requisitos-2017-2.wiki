@@ -28,7 +28,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|---------------------------------------------------------------------|
 | NOÇÃO         | Funcionalidade da Steam que permite o catálogo de jogos do [usuário](#usuário). |
 | CLASSIFICAÇÃO | Objeto                                                              |
-| IMPACTO(S)    | 1 - [Usuário](#usuário)[adiciona jogo ou aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ter-acesso-%C3%A0-um-jogo-pago-da-steam) à biblioteca. <br/> 2 - [Usuário](#usuário) [joga um jogo disponível em sua biblioteca](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#jogar-um-jogo)            |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) [adiciona jogo ou aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ter-acesso-%C3%A0-um-jogo-pago-da-steam) à biblioteca. <br/> 2 - [Usuário](#usuário) [joga um jogo disponível em sua biblioteca](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#jogar-um-jogo)            |
 | SINÔNIMO(S)   | Library                                                             |
 
 <br />
