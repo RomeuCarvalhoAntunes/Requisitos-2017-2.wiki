@@ -70,7 +70,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|---------------------------------------------------|
 | NOÇÃO         | Grupo de [usuários](#usuário) que usam a Steam.               |
 | CLASSIFICAÇÃO | Sujeito                                           |
-| IMPACTO(S)    | 1 - Comunidade da feedback de lançamento do jogo. |
+| IMPACTO(S)    | 1 - Comunidade [avalia o jogo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#avaliar-produto) ou aplicativo. |
 | SINÔNIMO(S)   | Community                                         |
 
 <br />
