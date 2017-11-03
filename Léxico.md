@@ -60,7 +60,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|------------------------------------------------------------|
 | NOÇÃO         | Chave utilizada para ativar um jogo comprado externamente. |
 | CLASSIFICAÇÃO | Objeto                                                     |
-| IMPACTO(S)    | 1 - [Usuário](#usuário)[insere a chave do jogo.](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ativa%C3%A7%C3%A3o-de-produto-por-chave)                       |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) [insere a chave do jogo.](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ativa%C3%A7%C3%A3o-de-produto-por-chave)                       |
 | SINÔNIMO(S)   | Key, Game key                                              |
 
 <br />
