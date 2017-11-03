@@ -1,7 +1,7 @@
 # Engenharia de Requisitos
 
 <p align="justify">
-Git Hub criado com o intuito de garantir o versionamento dos artefatos
+GitHub criado com o intuito de garantir o versionamento dos artefatos
 que forem solicitados pelos professores, na matéria de Engenharia de 
 Requisitos da Universidade de Brasília (UnB) 2017.2.
 </p>
