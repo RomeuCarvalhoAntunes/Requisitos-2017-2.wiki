@@ -50,7 +50,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|-----------------------------------------------------------------|
 | NOÇÃO         | Espaço onde fica guardado o dinheiro depositado na conta steam. |
 | CLASSIFICAÇÃO | Objeto                                                          |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) adicona fundos a sua carteira Steam.                |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) adicona fundos a sua carteira Steam. <br/> 2 - [Usuário](#usuario) [solicita 100% de reembolso na sua carteira Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#solicitar-reembolso).                |
 | SINÔNIMO(S)   | Steam Wallet                                                    |
 
 <br />
@@ -60,7 +60,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|------------------------------------------------------------|
 | NOÇÃO         | Chave utilizada para ativar um jogo comprado externamente. |
 | CLASSIFICAÇÃO | Objeto                                                     |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) utiliza a chave do jogo.                       |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) [insere a chave do jogo.](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ativa%C3%A7%C3%A3o-de-produto-por-chave)                       |
 | SINÔNIMO(S)   | Key, Game key                                              |
 
 <br />
@@ -68,7 +68,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 ## Comunidade
 | NOME          | Comunidade                                        |
 |---------------|---------------------------------------------------|
-| NOÇÃO         | Grupo de [usuários] que usam a Steam.               |
+| NOÇÃO         | Grupo de [usuários](#usuário) que usam a Steam.               |
 | CLASSIFICAÇÃO | Sujeito                                           |
 | IMPACTO(S)    | 1 - Comunidade da feedback de lançamento do jogo. |
 | SINÔNIMO(S)   | Community                                         |
