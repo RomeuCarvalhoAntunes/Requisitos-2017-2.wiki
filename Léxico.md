@@ -39,7 +39,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|----------------------------------------------------------------------------|
 | NOÇÃO         | Funcionalidade da Steam que permite colocar vários jogos em uma só compra. |
 | CLASSIFICAÇÃO | Objeto                                                                     |
-| IMPACTO(S)    | 1- [Usuário](#usuário) adiciona produto ao carrinho.                                   |
+| IMPACTO(S)    | 1- [Usuário](#usuário) [adiciona produto ao carrinho.](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ter-acesso-%C3%A0-um-jogo-pago-da-steam)                                   |
 | SINÔNIMO(S)   | Cart                                                                       |
 
 
