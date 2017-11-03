@@ -1,4 +1,4 @@
-# Engenharia de Requisitos - Steam - Grupo 02 - UnB.
+# Engenharia de Requisitos
 
 <p align="justify">
 Git Hub criado com o intuito de garantir o versionamento dos artefatos
