@@ -1,6 +1,7 @@
 ## Modelagem
 
-Este módulo tem como foco a modelagem do projeto, utilizando de várias propóstas de modelagem clássicas, como:
+<p align="justify">&emsp;&emsp;  Este módulo tem como foco a modelagem do projeto, utilizando de várias propostas de modelagem clássicas, como:</p>
+
 - Cenários e léxicos
 - Casos de uso e especificação suplementar
 - User stories e backlogs
@@ -10,7 +11,7 @@ E além dessas, modelagens emergentes, orientadas à meta:
 - NFR Framework
 
 ### Cenários e léxicos
-<p align="justify">
+<p align="justify">&emsp;&emsp; 
 Os cenários consistem em uma coleção de narrativas que visam o levantamento de informações e identificação de problemas. É uma técnica que busca dar uma visão mais ampla das relações entre ambiente e sistema.
 Para se formalizar o cenário, é necessário abstrações, como: 
 </p>
@@ -23,15 +24,15 @@ Para se formalizar o cenário, é necessário abstrações, como:
 - Exceção
 - Episódios
 
-#link para cenários
+[Cenários](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios)
 
-<p align="justify">
+<p align="justify">&emsp;&emsp; 
 Os léxicos são um conjunto de palavra - significado, que formam um dicionário, visando identificar palavras ou expressões peculiares a um certo contexto.
 <br />
 Cada palavra (símbolo) contém noção e impacto. Noção é o sentido literal dessa palavra, denotativo. Impacto é a influência do símbolo na aplicação. Os símbolos podem conter sinônimos, além de mais de um impacto/noção.
 </p>
 
-#link para léxicos
+[Léxicos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico)
 
 
 ### Casos de uso e Especificação suplementar
@@ -65,7 +66,7 @@ A especificação suplementar é dada por um documento em linguagem que foca em 
 #link para especificação suplementar
 
 ### User stories e backlog
-<p align="justify">
+<p align="justify">&emsp;&emsp; 
 Uma das formas mais clássicas de se conduzir o desenvolvimento do software, utilizando do princípio ágil, é através do SCRUM. No SCRUM, existem alguns artefatos produzidos que são de suma importância para o seu funcionamento. Dentre eles, temos o product backlog e o sprint backlog.
 <br />
 No product backlog, temos uma lista contendo todas as funcionalidades que o produto final deve ter. Ele é realizado através de um processo iterativo, que evolui de acordo com o projeto. Essa lista é definida pelo product Owner.
