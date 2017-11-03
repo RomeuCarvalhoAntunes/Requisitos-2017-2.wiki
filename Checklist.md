@@ -141,10 +141,10 @@
 ### Casos de Uso
 
 1- Os casos de usos estão condizentes com os cenários?
-Resposta: Sim
+ - Resposta: Sim
 
 2-Os diagramas de casos de uso estão condizentes com os cenários e os casos de uso da aplicação?
-Resposta: Sim
+ - Resposta: Sim
 
 
 ### Referência extra:
