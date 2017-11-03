@@ -8,8 +8,8 @@
 ### Técnicas
 #### Observação participativa
 <p align="justify">
-Aplicaremos a observação participativa para entendermos melhor o contexto dos três <i>stakeholders</i> mencionados. No caso dos desenvolvedores da aplicação, buscaremos saber, por meio de informações e documentação oficial da Steam, aspectos do sistema que são relevantes para a aplicação dos requisitos que serão levantados a partir da análise dos outros <i>stakeholders</i>. No caso do desenvolvedor de jogos e do usuário final, buscaremos simular atividades que seriam realizadas por esses papeis.
-- Desenvolvedor de jogos: Como eu lanço meu jogo na Steam? Como vincular meu jogo à Steam?
+Aplicaremos a observação participativa para entendermos melhor o contexto dos três <i>stakeholders</i> mencionados. No caso dos desenvolvedores da aplicação, buscaremos saber, por meio de informações e documentação oficial da Steam, aspectos do sistema que são relevantes para a aplicação dos requisitos que serão levantados a partir da análise dos outros <i>stakeholders</i>. No caso do desenvolvedor de jogos e do usuário final, buscaremos simular atividades que seriam realizadas por esses papeis.<br />
+- Desenvolvedor de jogos: Como eu lanço meu jogo na Steam? Como vincular meu jogo à Steam? <br />
 - Jogador: Como comprar algum jogo? Preciso de conta? Quais as funções as quais eu tenho acesso?
 </p>
 
