@@ -1,10 +1,12 @@
 # Cenários
-Inicialmente, para o projeto steam, foram levantados 10 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
+Inicialmente, para o projeto steam, foram levantados 11 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
 
 
 
 ## Cenários Geral.
 Aqui estão listados e descritos os cenários que não necessitam de especificação de Ator.
+
+###### Acessar a Steam pelo navegador
 
 | Título    	| Acessar a Steam pelo navegador|
 | -------- | ----------------------------------------------------------------------------- |
@@ -12,9 +14,23 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 | Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pós condição 1 - Acesso com sucesso |
 | Atores | [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante), [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) ou [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) |
 | Recursos | 1 - Acesso à Internet |
-| Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) inicia seu aparelho <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) o navegador <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) digita o endereço eletrônico da Steam <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa com sucesso o site da Steam |
-| Restrição | 1 - Conexão à internet |
+| Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) inicia seu aparelho <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) inicia seu navegador <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) digita o endereço eletrônico da Steam <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa com sucesso o site da Steam |
+| Restrição | 1 - Falta de conexão com a internet |
 | Exceção | 1 - Queda/Falta de conexão tanto pela steam ou pelo [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) <br/> 2 - Endereço eletrônico inválido |
+
+<br/>
+
+###### Acessar página do jogo na Loja Steam
+
+| Título    	| Acessar página do jogo na Loja Steam|
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Acessar a página de um jogo na [loja steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#loja-steam) |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pós condição 1 - Acesso com sucesso |
+| Atores | [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante), [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) ou [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) |
+| Recursos | 1 - Acesso à Internet |
+| Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) [acessa o site da Steam](#acessar-a-steam-pelo-navegador) <br/>  [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) busca o jogo na [loja steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#loja-steam) <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa, com sucesso, a página do jogo desejado |
+| Restrição | 1 - Falta de conexão com a internet |
+| Exceção | 1 - Queda/Falta de conexão tanto pela steam ou pelo [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) <br/> 2 - Jogo inexistente |
 
 <br/>
 <br/>
@@ -23,14 +39,16 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 ## Cenários de Visitante
 Aqui estão listados e descritos os cenários que o Ator [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) pode realizar.
 
+###### Cadastrar-se na plataforma Steam
+
 | Título    	| Cadastrar-se na plataforma Steam |
 | -------- | ----------------------------------------------------------------------------- |
 | Objetivo | Realizar cadastro de forma efetiva na plataforma Steam |
 | Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pós condição 1 - Cadastro efetuado com sucesso na plataforma |
 | Atores | [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) |
 | Recursos | 1 - Acesso à internet <br/> 2 - Email válido |
-| Episódios | [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) acessa o site da Steam <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) clica no botão "Iniciar sessão" <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) clica no botão "Cadastrar-se" <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) preenche os dados necessários <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) recebe um email de confirmação  |
-| Restrição | 1 - Conexão à internet  <br/> 2 - [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) sem email  |
+| Episódios | [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) [acessa o site da Steam](#acessar-a-steam-pelo-navegador) <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) clica no botão "Iniciar sessão" <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) clica no botão "Cadastrar-se" <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) preenche os dados necessários <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) recebe um email de confirmação <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) confirma o cadastro pelo email recebido <br/> [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) é cadastrado com sucesso|
+| Restrição | 1 - Falta de conexão com a internet  <br/> 2 - [Visitante](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#visitante) sem email  |
 | Exceção | 1 - Queda/Falta de conexão por parte do [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) e da Steam <br/> 2 - Email já registrado |
 
 <br/>
@@ -40,6 +58,7 @@ Aqui estão listados e descritos os cenários que o Ator [Visitante](/RomeuCarva
 ## Cenários de usuário
 Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) pode realizar.
 
+###### Adicionar um jogo da Steam à Lista de Desejos
 
 | Título    	| Adicionar um jogo da Steam à Lista de Desejos |
 | -------- | ----------------------------------------------------------------------------- |
@@ -48,10 +67,12 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Atores    	| [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
 | Recursos  	| 1 - Acesso à internet. <br/> 2 - Conta validada na Steam. |
 | Episódios 	| [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa a Steam. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) busca e acessa [página do jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#página-do-jogo)/[aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo) que deseja adquirir. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica no botão "Adicionar à [lista de desejos](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#lista-de-desejos)". <br/> Jogo/[aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo) é adicionado a sua [lista de desejos](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#lista-de-desejos). |
-| Restrição 	| 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) não logado <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem conta validada. <br/> 3 - Conexão à internet |
+| Restrição 	| 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) não logado <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem conta validada. <br/> 3 - Falta de conexão com a internet |
 | Exceção   	| 1 - Queda/Falta de conexão por parte do [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) ou da Steam. |
 
 <br/>
+
+###### Ativação de produto por chave
 
 | Título    	| Ativação de produto por chave |
 | -------- | ----------------------------------------------------------------------------- |
@@ -60,10 +81,12 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Atores | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
 | Recursos | 1 - Acesso à internet. <br/> 2 - Conta validada Steam.|
 | Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa a Steam. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica na opção "[biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca)". <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica na opção "Ativar um código de produto". <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) aceita os termos de compromisso. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) insere a [chave do produto](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#chave-do-jogo). <br/> Produto é adicionado à [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca).|
-| Restrição | 1 - Conexão à internet  <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem [chave](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#chave-do-jogo)  |
+| Restrição | 1 - Falta de conexão com a internet  <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem [chave](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#chave-do-jogo) |
 | Exceção | 1 - Queda/Falta de conexão por parte do [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) e da Steam <br/> 2 - [Chave](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#chave-do-jogo) inválida |
 
 <br/>
+
+###### Avaliar produto
 
 | Título    	| Avaliar produto |
 | -------- | ----------------------------------------------------------------------------- |
@@ -72,22 +95,26 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Atores    	| [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
 | Recursos  	| 1 - Acesso à internet.  <br/> 2 - Conta validada Steam. |
 | Episódios 	| [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa a Steam. <br/>  [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) busca e acessa página/[aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo) do jogo que deseja avaliar. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) rola a página até a área de [avaliação](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#avaliação). <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) escreve a [avaliação](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#avaliação) sobre o produto. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona se sua [avaliação](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#avaliação) será visível para todo público ou apenas para amigos. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona se recomendaria ou não o produto. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) envia sua [avaliação](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#avaliação). <br/> [Avaliação](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#avaliação) é enviado e se mantém visível na [página do jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#página-do-jogo) para o público selecionado. |
-| Restrição 	| 1 - Conexão à internet  <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) não possuir o jogo que deseja avaliar. |
+| Restrição 	| 1 - Falta de conexão com a internet  <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) não possuir o jogo que deseja avaliar. |
 | Exceção   	| 1 - Queda/Falta de conexão por parte do [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) ou da Steam  |
 
 <br/>
+
+###### Jogar um jogo
 
 | Título | Jogar um jogo |
 | -------- | ----------------------------------------------------------------------------- |
 | Obejtivo | Jogar um jogo disponível em sua [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) |
 | Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário <br/> Pré condição 1 - Jogo disponível na [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) pessoal do [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) <br/> Pós condição 1 - Jogo ser jogado. |
 | Atores | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
-| Recursos | 1 - Acesso à internet <br/> 2 - Conta validada Steam |
+| Recursos | 1 - Conta Steam |
 | Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) liga o computador. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) inicia o [aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo) da Steam. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) entra com a conta criada previamente no [aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo). <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) navega pelas barras do menu até a opção "[biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca)". <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica na opção expandida do menu "jogos". <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona o jogo em sua lista de jogos. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica em Jogar. |
 | Restrições | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem conta da Steam |
 | Exceções | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem jogos em sua [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) |
 
 <br/>
+
+###### Realizar pagamento
 
 | Título | Realizar pagamento |
 | -------- | ----------------------------------------------------------------------------- |
@@ -96,10 +123,12 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Atores   | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
 | Recursos | 1 - Acesso à internet <br/> 2 - Conta validada Steam <br/> 3 - Meio de pagamento válido |
 | Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) liga o computador <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) inicia o [aplicativo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#aplicativo) da Steam. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica no botão "Loja" <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) Seleciona o jogo desejado <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica no botão "Comprar" <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) preenche os dados de pagamento <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) tem o jogo comprado com sucesso. |
-| Restrições | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem conta da Steam <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem forma de pagamento válida |
+| Restrições | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem conta da Steam <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem forma de pagamento válida <br/> 3 - Falta de conexão com a internet|
 | Exceções | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) com o pagamento rejeitado |  
 
 <br/>
+
+###### Solicitar reembolso
 
 | Título    	| Solicitar reembolso |
 | -------- | ----------------------------------------------------------------------------- |
@@ -108,10 +137,12 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Atores | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário). |
 | Recursos | 1 - Acesso à internet <br/> 2 - Conta validada Steam  |
 | Episódios | O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa a página de suporte da Steam. <br/> O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) loga com a sua conta Steam. <br/> O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa a categoria de reembolso. <br/> O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona o produto a ser reembolsado. <br/> O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) realiza a solicitação de reembolso. <br/> O funcionário da Steam analisa o pedido. <br/> O funcionário da Steam aprova o reembolso. <br/> O jogo é removido da [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) do [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) e o dinheiro é devolvido. |
-| Restrição | 1 - O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) utilizou o produto por mais de 2h. |
+| Restrição | 1 - O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) utilizou o produto por mais de 2h. <br/> 2 - Falta de conexão com a internet|
 | Exceção | 1 - Reembolso negado. |
 
 <br/>
+
+###### Ter acesso à um jogo pago da Steam
 
 | Título    	| Ter acesso à um jogo pago da Steam |                                                                                                                
 | -------- | ----------------------------------------------------------------------------- |
@@ -120,13 +151,15 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Atores    	| [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
 | Recursos  	| 1 - Acesso à internet <br/> 2 - Forma de pagamento válida |
 | Episódios 	| [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) liga o computador <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) almeja ter acesso à um jogo pago da Steam <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa o site/cliente da Steam <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa a [loja da Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#loja-steam) <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) pesquisa o jogo almejado <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona o jogo almejado <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona a opção de compra, adicionar ao [carrinho](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#carrinho-da-steam). <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) verifica os itens no [carrinho](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#carrinho-da-steam) e procede para a compra ou retorna à [loja](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#loja-steam) <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona que quer comprar para si mesmo <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona a forma de pagamento <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) efetua a compra|
-| Restrição 	| 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) já possui o jogo <br/> 2 - Jogo estar disponível para compra <br/> |
+| Restrição 	| 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) já possui o jogo <br/> 2 - Jogo estar disponível para compra <br/> 3 - Falta de conexão com a internet|
 | Exceção   	| 1 - Queda/Falta de conexão por parte do [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) e da Steam <br/> 2 - Instabilidade na forma de pagamento escolhida |
 
 <br/>
 
 ## Cenários de desenvolvedor:
 Aqui estão listados e descritos os cenários que o Ator [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) pode realizar.
+
+###### Submeter jogo à Steam
 
 | Título    	| Submeter jogo à Steam |
 | -------- | ----------------------------------------------------------------------------- |
@@ -135,7 +168,7 @@ Aqui estão listados e descritos os cenários que o Ator [Desenvolvedor](/RomeuC
 | Atores    	| [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) |
 | Recursos  	| 1 - Acesso à internet <br/> 2 - Possuir o jogo que sera submetido |
 | Episódios 	| [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) acessa a Steam <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) acessa o [steamworks](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#steamworks) <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) clica no botão para cadastrar-se como [desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) ou distribuidora de jogos <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) preenche formulário com dados da empresa que desenvolveu o jogo <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) assina o contrato de confidencialidade e o acordo de distribuição do Steam <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) paga a taxa de submissão <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) preenche dados de pagamento e tributários <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) cria a [página do jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#página-do-jogo) |
-| Restrição 	| 1 - Não possuir os direito do jogo à ser submetido |
+| Restrição 	| 1 - Não possuir os direito do jogo à ser submetido <br/> 2 - Falta de conexão com a internet|
 | Exceção   	| 1 - Queda/Falta de conexão por parte do [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#léxicos) e da Steam <br/> 2 - Jogo não estar de acordo com os Regulamentos e diretrizes da Steam |
 
 <br/>
