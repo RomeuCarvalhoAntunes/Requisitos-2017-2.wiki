@@ -1,5 +1,3 @@
-# Especificação Suplementar
-
 ### Histórico de Revisões
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
