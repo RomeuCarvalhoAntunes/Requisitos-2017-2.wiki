@@ -20,5 +20,7 @@ Basicamente, a Engenharia de Requisitos procura trazer para uma fase inicial do 
 </p>
 <p align="justify">
 Quanto mais nos distanciamos da definição do produto e nos aproximamos de um produto concreto, será mais custoso corrigir problemas bem como adicionar novas funcionalidades.
- </p>   
-
+</p>   
+<p align="justify">
+Um software, por ser algo atrelado à realidade , trata-se de uma abstração de fenômenos observáveis. Por isso é tão complexo e difícil visualizarmos o produto de software. Assim, parece que será mais fácil alterá-lo quando precisarmos.
+</p>
