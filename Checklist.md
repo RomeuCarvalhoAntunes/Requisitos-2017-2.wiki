@@ -37,6 +37,7 @@
 11 - Para cada cenário, os recursos estão abrangendo todas as possibilidades para o uso do produto?
  - Resposta: Não
  - Modificações: Os recursos estão abrangendo agora. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios/_compare/1228537782632edab3f807449ad180002e3d0e34...c45e021e68a2d941c57cce48befe0ab4b104daa6)
+
 12 - As palavras necessárias existem e estão linkadas nos léxicos?  
  - Resposta: Parcial
  - Modificações: Foram linkadas posteriormente. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios/_compare/1228537782632edab3f807449ad180002e3d0e34...c45e021e68a2d941c57cce48befe0ab4b104daa6)
