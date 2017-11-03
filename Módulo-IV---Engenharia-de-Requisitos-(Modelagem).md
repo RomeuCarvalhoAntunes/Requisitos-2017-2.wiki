@@ -1,6 +1,6 @@
 ## Modelagem
 
-Este módulo tem como foco a modelagem do projeto, utilizando de várias propóstas de modelagem clássicas, como:
+Este módulo tem como foco a modelagem do projeto, utilizando de várias propostas de modelagem clássicas, como:
 - Cenários e léxicos
 - Casos de uso e especificação suplementar
 - User stories e backlogs
