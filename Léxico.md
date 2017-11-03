@@ -17,7 +17,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|-------------------------------------------------------------------------|
 | NOÇÃO         | Avaliação realizada pelo [usuário](#usuário) a respeito de um [aplicativo](#aplicativo) adquirido. |
 | CLASSIFICAÇÃO | Objeto                                                                  |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) realiza uma avaliação de algum jogo.                    |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) [avalia jogo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#avaliar-produto) ou aplicativo.                   |
 | SINÔNIMO(S)   | Review                                                                  |
 
 <br />
@@ -28,7 +28,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|---------------------------------------------------------------------|
 | NOÇÃO         | Funcionalidade da Steam que permite o catálogo de jogos do [usuário](#usuário). |
 | CLASSIFICAÇÃO | Objeto                                                              |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) acessa a biblioteca de jogos.                           |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) [adiciona jogo ou aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ter-acesso-%C3%A0-um-jogo-pago-da-steam) à biblioteca. <br/> 2 - [Usuário](#usuário) [joga um jogo disponível em sua biblioteca](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#jogar-um-jogo)            |
 | SINÔNIMO(S)   | Library                                                             |
 
 <br />
@@ -39,7 +39,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|----------------------------------------------------------------------------|
 | NOÇÃO         | Funcionalidade da Steam que permite colocar vários jogos em uma só compra. |
 | CLASSIFICAÇÃO | Objeto                                                                     |
-| IMPACTO(S)    | 1- [Usuário](#usuário) adiciona produto ao carrinho.                                   |
+| IMPACTO(S)    | 1- [Usuário](#usuário) [adiciona produto ao carrinho.](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ter-acesso-%C3%A0-um-jogo-pago-da-steam)                                   |
 | SINÔNIMO(S)   | Cart                                                                       |
 
 
@@ -50,7 +50,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|-----------------------------------------------------------------|
 | NOÇÃO         | Espaço onde fica guardado o dinheiro depositado na conta steam. |
 | CLASSIFICAÇÃO | Objeto                                                          |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) adicona fundos a sua carteira Steam.                |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) adiciona fundos a sua carteira Steam. <br/> 2 - [Usuário](#usuario) [solicita 100% de reembolso na sua carteira Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#solicitar-reembolso).                |
 | SINÔNIMO(S)   | Steam Wallet                                                    |
 
 <br />
@@ -60,7 +60,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|------------------------------------------------------------|
 | NOÇÃO         | Chave utilizada para ativar um jogo comprado externamente. |
 | CLASSIFICAÇÃO | Objeto                                                     |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) utiliza a chave do jogo.                       |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) [insere a chave do jogo.](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ativa%C3%A7%C3%A3o-de-produto-por-chave)                       |
 | SINÔNIMO(S)   | Key, Game key                                              |
 
 <br />
@@ -68,9 +68,9 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 ## Comunidade
 | NOME          | Comunidade                                        |
 |---------------|---------------------------------------------------|
-| NOÇÃO         | Grupo de [usuários] que usam a Steam.               |
+| NOÇÃO         | Grupo de [usuários](#usuário) que usam a Steam.               |
 | CLASSIFICAÇÃO | Sujeito                                           |
-| IMPACTO(S)    | 1 - Comunidade da feedback de lançamento do jogo. |
+| IMPACTO(S)    | 1 - Comunidade [avalia o jogo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#avaliar-produto) ou [aplicativo](#aplicativo). |
 | SINÔNIMO(S)   | Community                                         |
 
 <br />
