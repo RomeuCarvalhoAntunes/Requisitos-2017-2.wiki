@@ -76,15 +76,12 @@
 
 2 - Todas as histórias possuem critério de aceitação?
  - Resposta: Sim
- - Modificações: n/a
 
 3 - Todas as histórias possuem responsáveis?
  - Resposta: Sim
- - Modificações: n/a
 
 4 - Para cada task existe um critério de aceitação? 
  - Resposta: Sim
- - Modificações: n/a
 
 5 - Os critérios de aceitação estão referenciados aos seus respectivos critérios de aceitação? 
  - Resposta: Não
