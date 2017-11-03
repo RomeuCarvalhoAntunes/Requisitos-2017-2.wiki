@@ -12,6 +12,7 @@ Um projeto rastreavel é mais facilmente gerenciavel e evoluido, pois o rastro p
 <p align="justify">
 A pré-rastreabilidade é a rastreabilidade relacionado com o contexto que existia antes da implementação da aplicação, ela ajuda a entender os problemas que o produto desenvolvido busca resolver e  os problemas criados pelo mesmo.
 </p>
+
 ## RichPicture.
 
 <p align="justify">
