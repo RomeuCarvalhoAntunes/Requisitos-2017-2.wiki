@@ -14,7 +14,7 @@
 #### [30 de agosto a 4 de setembro](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/30-de-agosto-a-4-de-setembro)
 ---
 
-### [Módulo IV - Engenharia de Requisitos (Modelagem)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-4)
+### [Módulo IV - Engenharia de Requisitos (Modelagem)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-IV---Engenharia-de-Requisitos-(Modelagem))
 
 #### [Cenários](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios)
 #### [Léxicos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico)
