@@ -142,7 +142,8 @@
 <br />
 
 Referências:
-- [instalar jogo](#UC09 - Instalar Jogo)
+- [UC09 - Instalar Jogo](#uc09---instalar-jogo)
+
 <br />
 
 
