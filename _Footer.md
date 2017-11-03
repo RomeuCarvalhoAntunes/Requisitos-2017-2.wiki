@@ -1,1 +1,2 @@
 Engenharia de Requisitos - Grupo 02 - 2017.2
+Todos os conteúdos apresentados nesta wiki fazem referência direta ou indiretamente aos materiais disponibilizados na plataforma Aprender, na disciplina de Requisitos. 
