@@ -26,6 +26,8 @@ Para se formalizar o cenário, é necessário abstrações, como:
 
 [Cenários](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios)
 
+---
+
 <p align="justify">&emsp;&emsp; 
 Os léxicos são um conjunto de palavra - significado, que formam um dicionário, visando identificar palavras ou expressões peculiares a um certo contexto.
 <br />
@@ -34,6 +36,7 @@ Cada palavra (símbolo) contém noção e impacto. Noção é o sentido literal 
 
 [Léxicos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico)
 
+---
 
 ### Casos de uso e Especificação suplementar
 
@@ -61,11 +64,15 @@ Também existem os relacionamentos entre casos de uso:
 
 [Especificações de Caso de Uso](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%B5es-de-Caso-de-Uso)
 
+---
+
 <p align="justify">&emsp;&emsp; 
 A especificação suplementar é dada por um documento em linguagem que foca em especificar os requisitos não funcionais. Esse artefato é orientado pelo FURPS+: Functionality, Usability, Reliability, Performance, Supportability, plus: design constraints, implementation constraints, interface constraints, physical constraints.
 </p>
 
 [Especificação Suplementar](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+
+---
 
 ### User stories e backlog
 <p align="justify">&emsp;&emsp; 
