@@ -11,6 +11,8 @@
 
 ### [Módulo III - Engenharia de Requisitos (Elicitação) :white_check_mark:](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/T%C3%A9cnica-de-Elicita%C3%A7%C3%A3o)
   * [Técnica de Elicitação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/T%C3%A9cnica-de-Elicita%C3%A7%C3%A3o)
+  * [Questionários]
+  * [Resultados]
 ---
 
 ### [Módulo IV - Engenharia de Requisitos (Modelagem) :x:](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-IV---Engenharia-de-Requisitos-(Modelagem))
