@@ -23,7 +23,7 @@ Para se formalizar o cenário, é necessário abstrações, como:
 - Exceção
 - Episódios
 
-#link para cenários
+[Cenários](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios)
 
 <p align="justify">
 Os léxicos são um conjunto de palavra - significado, que formam um dicionário, visando identificar palavras ou expressões peculiares a um certo contexto.
@@ -31,7 +31,7 @@ Os léxicos são um conjunto de palavra - significado, que formam um dicionário
 Cada palavra (símbolo) contém noção e impacto. Noção é o sentido literal dessa palavra, denotativo. Impacto é a influência do símbolo na aplicação. Os símbolos podem conter sinônimos, além de mais de um impacto/noção.
 </p>
 
-#link para léxicos
+[Léxicos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico)
 
 ### User stories e backlog
 <p align="justify">
