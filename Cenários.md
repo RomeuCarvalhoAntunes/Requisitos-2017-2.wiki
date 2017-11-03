@@ -1,4 +1,3 @@
-# Cenários
 Inicialmente, para o projeto steam, foram levantados 11 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
 
 
