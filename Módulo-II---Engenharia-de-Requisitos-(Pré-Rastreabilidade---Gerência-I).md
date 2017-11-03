@@ -2,7 +2,7 @@
 
 ## Rastreabilidade
 <p align="justify">
-O termo rastreabilidade no escopo de requisitos de software define a capacidade de se conectar(rastrear) uma funcionalidade a um requisito ou até mesmo a fonte de informação ou stakeholder que definiu a nessecidade de sua criação e a forma que ela deve se comportar. Um requisisto é considerado rastreavel quando é possivel recuperar, sem grandes esforços, todos os artefatos e documentos relacionados a ele.
+O termo rastreabilidade no escopo de requisitos de software define a capacidade de se conectar (rastrear) uma funcionalidade a um requisito ou até mesmo a fonte de informação ou stakeholder que definiu a nessecidade de sua criação e a forma que ela deve se comportar. Um requisisto é considerado rastreavel quando é possivel recuperar, sem grandes esforços, todos os artefatos e documentos relacionados a ele.
 </p>
 <p align="justify">
 Um projeto rastreavel é mais facilmente gerenciavel e evoluido, pois o rastro permite que novos membros entendam o contexto muitas dificuldades e que os gerentes entendam o motivo das decisões tomadas, a origem das funcionalidade implementase requisitos garantindo uma maior seguranção ao refatora-los e ao evolui-los
