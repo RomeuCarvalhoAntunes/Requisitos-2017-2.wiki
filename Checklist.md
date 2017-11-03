@@ -1,3 +1,21 @@
+### Richpicture
+1 - Todos os pontos de vista estão definidos em richpictures separados?
+ - Resposta: Sim
+
+2 - Todos os atores do sistema estão definidos no richpicture?
+ - Resposta: Não
+ - Modificações: O usuário visitante precisa ser adicionado.
+
+3 - O richpicture geral está representando bem o sistema?
+ - Resposta: Sim
+
+---
+### Questionários
+
+1 - Os questionários estão levantando muitos requisitos?
+ - Resposta? Não
+ - Modificações: Foi criado um novo questionário para melhor elicitação de requisitos. [questionário](https://goo.gl/forms/JEHTA4tNZqwH94Ve2).
+---
 ### Cenário 
 
 1 - Todos os cenários possuem título? 
@@ -43,6 +61,24 @@
  - Modificações: Foram linkadas posteriormente. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios/_compare/1228537782632edab3f807449ad180002e3d0e34...c45e021e68a2d941c57cce48befe0ab4b104daa6)
 
 ---
+### Léxicos
+
+1 - Os léxicos estão padronizados em sua representação?
+ - Resposta: Sim
+
+2 - Todos os impactos estão definidos?
+ - Resposta: Não
+ - Modificações: Definir todos os impactos baseados nos cenários. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico/_compare/adb1016491c953da4347e59078f33baee9f373a0...e3b22bffb8ddbf088a018b9750a77c2a33663909)
+
+3 - Os léxicos contém sinônimos?
+ - Resposta: Parcial
+ - Modificações: Os sinônimos mais relevantes foram adicionados. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico/_compare/091d8049a16ab15ab7780e991e503fc474c6a71e...71da2b574a6ffcd334710dcc8f8175a3f632847f)
+
+4 - Os links dos cenários estão definidos nos léxicos?
+ - Resposta: Não
+ - Modificações: Os links serão adicionados.
+
+---
 ### Especificação de Casos de Uso
 
 1 - Todas as pré-condições estão devidamente informadas nas regras de negócio?
@@ -68,6 +104,23 @@
 
 7 - As especificações estão ordenadas numericamente?
  - Resposta: Sim
+
+---
+### Diagrama de Casos de Uso
+
+1 - Os diagramas de casos de uso estão condizentes com os cenários e os casos de uso da aplicação?
+ - Resposta: Sim
+
+2 - As relações include e extend estão definidas corretamente?
+ - Resposta:
+
+3 - O diagrama de cada escopo do projeto está definido?
+ - Resposta: Sim.
+
+--- 
+### Especificação suplementar
+#todo
+
 
 ---
 ### Sprint e Backlog
@@ -108,7 +161,6 @@
  - Resposta: Sim
 
 ---
-
 ### Épicos e Features
 
 1 - Todos os épicos existentes derivam do tema proposto?
@@ -135,15 +187,14 @@
  - Resposta: Sim
 
 ---
+### iStar
+#todo
 
-### Casos de Uso
+---
+### NFR Framework
+#todo
 
-1- Os casos de usos estão condizentes com os cenários?
- - Resposta: Sim
-
-2-Os diagramas de casos de uso estão condizentes com os cenários e os casos de uso da aplicação?
- - Resposta: Sim
-
+---
 
 ### Referência extra:
 - [Checklist grupo tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist)
