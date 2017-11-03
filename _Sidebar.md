@@ -14,7 +14,7 @@
 #### [30 de agosto a 4 de setembro](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/30-de-agosto-a-4-de-setembro)
 ---
 
-### [(Módulo IV - Engenharia de Requisitos (Modelagem))](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo4)
+### [Módulo IV - Engenharia de Requisitos (Modelagem)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-IV---Engenharia-de-Requisitos-(Modelagem))
 
 #### [Cenários](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios)
 #### [Léxicos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico)
@@ -32,7 +32,7 @@
 
 
 
-### [Módulo V - Engenharia de Requisitos (Análise)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo5)
+### [Módulo V - Engenharia de Requisitos (Análise)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-V---Engenharia-de-Requisitos-(An%C3%A1lise))
 #### [Políticas de Verificação e Validação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Pol%C3%ADticas-de-Verifica%C3%A7%C3%A3o-e-Valida%C3%A7%C3%A3o)
 ---
 ### [Módulo VI - Engenharia de Requisitos (Pós-Rastreabilidade - Gerência II)] (https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo6)
