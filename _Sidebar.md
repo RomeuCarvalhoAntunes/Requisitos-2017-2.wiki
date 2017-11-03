@@ -6,7 +6,7 @@
 
 ### [Módulo II - Engenharia de Requisitos (Pré-Rastreabilidade - Gerência I) :white_check_mark:](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-II---Engenharia-de-Requisitos-(Pr%C3%A9-Rastreabilidade---Ger%C3%AAncia-I))
   * [RichPicture](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/RichPicture)
-  * [Argumentação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Argumentacao)
+  * [Argumentação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Argumenta%C3%A7%C3%A3o)
 ---
 
 ### [Módulo III - Engenharia de Requisitos (Elicitação) :white_check_mark:](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/T%C3%A9cnica-de-Elicita%C3%A7%C3%A3o)
