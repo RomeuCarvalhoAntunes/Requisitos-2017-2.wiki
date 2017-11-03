@@ -68,7 +68,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 ## Comunidade
 | NOME          | Comunidade                                        |
 |---------------|---------------------------------------------------|
-| NOÇÃO         | Grupo de [usuários] que usam a Steam.               |
+| NOÇÃO         | Grupo de [usuários](#usuário) que usam a Steam.               |
 | CLASSIFICAÇÃO | Sujeito                                           |
 | IMPACTO(S)    | 1 - Comunidade da feedback de lançamento do jogo. |
 | SINÔNIMO(S)   | Community                                         |
