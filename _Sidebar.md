@@ -1,6 +1,6 @@
 ![logo](http://lh6.ggpht.com/_HIpCa12V_M0/S7qUtGOHRzI/AAAAAAAABiI/GTTgrCjn5GM/steam.png)
 
-### [Módulo I - Engenharia de Requisitos Visão Geral] (https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-I---Engenharia-de-Requisitos---Vis%C3%A3o-Geral)
+### [Módulo I - Engenharia de Requisitos Visão Geral](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-I---Engenharia-de-Requisitos---Vis%C3%A3o-Geral)
 
 
 
