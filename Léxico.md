@@ -50,7 +50,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|-----------------------------------------------------------------|
 | NOÇÃO         | Espaço onde fica guardado o dinheiro depositado na conta steam. |
 | CLASSIFICAÇÃO | Objeto                                                          |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) adicona fundos a sua carteira Steam. <br/> 2 - [Usuário](#usuario) [solicita 100% de reembolso na sua carteira Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#solicitar-reembolso).                |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) adiciona fundos a sua carteira Steam. <br/> 2 - [Usuário](#usuario) [solicita 100% de reembolso na sua carteira Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#solicitar-reembolso).                |
 | SINÔNIMO(S)   | Steam Wallet                                                    |
 
 <br />
