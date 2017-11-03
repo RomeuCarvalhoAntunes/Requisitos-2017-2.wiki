@@ -6,7 +6,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|----------------------------------------|
 | NOÇÃO         | Produto comercializado pelo sistema.   |
 | CLASSIFICAÇÃO | Sujeito                                |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) inicia o aplicativo Steam. |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) inicia o aplicativo Steam.<br/> 2 - [Usuário](#usuário) adiciona um jogo ou aplicativo a lista de desejos.<br/> 3 - [Usuário](#usuário) adiciona jogo ou aplicativo à [biblioteca](#biblioteca).<br/> [Usuário](#usuário) avalia jogo ou aplicativo.     |
 | SINÔNIMO(S)   | Aplicação                              |
 
 <br />
@@ -17,7 +17,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|-------------------------------------------------------------------------|
 | NOÇÃO         | Avaliação realizada pelo [usuário](#usuário) a respeito de um [aplicativo](#aplicativo) adquirido. |
 | CLASSIFICAÇÃO | Objeto                                                                  |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) realiza uma avaliação de algum jogo.                        |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) realiza uma avaliação de algum jogo.                    |
 | SINÔNIMO(S)   | Review                                                                  |
 
 <br />
