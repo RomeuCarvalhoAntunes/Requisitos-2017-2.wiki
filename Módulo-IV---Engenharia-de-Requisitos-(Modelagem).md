@@ -5,7 +5,7 @@ Este módulo tem como foco a modelagem do projeto, utilizando de várias propós
 - Casos de uso e especificação suplementar
 - User stories e backlogs
 
-E além dessas, modelagens orientadas à meta:
+E além dessas, modelagens emergentes, orientadas à meta:
 - iStar - Intencionalidade distribuída
 - NFR Framework
 
@@ -32,6 +32,37 @@ Cada palavra (símbolo) contém noção e impacto. Noção é o sentido literal 
 </p>
 
 #link para léxicos
+
+
+### Casos de uso e Especificação suplementar
+
+<p align="justify">
+Os casos de uso são divididos em 2 artefatos: Diagrama de casos de uso e Especificação de casos de uso. Ambos pertencem a uma abordagem de modelo tradicional chamada UML (Unified Modeling Language). Os casos de uso, também chamados de diagramas comportamentais, tem um foco específico nos requisitos funcionais. Ele é utilizado para descrever um conjunto de ações que um ou mais sistemas devem desempenhar com influência de um ou mais usuários externos a esse sistema. O sistema pode ser referido como o sujeito, enquanto o usuário é definido como ator.<br />
+A especificação dos casos de uso busca esclarecer e detalhar maior o caso de uso, utilizando de linguagem natural. Essa especificação contém algumas abstrações necessárias, como por exemplo:
+</p>
+
+- Descrição -> Descrição do caso de uso
+- Ator(es) -> Atores que participarão do caso de uso.
+- Pré-condições -> Condições prévias que necessitam estar satisfeitas para o caso de uso ocorrer.
+- Pós-condições -> Condições que devem estar realizadas após o caso de uso ocorrer.
+- Fluxo principal -> Fluxo natural do caso de uso para alcançar sucesso.
+- Fluxo alternativo -> Caminho alternativo que o caso de uso pode seguir para também alcançar sucesso.
+- Fluxo de exceção -> Possível caminho que finalizará o caso de uso com exceção. Esses fluxos devem ser tratados.
+
+<p align="justify">
+Também existem os relacionamentos entre casos de uso:
+</p>
+
+- Include -> Quando um caso de uso deve ser realizado após um caso de uso prévio obter sucesso.
+- Extend -> Quando um caso de uso pode ser realizado após um caso de uso prévio obter sucesso.
+
+#link para especificação e diagramas de caso de uso
+
+<p align="justify">
+A especificação suplementar é dada por um documento em linguagem que foca em especificar os requisitos não funcionais. Esse artefato é orientado pelo FURPS+: Functionality, Usability, Reliability, Performance, Supportability, plus: design constraints, implementation constraints, interface constraints, physical constraints.
+</p>
+
+#link para especificação suplementar
 
 ### User stories e backlog
 <p align="justify">
