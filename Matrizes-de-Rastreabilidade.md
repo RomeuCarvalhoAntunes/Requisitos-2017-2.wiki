@@ -61,8 +61,8 @@
 ##### Requisitos de Desenvolvedor da Aplicação
 | Requisito | Documento fonte | Técnica de Elicitação | Contexto |
 |---------- | --------------- | --------------------- | -------- |
-|Requisito|Documento|Tecnica|Contexto|
-|Requisito|Documento|Tecnica|Contexto|
-|Requisito|Documento|Tecnica|Contexto|
-|Requisito|Documento|Tecnica|Contexto|
-|Requisito|Documento|Tecnica|Contexto|
+|Os servidores para download dos jogos devem suportar uma grande quantidade de dados|[Estatísticas de download fornecidas pela Steam](http://store.steampowered.com/stats/content/)|Introspecção|Infraestrutura|
+|O sistema deve possuir plataforma para pesquisa e análise estatística do hardware de seus usuários|[Resultados da pesquisa de hardware feita pela Steam](http://store.steampowered.com/hwsurvey)|Introspecção|Infraestrutura|
+|O sistema deve permitir que os jogadores utilizem seus produtos sem que estejam conectados à internet|[Informações oficiais sobre o Modo Offline](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555)|Obsevação participativa|Experiência de usuário|
+|O sistema deve fornecer sistema anti-trapaça|[Informações oficiais sobre o VAC (Valve Anti Cheat)](https://support.steampowered.com/kb_article.php?ref=7849-Radz-6869)|Observação participativa e introspecção|Experiência de usuário|
+|O sistema deve fornecer mecanismo adicional de segurança para seus usuários|[Página oficial informando sobre o sistema de segurança adicional implementado na Steam](https://support.steampowered.com/kb_article.php?ref=4020-ALZM-5519)|Observação participativa e introspecção|Segurança|
