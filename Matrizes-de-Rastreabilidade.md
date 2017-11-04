@@ -53,10 +53,10 @@
 
 | Requisito | Documento fonte | Técnica de Elicitação | Contexto |
 |---------- | --------------- | --------------------- | -------- |
-|Requisito|Documento|Tecnica|Contexto|
-|Requisito|Documento|Tecnica|Contexto|
-|Requisito|Documento|Tecnica|Contexto|
-|Requisito|Documento|Tecnica|Contexto|
+|O sistema deve possuir plataforma de envio de jogos com procedimentos e regras definidos antes do envio|[Página oficial do Steam Direct (Plataforma para publicação de jogos na Steam)](https://partner.steamgames.com/steamdirect)|Introspecção|Disponibilização de produtos|
+|O produto, para ser publicado, deve estar vinculado a uma empresa|[Imagem retirada do formulário de registro do Steam Direct](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2011-43-04.png?raw=true)|Observação participativa e Introspecção|Disponibilização de produtos|
+|O sistema deve fornecer API para integração dos serviços da Steam com os jogos fornecidos|[Documentação da API fornecida pela Steam](https://partner.steamgames.com/doc/sdk/api)|Observação participativa e Introspecção|Disponibilização de produtos|
+|O sistema deve fornecer espaço para os desenvolvedores responderem às análises feitas por jogadores|[Página oficial que informa, aos desenvolvedores, quais as vantagens do sistema de avaliação](http://store.steampowered.com/reviews/)|Introspecção|Plataforma social integrada|
 
 ##### Requisitos de Desenvolvedor da Aplicação
 | Requisito | Documento fonte | Técnica de Elicitação | Contexto |
