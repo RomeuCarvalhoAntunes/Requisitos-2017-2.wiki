@@ -13,3 +13,22 @@
 |O sistema deve permitir que o usuário possua uma lista de desejos de produtos|[Adicionar um jogo Steam à Lista de Desejos](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#adicionar-um-jogo-da-steam-%C3%A0-lista-de-desejos)|[UC06 - Adicionar à lista de desejos](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc06---adicionar-%C3%A0-lista-de-desejos)|[Como um usuário, eu desejo ter uma lista de desejos para poder manter meus produtos favoritos e comprá-los mais tarde](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-desejos-para-poder-manter-meus-produtos-favoritos-e-compr%C3%A1-los-mais-tarde)|[Todas as _user stories_ relacionadas ao _epic_](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-desejos-para-poder-manter-meus-produtos-favoritos-e-compr%C3%A1-los-mais-tarde)|
 |O sistema deve fornecer plataforma para o usuário publicar sua opinião sobre o jogo|[Avaliar produto](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#avaliar-produto)|[UC01 - Avaliar um jogo da Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc01---avaliar-um-jogo-da-steam)|[Como um usuário, desejo participar de um sistema de avaliação de jogos](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-usu%C3%A1rio-desejo-participar-de-um-sistema-de-avalia%C3%A7%C3%A3o-de-jogos)|[Eu, como jogador, desejo visualizar avaliação dos jogos que eu pretendo comprar para ter acesso à opinião de outros jogadores](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-usu%C3%A1rio-desejo-participar-de-um-sistema-de-avalia%C3%A7%C3%A3o-de-jogos) e [Eu, como jogador, desejo avaliar um jogo que eu comprei para outros jogadores terem acesso à minha opinião](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-usu%C3%A1rio-desejo-participar-de-um-sistema-de-avalia%C3%A7%C3%A3o-de-jogos)|
 |O sistema deve fornecer a possibilidade do usuário compartilhar a sua biblioteca de jogos com outros usuários|[Compartilhar acesso dos produtos Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#compartilhar-acesso-dos-produtos-steam)|-------------|--------|--------------|
+
+##### Requisitos de Desenvolvedor de Jogos
+
+| Requisito | Cenário | Caso de Uso | _Epic_ | _User Story_ |
+|---------- | ------- | ----------- | ------ | ------------ |
+|O sistema deve possuir plataforma de envio de jogos com procedimentos e regras definidos antes do envio|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
+|O produto, para ser publicado, deve estar vinculado a uma empresa|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
+|O sistema deve fornecer API para integração dos serviços da Steam com os jogos fornecidos|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
+|O sistema deve fornecer espaço para os desenvolvedores responderem às análises feitas por jogadores|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
+
+##### Requisitos de Desenvolvedor da aplicação
+
+| Requisito | Cenário | Caso de Uso | _Epic_ | _User Story_ |
+|---------- | ------- | ----------- | ------ | ------------ |
+|Os servidores para download dos jogos devem suportar uma grande quantidade de dados|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
+|O sistema deve possuir plataforma para pesquisa e análise estatística do hardware de seus usuários|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
+|O sistema deve permitir que os jogadores utilizem seus produtos sem que estejam conectados à internet|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
+|O sistema deve fornecer sistema anti-trapaça|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
+|O sistema deve fornecer mecanismo adicional de segurança para seus usuários|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
