@@ -11,6 +11,7 @@
 | 20/09/2017 | 1.5    | UC12, UC13           | Arthur Assis      |
 | 29/10/2017 | 1.6    | UC17, revisões       | Lucas Henrique    |
 | 29/10/2017 | 1.7    | Trocando termo Usuário -> Jogador   | Lucas Henrique    |
+| 03/11/2017 | 1.8    | Revisão da formatação   | Lucas Henrique e Romeu Antunes    |
 
 
 # Índice
@@ -286,7 +287,7 @@ Referências:
 <br />
 
 
-Referências: 
+Referências:
 - [UC15 - Realizar pagamento](#uc15-realizar-pagamento)
 - [UC08 - Comprar jogo como presente](#uc08---comprar-jogo-como-presente)
 <br />
@@ -325,7 +326,7 @@ Referências:
 
 <br />
 
-Referências: 
+Referências:
 - [UC15 - Realizar pagamento](#uc15-realizar-pagamento)
 
 <br />
