@@ -1,4 +1,4 @@
-Inicialmente, para o projeto steam, foram levantados 13 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
+Inicialmente, para o projeto steam, foram levantados 14 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
 
 
 
@@ -198,5 +198,19 @@ Aqui estão listados e descritos os cenários que o Ator [Desenvolvedor](/RomeuC
 | Episódios 	| [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) [acessa o site da Steam](#acessar-a-steam-pelo-navegador) <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) acessa o [steamworks](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#steamworks) <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) clica no botão para cadastrar-se como [desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) ou distribuidora de jogos <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) preenche formulário com dados da empresa que desenvolveu o jogo <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) assina o contrato de confidencialidade e o acordo de distribuição do Steam <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) paga a taxa de submissão <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) preenche dados de pagamento e tributários <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) cria a [página do jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#página-do-jogo) |
 | Restrição 	| 1 - Não possuir os direito do jogo à ser submetido <br/> 2 - Falta de conexão com a internet|
 | Exceção   	| 1 - Queda/Falta de conexão por parte do [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#léxicos) e da Steam <br/> 2 - Jogo não estar de acordo com os Regulamentos e diretrizes da Steam |
+
+<br/>
+
+###### Responder avaliação de produto
+
+| Título    	| Responder avaliação de um cliente em relação a um produto |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo  	| Responder avaliação para esclarecer questionamentos feitos |
+| Contexto  	| Local - Qualquer local <br/> Tempo - A qualquer horário <br/> Pré condição - Ser o desenvolvedor do produto avaliado <br/> Pós condição - Avaliação ter sido respondida|
+| Atores    	| [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) |
+| Recursos  	| 1 - Acesso à internet |
+| Episódios 	| [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) [acessa o site da Steam](#acessar-a-steam-pelo-navegador) <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) acessa a avaliação do produto <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) seleciona opção para responder a avaliação <br/> [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) envia a resposta da avaliação |
+| Restrição 	| 1 - Falta de conexão com a internet|
+| Exceção   	| 1 - Queda/Falta de conexão por parte do [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#léxicos) ou da Steam |
 
 <br/>
