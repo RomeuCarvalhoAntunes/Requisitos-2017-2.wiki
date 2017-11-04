@@ -1,13 +1,15 @@
 ### Forward-from
 ##### Requisitos de Usuário
-Requisitos Funcionais:
 
 | Requisito | Cenário | Caso de Uso | _Epic_ | _User Story_ |
 |---------- | ------- | ----------- | ------ | ------------ |
-|-----------|---------|-------------|--------|--------------|
-
-Requisitos Não-Funcionais:
-
-| Requisito | Especificação Suplementar | iStar | NFR Framework |
-|---------- | ------------------------- | ----- | ------------- |
-|-----------|---------------------------|-------|---------------|
+|O sistema deve fornecer registro de conta para os usuários e, através dessa conta, permitir a compra de jogos|---------|-------------|--------|--------------|
+|O sistema deve oferecer possibilidade de pagamento online|---------|-------------|--------|--------------|
+|O sistema deve permitir que usuários enviem presentes para outros usuários|---------|-------------|--------|--------------|
+|O sistema deve fornecer, periodicamente, acesso gratuito e limitado a jogos pagos|---------|-------------|--------|--------------|
+|O sistema deve fornecer possibilidade de reembolso caso o usuário não deseje mais possuir o jogo|---------|-------------|--------|--------------|
+|O sistema deve fornecer acesso a jogos gratuitos|---------|-------------|--------|--------------|
+|O sistema deve fornecer plataforma social integrada aos jogos|---------|-------------|--------|--------------|
+|O sistema deve permitir que o usuário possua uma lista de desejos de produtos|---------|-------------|--------|--------------|
+|O sistema deve fornecer plataforma para o usuário publicar sua opinião sobre o jogo|---------|-------------|--------|--------------|
+|O sistema deve fornecer a possibilidade do usuário compartilhar a sua biblioteca de jogos com outros usuários|---------|-------------|--------|--------------|
