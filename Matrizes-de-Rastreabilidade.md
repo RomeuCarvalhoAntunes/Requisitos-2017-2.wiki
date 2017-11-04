@@ -18,9 +18,9 @@
 
 | Requisito | Cenário | Caso de Uso | _Epic_ | _User Story_ |
 |---------- | ------- | ----------- | ------ | ------------ |
-|O sistema deve possuir plataforma de envio de jogos com procedimentos e regras definidos antes do envio|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
-|O produto, para ser publicado, deve estar vinculado a uma empresa|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
-|O sistema deve fornecer API para integração dos serviços da Steam com os jogos fornecidos|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
+|O sistema deve possuir plataforma de envio de jogos com procedimentos e regras definidos antes do envio|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[Caso de uso]()|[Epic]()|[User story]()|
+|O produto, para ser publicado, deve estar vinculado a uma empresa|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[Caso de uso]()|[Epic]()|[User story]()|
+|O sistema deve fornecer API para integração dos serviços da Steam com os jogos fornecidos|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[Caso de uso]()|[Epic]()|[User story]()|
 |O sistema deve fornecer espaço para os desenvolvedores responderem às análises feitas por jogadores|[Cenario]()|[Caso de uso]()|[Epic]()|[User story]()|
 
 ##### Requisitos de Desenvolvedor da aplicação
