@@ -18,10 +18,10 @@
 
 | Requisito | Cenário | Caso de Uso | _Epic_ | _User Story_ |
 |---------- | ------- | ----------- | ------ | ------------ |
-|O sistema deve possuir plataforma de envio de jogos com procedimentos e regras definidos antes do envio|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[Caso de uso]()|[Epic]()|[User story]()|
-|O produto, para ser publicado, deve estar vinculado a uma empresa|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[Caso de uso]()|[Epic]()|[User story]()|
-|O sistema deve fornecer API para integração dos serviços da Steam com os jogos fornecidos|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[Caso de uso]()|[Epic]()|[User story]()|
-|O sistema deve fornecer espaço para os desenvolvedores responderem às análises feitas por jogadores|[Responder avaliação de produto](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#responder-avalia%C3%A7%C3%A3o-de-produto)|[Caso de uso]()|[Epic]()|[User story]()|
+|O sistema deve possuir plataforma de envio de jogos com procedimentos e regras definidos antes do envio|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[UC13 - Cadastrar Steamworks](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc13---cadastrar-steamworks) e [UC12 - Submeter jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc12---submeter-jogo)|[Epic]()|[User story]()|
+|O produto, para ser publicado, deve estar vinculado a uma empresa|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[UC13 - Cadastrar Steamworks](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc13---cadastrar-steamworks)|[Epic]()|[User story]()|
+|O sistema deve fornecer API para integração dos serviços da Steam com os jogos fornecidos|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[UC12 - Submeter jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc12---submeter-jogo)|[Epic]()|[User story]()|
+|O sistema deve fornecer espaço para os desenvolvedores responderem às análises feitas por jogadores|[Responder avaliação de produto](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#responder-avalia%C3%A7%C3%A3o-de-produto)|[UC16 - Responder avaliação](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc16-responder-avalia%C3%A7%C3%A3o)|[Epic]()|[User story]()|
 
 ##### Requisitos de Desenvolvedor da aplicação
 
