@@ -1,4 +1,4 @@
-Inicialmente, para o projeto steam, foram levantados 12 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
+Inicialmente, para o projeto steam, foram levantados 13 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
 
 
 
@@ -165,6 +165,20 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Recursos  	| 1 - Acesso à internet <br/> 2 - Acesso à conta steam|
 | Episódios 	|   [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) [acessa o site da steam](#acessar-a-steam-pelo-navegador) <br/>  [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) [acessa página do jogo](#acessar-p%C3%A1gina-do-jogo-na-loja-steam) <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona opção para jogar <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) [joga o jogo](#jogar-um-jogo)|
 | Restrição 	| 1 - Jogo estar indisponível para uso |
+| Exceção   	|-|
+
+<br/>
+
+###### Compartilhar acesso dos produtos Steam
+
+| Título    	| Compartilhar acesso dos produtos Steam |                                                                                                                
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo  	| Compartilhar acesso da biblioteca Steam  |
+| Contexto  	| Local - Qualquer local <br/> Tempo - A qualquer horário <br/> <br/> Pós condição 1 - Jogo disponível na [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) de outro [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário)|
+| Atores    	| [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) compartilhador e [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) beneficiado |
+| Recursos  	| 1 - Acesso à internet <br/> 2 - Acesso à conta steam <br/> 3 - Dados públicos da conta do [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) beneficiado|
+| Episódios 	|   [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) compartilhador [acessa o site da steam](#acessar-a-steam-pelo-navegador) <br/>  [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) compartilhador acessa opção de compatilhamento de biblioteca<br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) compatilhador insere os dados públicos do [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) beneficiado <br/> Biblioteca do [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) compatilhador é extendida para o [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) beneficiado|
+| Restrição 	| 1 - Conta indisponível para compatilhamento |
 | Exceção   	|-|
 
 <br/>
