@@ -32,3 +32,37 @@
 |O sistema deve permitir que os jogadores utilizem seus produtos sem que estejam conectados à internet|-|-|-|-|
 |O sistema deve fornecer sistema anti-trapaça|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[UC12 - Submeter jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc12---submeter-jogo)|[Como um desenvolvedor, desejo integrar meu jogo com os serviços Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-desenvolvedor-desejo-integrar-meu-jogo-com-os-servi%C3%A7os-steam)|[Eu, como desenvolvedor, desejo vincular meu jogo aos serviços Steam para tornar meu jogo compatível com a Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-desenvolvedor-desejo-integrar-meu-jogo-com-os-servi%C3%A7os-steam)|
 |O sistema deve fornecer mecanismo adicional de segurança para seus usuários|-|-|-|-|
+
+### Backward-from
+##### Requisitos de Usuário
+
+| Requisito | Documento fonte | Técnica de Elicitação | Contexto |
+|---------- | --------------- | --------------------- | -------- |
+|O sistema deve fornecer registro de conta para os usuários e, através dessa conta, permitir a compra de jogos|[Campos de criação de conta](https://raw.githubusercontent.com/RomeuCarvalhoAntunes/Requisitos-2017-2/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-53-45.png)|Obeservação participativa|Criação de conta Steam|
+|O sistema deve oferecer possibilidade de pagamento online|[Formas de pagamento oferecidas](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-57-02.png?raw=true)|Observação participativa|Compra de produto|
+|O sistema deve permitir que usuários enviem presentes para outros usuários|[Artigo oficial da Steam informando sobre o envio de presentes](https://support.steampowered.com/kb_article.php?ref=6262-QXCN-0755)|Introspecção|Compra de produto|
+|O sistema deve fornecer, periodicamente, acesso gratuito e limitado a jogos pagos|[Artigos oficiais da Steam informando sobre o acesso gratuito a jogos pagos](http://store.steampowered.com/news/search/?term=free+weekend)|Introspecção|Compra de produto|
+|O sistema deve fornecer possibilidade de reembolso caso o usuário não deseje mais possuir o jogo|[Questionário aplicado demonstra que há situação que gera necessidade de reembolso](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2011-22-56.png?raw=true), [Página oficial da Steam informando que grande parte do suporte é acionado com a intenção de reembolso](http://store.steampowered.com/stats/support) e [Página oficial da Steam informando mais sobre o processo de reembolso](http://store.steampowered.com/steam_refunds)|Questionário e instrospecção|Compra de produto|
+|O sistema deve fornecer acesso a jogos gratuitos|[Jogos gratuitos fazem parte da lista dos jogos mais jogados na Steam](http://store.steampowered.com/stats/)|Introspecção|Compra de produto|
+|O sistema deve fornecer plataforma social integrada aos jogos|[Artigo oficial da Steam informando sobre o seu serviço de comunidade](https://support.steampowered.com/kb_article.php?ref=8882-bmxl-0801)|Introspecção|Plataforma social integrada|
+|O sistema deve permitir que o usuário possua uma lista de desejos de produtos|[Artigo oficial da Steam informando sobre a lista de desejos](https://support.steampowered.com/kb_article.php?ref=3489-AFBN-3039)|Introspecção|Plataforma social integrada|
+|O sistema deve fornecer plataforma para o usuário publicar sua opinião sobre o jogo|[Informações oficiais sobre o sistema de avaliação da Steam](http://store.steampowered.com/reviews/)|Introspecção|Plataforma social integrada|
+|O sistema deve fornecer a possibilidade do usuário compartilhar a sua biblioteca de jogos com outros usuários|[Artigo oficial da Steam informando sobre o compartilhamento de biblioteca ](https://support.steampowered.com/kb_article.php?ref=3784-QLBM-5731)|Introspecção|Plataforma social integrada|
+
+##### Requisitos de Desenvolvedor de Jogos
+
+| Requisito | Documento fonte | Técnica de Elicitação | Contexto |
+|---------- | --------------- | --------------------- | -------- |
+|Requisito|Documento|Tecnica|Contexto|
+|Requisito|Documento|Tecnica|Contexto|
+|Requisito|Documento|Tecnica|Contexto|
+|Requisito|Documento|Tecnica|Contexto|
+
+##### Requisitos de Desenvolvedor da Aplicação
+| Requisito | Documento fonte | Técnica de Elicitação | Contexto |
+|---------- | --------------- | --------------------- | -------- |
+|Requisito|Documento|Tecnica|Contexto|
+|Requisito|Documento|Tecnica|Contexto|
+|Requisito|Documento|Tecnica|Contexto|
+|Requisito|Documento|Tecnica|Contexto|
+|Requisito|Documento|Tecnica|Contexto|
