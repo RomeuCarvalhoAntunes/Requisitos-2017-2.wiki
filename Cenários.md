@@ -155,6 +155,21 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 
 <br/>
 
+###### Ter acesso à um jogo gratuito da Steam
+
+| Título    	| Ter acesso à um jogo gratuito da Steam |                                                                                                                
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo  	| Jogar jogo gratuito na Steam  |
+| Contexto  	| Local - Qualquer local <br/> Tempo - A qualquer horário <br/> <br/> Pós condição 1 - Jogo disponível na [biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#biblioteca) do [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário)|
+| Atores    	| [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
+| Recursos  	| 1 - Acesso à internet <br/> 2 - Acesso à conta steam|
+| Episódios 	|   [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) [acessa o site da steam](#acessar-a-steam-pelo-navegador) <br/>  [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) [acessa página do jogo](#acessar-p%C3%A1gina-do-jogo-na-loja-steam) <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona opção para jogar <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) [joga o jogo](#jogar-um-jogo)|
+| Restrição 	| 1 - Jogo estar indisponível para uso |
+| Exceção   	|-|
+
+<br/>
+
+
 ## Cenários de desenvolvedor:
 Aqui estão listados e descritos os cenários que o Ator [Desenvolvedor](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#desenvolvedor) pode realizar.
 
