@@ -51,6 +51,11 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 | 1 | Conta Steam | usuário | criar uma conta Steam | ter acesso aos recursos exclusivos para clientes | | Alta | Não implementado |
 | 1 | Conta Steam | usuário | realizar login na minha conta Steam | ter acesso aos recursos do meu interesse | | Alta | Não implementado |
 
+#### - Como um usuário, desejo compartilhar minha biblioteca steam
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+| - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
+| 1 | Jogos | usuário | compartilhar meus jogos | que meus amigos possam jogá-los | | Média| Não implementado |
+
 #### - Como um desenvolvedor, desejo integrar meu jogo com os serviços Steam.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
