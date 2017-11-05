@@ -220,8 +220,21 @@
 
 ---
 ### NFR Framework
-#todo
+1 - Ambos diagramas SIG (check e uncheck) estão definidos?
+ - Resposta: Sim
 
+2 - Todos os requisitos não funcionais possuem operationalizing softgoals? 
+ - Resposta: Sim
+
+3 - O caminho para os operationalizing soft goals possuem claim softgoals suficientes?
+ - Resposta: Sim
+
+4 - As contributions (make, help, hurt, etc) estão bem definidas nos diagramas SIG?
+ - Resposta: Sim 
+
+5 - As relações AND e OR estão bem definidas nos diagramas SIG?
+ - Resposta: Sim
+ 
 ---
 
 ### Referência extra:
