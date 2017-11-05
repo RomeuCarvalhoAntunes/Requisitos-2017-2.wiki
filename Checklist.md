@@ -60,6 +60,10 @@
  - Resposta: Parcial
  - Modificações: Foram linkadas posteriormente. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios/_compare/1228537782632edab3f807449ad180002e3d0e34...c45e021e68a2d941c57cce48befe0ab4b104daa6)
 
+13 - Existem cenários para todos os requisitos?
+ - Resposta: Não [Requisitos de desenvolvedor da aplicação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade#requisitos-de-desenvolvedor-da-aplica%C3%A7%C3%A3o)
+ - Modificações: A fazer.
+
 ---
 ### Léxicos
 
@@ -105,6 +109,11 @@
 7 - As especificações estão ordenadas numericamente?
  - Resposta: Sim
 
+8 - Existem casos de uso para todos os requisitos?
+ - Resposta: Não [Requisitos de desenvolvedor da aplicação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade#requisitos-de-desenvolvedor-da-aplica%C3%A7%C3%A3o)
+ - Modificações: A fazer.
+
+
 ---
 ### Diagrama de Casos de Uso
 
@@ -116,6 +125,11 @@
 
 3 - O diagrama de cada escopo do projeto está definido?
  - Resposta: Sim.
+
+4 - Existem diagramas para todos os requisitos?
+ - Resposta: Não [Requisitos de desenvolvedor da aplicação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade#requisitos-de-desenvolvedor-da-aplica%C3%A7%C3%A3o)
+ - Modificações: A fazer.
+
 
 --- 
 ### Especificação suplementar
@@ -185,6 +199,11 @@
 
 8 - As descrições das user stories estão apresentadas de forma correta e padronizada?
  - Resposta: Sim
+
+9 - Existem Épicas e user stories que cobrem todos os requisitos?
+ - Resposta: Não [Requisitos de desenvolvedor da aplicação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade#requisitos-de-desenvolvedor-da-aplica%C3%A7%C3%A3o)
+ - Modificações: A fazer.
+
 
 ---
 ### iStar
