@@ -138,7 +138,8 @@
  - Resposta: Sim
 
 2 - Todos os tópicos da especificação suplementar estão bem definidos e enumerados?
- - Resposta: Sim
+ - Resposta: Não
+ - Modificações: [Adicionado informações ao tópico 8 e 12](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%A3o-Suplementar/_compare/8f70a3410e0ff2266d930d5ba9bf5c6c790e2398...26c3da70dc7d8a338b90510ffb8645c01042c250)
 
 3 - Os requisitos não funcionais estão bem definidos na especificação suplementar?
  - Reposta: Apenas os requisitos capturados pelo FURPS+ (Maiores detalhes com relação aos requisitos não funcionais podem ser encontrados no [NFR Framework](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/NFR-Framework))
