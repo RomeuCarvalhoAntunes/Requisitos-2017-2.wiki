@@ -120,7 +120,7 @@ Além do aplicativo geral, uma página de suporte ao usuário deverá ser mantid
 </p>
 
 ### 8. Componentes Adquiridos
-Não especificado
+Não especificado. Atentar para as licenças dos softwares adquiridos para este desenvolvimento.
 
 
 ### 9. Interfaces
@@ -188,4 +188,5 @@ O utilizador pode obter mais informações sobre a lei de direitos autorais dos 
 
 ### 12. Padrões Aplicáveis
 <p align="justify">
+Não há
 </p>
