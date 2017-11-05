@@ -33,6 +33,7 @@
 - [UC15 - Realizar pagamento](#uc15-realizar-pagamento)
 - [UC16 - Responder avaliação](#uc16-responder-avaliação)
 - [UC17 - Criar conta](#uc17-criar-conta)
+- [UC18 - Compartilhar jogo](#uc18-compartilhar-jogo)
 
 <br />
 <br />
@@ -660,5 +661,47 @@ Referências:
   **Fluxo de Exceção FE01:** Conta já existente.
       1. Visitante recebe mensagem informando que o e-mail utilizado no cadastro já possui uma conta Steam.
       2. A conta não é criada e a página é mantida para que o jogador faça as devidas alterações.
+
+<br />
+
+## UC18 Compartilhar jogo
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição:** Permite que o usuário compartilhe seus jogos com outro usuário
+
+**Ator:** Usuário(s).
+
+**Pré-condições:**
+
+* Conexão estável com a internet
+* Conta na Steam
+* Usuário beneficente presente na lista de amigos
+* Jogo do usuário beneficente instalado no computador do usuário beneficiado.
+
+**Pós-condições:**
+
+* O usuário beneficiado tem acesso à biblioteca do usuário beneficente
+
+
+**Fluxo principal:**
+
+1. Usuário beneficiado loga na Steam com a sua conta.
+2. Usuário beneficiado inicia o jogo que o usuário beneficente possui.
+3. Usuário beneficiado seleciona a opção de "requisitar acesso" [FA01] [FE01]
+4. Usuário beneficente aceita o pedido de acesso. [FA02]
+
+<br />
+
+  **Fluxo alternativo FA01:** Usuário beneficiado seleciona comprar jogo
+      1. Usuário seleciona comprar jogo.
+      2. Usuário é levado para [UC07 - Comprar jogo](#uc07---comprar-jogo)
+
+  **Fluxo alternativo FA02:** Usuário beneficente recusa pedido de acesso.
+      1. Usuário beneficente recusa o pedido de acesso do usuário beneficiado.
+      2. A biblioteca não é compartilhada.
+
+  **Fluxo de Exceção FE01:** O usuário beneficente ou beneficiado não possui suas contas confirmadas pelo email.
+      1. Uma mensagem de erro é dirigida ao usuário beneficiado sobre uma das contas não serem confirmadas.
 
 <br />
