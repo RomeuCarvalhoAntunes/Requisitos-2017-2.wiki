@@ -133,7 +133,15 @@
 
 --- 
 ### Especificação suplementar
-#todo
+
+1 - A especificação suplementar segue o modelo FURPS+?
+ - Resposta: Sim
+
+2 - Todos os tópicos da especificação suplementar estão bem definidos e enumerados?
+ - Resposta: Sim
+
+3 - Os requisitos não funcionais estão bem definidos na especificação suplementar?
+ - Reposta: Apenas os requisitos capturados pelo FURPS+ (Maiores detalhes com relação aos requisitos não funcionais podem ser encontrados no [NFR Framework](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/NFR-Framework))
 
 
 ---
