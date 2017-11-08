@@ -3,6 +3,9 @@
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 03/11/2017 | 1.0 | Criação do Documento | Arthur Assis | 
+| 03/11/2017 | 1.1 | Modificação do Tópico Rastreabilidade e Ortografia | Victor Moura |
+| 03/11/2017 | 1.2 | Padronização da Formatação | Romeu Antunes | 
+
 ---
 ### Rastreabilidade
 <p align="justify">&emsp;&emsp;
