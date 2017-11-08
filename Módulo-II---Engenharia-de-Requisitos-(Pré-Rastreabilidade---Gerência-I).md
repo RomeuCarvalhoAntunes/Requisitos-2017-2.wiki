@@ -1,3 +1,9 @@
+### Histórico de Revisões
+
+| Data       | Versão | Descrição            | Autor             |
+|:----------:|:------:|:--------------------:|:-----------------:|
+| 03/11/2017 | 1.0 | Criação do Documento | Arthur Assis | 
+---
 ### Rastreabilidade
 <p align="justify">&emsp;&emsp;
 O termo rastreabilidade no escopo de requisitos de software define a capacidade de se conectar (rastrear) uma funcionalidade a um requisito ou até mesmo a fonte de informação ou stakeholder que definiu a nessecidade de sua criação e a forma que ela deve se comportar. Um requisito é considerado rastreável quando é possível recuperar, sem grandes esforços, todos os artefatos e documentos relacionados a ele.
