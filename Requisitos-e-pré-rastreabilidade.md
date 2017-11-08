@@ -1,3 +1,12 @@
+| Data       | Versão | Descrição               | Autor             |
+|:----------:|:------:|:-----------------------:|:-----------------:|
+| 04/09/2017 | 1.0    | Criação do documento    | Victor Moura      |
+| 04/09/2017 | 1.1    | Refatorando formatação  | Romeu Antunes     |
+| 27/09/2017 | 1.1    | Adicionando prioridades | Lucas Henrique    |
+| 03/11/2017 | 1.2    | Revisão da formatação   | Romeu Antunes     |
+| 08/11/2017 | 1.3    | Histórico de revisões   | Arthur Assis      |
+<br />
+
 <p align="justify">
 Baseado no planejamento para os dias <a href="https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/30-de-agosto-a-4-de-setembro"> 30 de agosto a 4 de setembro </a>, realizou-se um processo inicial de elicitação dos requisitos da Steam.
 </p>
