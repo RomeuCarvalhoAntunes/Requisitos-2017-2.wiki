@@ -31,7 +31,7 @@
 |O sistema deve possuir plataforma para pesquisa e análise estatística do hardware de seus usuários|-|-|-|-|
 |O sistema deve permitir que os jogadores utilizem seus produtos sem que estejam conectados à internet|-|-|-|-|
 |O sistema deve fornecer sistema anti-trapaça|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[UC12 - Submeter jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc12---submeter-jogo)|[Como um desenvolvedor, desejo integrar meu jogo com os serviços Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-desenvolvedor-desejo-integrar-meu-jogo-com-os-servi%C3%A7os-steam)|[Eu, como desenvolvedor, desejo vincular meu jogo aos serviços Steam para tornar meu jogo compatível com a Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-desenvolvedor-desejo-integrar-meu-jogo-com-os-servi%C3%A7os-steam)|
-|O sistema deve fornecer mecanismo adicional de segurança para seus usuários|-|-|-|-|
+|O sistema deve fornecer mecanismo adicional de segurança para seus usuários|[Autenticação em dois fatores](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#autentica%C3%A7%C3%A3o-em-dois-fatores)|-|-|-|
 
 ### Backward-from
 ##### Requisitos de Usuário
