@@ -1,3 +1,14 @@
+### Histórico de Revisões
+
+| Data       | Versão | Descrição            | Autor             |
+|:----------:|:------:|:--------------------:|:-----------------:|
+| 03/11/2017 | 1.0 | Criação do Documento | Romeu Antunes | 
+| 03/11/2017 | 1.1 | Implementação do Documento | Lucas Malta | 
+| 03/11/2017 | 1.2 | Correção da Formatação | Arthur Assis | 
+| 03/11/2017 | 1.3 | Adição de links | Romeu Antunes | 
+| 08/11/2017 | 2.0 | Criação do Histórico de Revisão | Romeu Antunes | 
+
+---
 ## Modelagem
 
 <p align="justify">&emsp;&emsp;  Este módulo tem como foco a modelagem do projeto, utilizando de várias propostas de modelagem clássicas, como:</p>
