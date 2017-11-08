@@ -13,7 +13,7 @@
 | 29/10/2017 | 1.7    | Trocando termo Usuário -> Jogador   | Lucas Henrique    |
 | 03/11/2017 | 1.8    | Revisão da formatação   | Lucas Henrique e Romeu Antunes    |
 
-
+---
 # Índice
 
 - [UC01 - Avaliar um jogo da Steam](#uc01---avaliar-um-jogo-da-steam)
