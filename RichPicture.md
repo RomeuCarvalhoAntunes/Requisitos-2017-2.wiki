@@ -1,3 +1,12 @@
+### Histórico de Revisões
+
+| Data       | Versão | Descrição            | Autor             |
+|:----------:|:------:|:--------------------:|:-----------------:|
+| 31/08/2017 | 1.0 | Criação do Documento  | Romeu Antunes | 
+| 31/08/2017 | 1.1 | Atualização dos Links de RichPicture | Romeu Antunes | 
+| 5/08/2017 | 2.0 | Atualização dos Links e adição do RichPicture de Visitante | Lucas Malta | 
+
+---
 ## RichPicture Geral
 <p align="justify">
 Este RichPicture tem como o objetivo mostrar para usuários não familiarizados com o steam 
