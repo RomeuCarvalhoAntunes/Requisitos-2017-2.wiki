@@ -4,7 +4,8 @@
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 31/08/2017 | 1.0 | Criação do Documento  | Romeu Antunes | 
 | 31/08/2017 | 1.1 | Atualização dos Links de RichPicture | Romeu Antunes | 
-| 5/08/2017 | 2.0 | Atualização dos Links e adição do RichPicture de Visitante | Lucas Malta | 
+| 5/10/2017 | 2.0 | Atualização dos Links e adição do RichPicture de Visitante | Lucas Malta | 
+| 08/11/2017 | 2.1 | Criação do Histórico de Revisão | Romeu Antunes | 
 
 ---
 ## RichPicture Geral
