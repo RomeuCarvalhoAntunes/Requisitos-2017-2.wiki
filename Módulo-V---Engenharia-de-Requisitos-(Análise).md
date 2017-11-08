@@ -18,7 +18,7 @@ Fundamentalmente a análise foca em verificação e validação, só fazendo sen
 É trivial chegar a conclusão de que para se ter uma boa análise dos requisitosé fundamental que no passado tenha acontecido uma coleta de fatos de alta efetividade, ou seja, bem sucedida, além de um bom processo de comunicação tenha sido desenvolvido.
 </p>
 
-###### IMAGEM DO LOOP AQUI
+![](https://i.imgur.com/9ApP2nI.png)
 
 <p align="justify"> &emsp;&emsp;
 Podemos ver na imagem como a comunicação e a coleta de fatos faz parte ativamente da análise, ao final vemos se está tudo certo, se estiver temos um modelo que vem a nos ser útil, caso contrário temos que refinar ele e fazer uma outra investigação no nosso universo de informações.
