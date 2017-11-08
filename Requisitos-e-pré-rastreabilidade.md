@@ -2,9 +2,9 @@
 |:----------:|:------:|:-----------------------:|:-----------------:|
 | 04/09/2017 | 1.0    | Criação do documento    | Victor Moura      |
 | 04/09/2017 | 1.1    | Refatorando formatação  | Romeu Antunes     |
-| 27/09/2017 | 1.1    | Adicionando prioridades | Lucas Henrique    |
-| 03/11/2017 | 1.2    | Revisão da formatação   | Romeu Antunes     |
-| 08/11/2017 | 1.3    | Histórico de revisões   | Arthur Assis      |
+| 27/09/2017 | 1.2    | Adicionando prioridades | Lucas Henrique    |
+| 03/11/2017 | 1.3    | Revisão da formatação   | Romeu Antunes     |
+| 08/11/2017 | 1.4    | Histórico de revisões   | Arthur Assis      |
 <br />
 
 <p align="justify">
