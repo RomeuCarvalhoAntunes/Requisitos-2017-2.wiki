@@ -85,6 +85,7 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 
 <br/>
 
+###### Autenticação em dois fatores
 | Título    	| Autenticação em dois fatores |
 | -------- | ----------------------------------------------------------------------------- |
 | Obejtivo | Ao realizar uma transação tanto no [Mercado Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#mercado-steam) quanto em outra parte da plataforma, desejo ser notificado para confirmar se estou realizando de fato aquela operação |
