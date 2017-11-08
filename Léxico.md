@@ -4,7 +4,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 
 | NOME          | Aplicativo                             |
 |---------------|----------------------------------------|
-| NOÇÃO         | Produto comercializado pelo sistema.   |
+| NOÇÃO         | Produto do sistema.   |
 | CLASSIFICAÇÃO | Sujeito                                |
 | IMPACTO(S)    | 1 - [Usuário](#usuário) inicia o aplicativo Steam.<br/> 2 - [Usuário](#usuário) [adiciona um jogo ou aplicativo a lista de desejos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#adicionar-um-jogo-da-steam-%C3%A0-lista-de-desejos).<br/> 3 - [Usuário](#usuário) [adiciona jogo ou aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#ter-acesso-%C3%A0-um-jogo-pago-da-steam) à [biblioteca](#biblioteca).<br/> 4 - [Usuário](#usuário) [avalia jogo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#avaliar-produto) ou aplicativo.     |
 | SINÔNIMO(S)   | Aplicação, Jogo, Produto                             |
