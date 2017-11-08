@@ -1,3 +1,10 @@
+### Histórico de Revisões
+
+| Data       | Versão | Descrição            | Autor             |
+|:----------:|:------:|:--------------------:|:-----------------:|
+| 28/10/2017  | 1.0    | Criação do Documento e Implementação | Lucas Malta | 
+| 08/11/2017 | 2.0 | Criação do Histórico de Revisão | Romeu Antunes | 
+---
 ## Argumentações
 <p align="justify">
 Esta parte da wiki tem como objetivo mostrar as discussões por meio do **ACE** que é: Um  *Framework* de
