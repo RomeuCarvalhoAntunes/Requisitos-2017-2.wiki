@@ -1,3 +1,20 @@
+| Data       | Versão | Descrição               | Autor             |
+|:----------:|:------:|:-----------------------:|:-----------------:|
+| 30/10/2017 | 1.0    | Criação do documento        | Romeu Antunes     |
+| 31/10/2017 | 1.1    | Linkando Cenários e léxicos | Arthur Assis      |
+| 31/09/2017 | 1.2    | Reorganizando Cenários      | Romeu Antunes     |
+| 03/11/2017 | 1.3    |Adicionando cenário<br /> Acessar página do jogo na Loja Steam | Victor Moura |
+| 03/11/2017 | 1.4    |Editando cenário<br /> Realizar Pagamento | Victor Moura |
+| 03/11/2017 | 1.5    |Editando cenário<br /> Ter acesso a um jogo pago da steam | Victor Moura |
+| 03/11/2017 | 1.6    |Editando cenário<br /> Jogar um Jogo | Victor Moura |
+| 04/11/2017 | 1.7    |Adicionando cenário<br /> Ter acesso a jogo gratuito Steam | Victor Moura |
+| 04/11/2017 | 1.8    |Adicionando cenário<br /> compatilhamento de biblioteca | Victor Moura |
+| 04/11/2017 | 1.9    |Adicionando cenário<br /> Responder avaliação | Victor Moura |
+| 08/11/2017 | 2.0    | Refatorando links   | Arthur Assis      |
+| 08/11/2017 | 2.1    |Adicionando cenário<br /> Autenticação em dois fatores | Romeu Antunes |
+| 08/11/2017 | 2.2    | Histórico de revisões   | Arthur Assis      |
+<br />
+
 Inicialmente, para o projeto steam, foram levantados 14 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
 
 
