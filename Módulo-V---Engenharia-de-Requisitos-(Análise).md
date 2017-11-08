@@ -1,3 +1,12 @@
+### Histórico de Revisões
+
+| Data       | Versão | Descrição            | Autor             |
+|:----------:|:------:|:--------------------:|:-----------------:|
+| 03/11/2017 | 1.0 | Criação do Documento | Romeu Antunes | 
+| 08/11/2017 | 2.0 | Implementação do Documento | Vitor Falcão |
+| 08/11/2017 | 2.1 | Adição da imagem de Loop da Análise | Vitor Falcão | 
+| 08/11/2017 | 2.2 | Criação do Histórico de Revisões | Romeu Antunes |  
+---
 ## Análise
 
 <p align="justify"> &emsp;&emsp;  
