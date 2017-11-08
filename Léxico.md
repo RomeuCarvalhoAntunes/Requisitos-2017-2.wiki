@@ -1,3 +1,14 @@
+| Data       | Versão | Descrição               | Autor             |
+|:----------:|:------:|:-----------------------:|:-----------------:|
+| 30/10/2017 | 1.0    | Criação do documento        | Romeu Antunes     |
+| 30/10/2017 | 1.1    | Adicionando sinônimos       | Victor Moura      |
+| 31/10/2017 | 1.2    | Refatorando formatação      | Arthur Assis      |
+| 31/10/2017 | 1.3    | Refatorando links           | Arthur Assis      |
+| 31/09/2017 | 1.4    | Adicionando links com Cenários | Romeu Antunes  e Lucas Henrique  |
+| 08/11/2017 | 1.5    | Refatorando links           | Arthur Assis      |
+| 08/11/2017 | 1.6    | Histórico de revisões       | Arthur Assis      |
+<br />
+
 Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ultilizados nesta wiki durante o projeto Steam.
 
 ## Aplicativo
