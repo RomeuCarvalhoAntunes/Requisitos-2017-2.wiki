@@ -1,3 +1,11 @@
+### Histórico de Revisões
+
+| Data       | Versão | Descrição            | Autor             |
+|:----------:|:------:|:--------------------:|:-----------------:|
+| 03/11/2017 | 1.0 | Criação do Documento | Romeu Antunes | 
+| 03/11/2017 | 1.1 | Implementação do Documento | Lucas Malta | 
+| 03/11/2017 | 2.0 | Links e Formatação | Romeu Antunes | 
+---
 # Planejamento de elicitação inicial
 ## Descrição do planejamento
 ### _Stakeholders_ identificados
