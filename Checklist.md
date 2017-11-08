@@ -80,7 +80,7 @@
 
 4 - Os links dos cenários estão definidos nos léxicos?
  - Resposta: Não
- - Modificações: Os links serão adicionados.
+ - Modificações: Os links serão adicionados. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico/_compare/7e147335540f8e02c82dbe6240210c51448de23d)
 
 ---
 ### Especificação de Casos de Uso
