@@ -5,6 +5,8 @@
 | 03/11/2017 | 1.0 | Criação do Documento | Arthur Assis | 
 | 03/11/2017 | 1.1 | Modificação do Tópico Rastreabilidade e Ortografia | Victor Moura |
 | 03/11/2017 | 1.2 | Padronização da Formatação | Romeu Antunes | 
+| 03/11/2017 | 1.3 | Adição de Links | Victor Moura | 
+| 08/11/2017 | 2.0 | Criação do Histórico de Versão | Romeu Antunes | 
 
 ---
 ### Rastreabilidade
