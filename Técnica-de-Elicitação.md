@@ -4,7 +4,8 @@
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 03/11/2017 | 1.0 | Criação do Documento | Romeu Antunes | 
 | 03/11/2017 | 1.1 | Implementação do Documento | Lucas Malta | 
-| 03/11/2017 | 2.0 | Links e Formatação | Romeu Antunes | 
+| 03/11/2017 | 1.2 | Links e Formatação | Romeu Antunes | 
+| 10/11/2017 | 1.3 | Formatação e melhorias | Vitor Falcão |
 ---
 # Planejamento de elicitação inicial
 ## Descrição do planejamento
@@ -16,10 +17,11 @@
 ### Técnicas
 #### Observação participativa
 <p align="justify">&emsp;&emsp;
-Aplicaremos a observação participativa para entendermos melhor o contexto dos três <i>stakeholders</i> mencionados. No caso dos desenvolvedores da aplicação, buscaremos saber, por meio de informações e documentação oficial da Steam, aspectos do sistema que são relevantes para a aplicação dos requisitos que serão levantados a partir da análise dos outros <i>stakeholders</i>. No caso do desenvolvedor de jogos e do usuário final, buscaremos simular atividades que seriam realizadas por esses papeis.<br />
-- Desenvolvedor de jogos: Como eu lanço meu jogo na Steam? Como vincular meu jogo à Steam? <br />
-- Jogador: Como comprar algum jogo? Preciso de conta? Quais as funções as quais eu tenho acesso?
+Aplicaremos a observação participativa para entendermos melhor o contexto dos três <i>stakeholders</i> mencionados. No caso dos desenvolvedores da aplicação, buscaremos saber, por meio de informações e documentação oficial da Steam, aspectos do sistema que são relevantes para a aplicação dos requisitos que serão levantados a partir da análise dos outros <i>stakeholders</i>. No caso do desenvolvedor de jogos e do usuário final, buscaremos simular atividades que seriam realizadas por esses papeis.
 </p>
+
+- Desenvolvedor de jogos: Como eu lanço meu jogo na Steam? Como vincular meu jogo à Steam?
+- Jogador: Como comprar algum jogo? Preciso de conta? Quais as funções as quais eu tenho acesso?
 
 #### Questionário
 
