@@ -3,7 +3,7 @@
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 03/11/2017 | 1.0 | Criação do Documento | Romeu Antunes | 
-| 03/11/2017 | 1.1 | Implementação do Documento | Lucas Malta | 
+| 03/11/2017 | 1.1 | Implementação do Documento | Vitor Falcão | 
 | 03/11/2017 | 1.2 | Links e Formatação | Romeu Antunes | 
 | 10/11/2017 | 1.3 | Formatação e melhorias | Vitor Falcão |
 ---
