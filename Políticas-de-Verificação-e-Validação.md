@@ -1,3 +1,11 @@
+| Data       | Versão | Descrição               | Autor             |
+|:----------:|:------:|:-----------------------:|:-----------------:|
+| 29/10/2017 | 1.0    | Criação do documento    | Lucas Henrique    |
+| 29/10/2017 | 1.1    | Criando verificação do documento de <br /> especificação de casos de uso |  Lucas Henrique     |
+| 29/10/2017 | 1.2    | Refatorando verificação do documento de <br /> especificação de casos de uso | Lucas Henrique    |
+| 10/11/2017 | 1.3    | Histórico de revisões   | Arthur Assis      |
+<br />
+
 Dada a extensão dos artefatos criados, faz-se necessária a criação de uma política de verificação e validação dos requisitos levantados.
 
 # Verificação
