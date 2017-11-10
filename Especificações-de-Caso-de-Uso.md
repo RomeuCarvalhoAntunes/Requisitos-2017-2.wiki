@@ -122,7 +122,7 @@
     3. Jogador seleciona o jogo que deseja jogar
     4. Jogador clica no botão Jogar [FA01]
     6. Abre-se uma janela com informações da execução
-    5. Jogo é inicializado [Possível exceção: FE01]
+    5. Jogo é inicializado [FE01] [FA02]
 
 <br />
 
@@ -130,6 +130,13 @@
 
     1. Inicia-se o caso de uso instalar jogo [UC09]
     2. Retoma-se o fluxo principal na etapa 4
+
+<br />
+
+**Fluxo Alternativo FA02:** Jogar jogo offline
+
+    1. Inicia-se o caso de uso jogar jogo
+    2. O jogo é executado com restrições por conta da falta de conexão à internet
 
 <br />
 
