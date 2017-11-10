@@ -5,6 +5,7 @@
 | 06/11/2017 | 1.2    | Inserindo link para UC18 | Victor Moura    |
 | 08/11/2017 | 1.3    | Inserindo link para Cenário | Romeu Antunes    |
 | 10/11/2017 | 1.4    | Histórico de revisões   | Arthur Assis      |
+| 10/11/2017 | 1.5    | Adicionando coluna "implementação" na Forward-from de requisitos de usuário | Victor Moura |
 <br />
 
 ### Forward-from

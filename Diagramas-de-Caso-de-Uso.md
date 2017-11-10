@@ -6,6 +6,8 @@
 | 10/11/2017 | 2.2    | Adicionando versionamento    | Lucas Henrique
 <br />
 
+---
+
 ## Diagrama Steam
 #### Versões anteriores
 - [Versão 1.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteam.JPG?raw=true)
