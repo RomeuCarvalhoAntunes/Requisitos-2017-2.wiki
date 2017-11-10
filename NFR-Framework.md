@@ -6,9 +6,14 @@
 <br />
 
 # [Diagrama NFR Framework](https://raw.githubusercontent.com/RomeuCarvalhoAntunes/Requisitos-2017-2/master/NFR%20Framework/NFR-Steam.png)
+### Versões anteriores
+- [Versão 1.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/NFR%20Framework/NFR-Steam.png?raw=true)
 
-![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/NFR%20Framework/NFR-Steam.png)
+![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/NFR%20Framework/NFR-Steamv2.png?raw=true)
 
 # [Diagrama NFR Framework Unchecked](https://raw.githubusercontent.com/RomeuCarvalhoAntunes/Requisitos-2017-2/master/NFR%20Framework/NFR-Steam-Apresentacao.png)
+### Versões anteriores
+- [Versão 1.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/NFR%20Framework/NFR-Steam-Apresentacao.png?raw=true)
 
-![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/NFR%20Framework/NFR-Steam-Apresentacao.png)
+
+![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/NFR%20Framework/NFR-Steam-Apresentacaov2.png?raw=true)
