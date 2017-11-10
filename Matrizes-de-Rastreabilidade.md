@@ -1,3 +1,12 @@
+| Data       | Versão | Descrição               | Autor             |
+|:----------:|:------:|:-----------------------:|:-----------------:|
+| 03/11/2017 | 1.0    | Criação do documento    | Victor Moura    |
+| 05/11/2017 | 1.1    | Refatorando Requisito:<br /> "O sistema deve fornecer a possibilidade do usuário <br /> compartilhar a sua biblioteca de jogos com outros usuários"|  Lucas Henrique     |
+| 06/11/2017 | 1.2    | Inserindo link para UC18 | Victor Moura    |
+| 08/11/2017 | 1.3    | Inserindo link para Cenário | Romeu Antunes    |
+| 10/11/2017 | 1.4    | Histórico de revisões   | Arthur Assis      |
+<br />
+
 ### Forward-from
 ##### Requisitos de Usuário
 
