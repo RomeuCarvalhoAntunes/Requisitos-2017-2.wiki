@@ -11,7 +11,6 @@
 
 ### [Módulo III - Engenharia de Requisitos (Elicitação) :white_check_mark:](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/T%C3%A9cnica-de-Elicita%C3%A7%C3%A3o)
   * [Questionários](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Question%C3%A1rio)
-  * [Resultados]
   * [Requisitos e pre rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-e-pr%C3%A9-rastreabilidade)
 ---
 
