@@ -6,6 +6,8 @@
 | 10/11/2017 | 2.2    | Atualizando imagens e criando links para versões anteriores | Lucas Henrique |
 <br />
 
+---
+
 ## [Diagrama de Dependência I*](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/iStar/Rationale/ISTARREFATORADORATIONALE.png?raw=true)
 #### Versões anteriores
 - [Versão 1.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/iStar/Strategic%20Dependency/StrategicDependencyDiagram1.PNG?raw=true) 
