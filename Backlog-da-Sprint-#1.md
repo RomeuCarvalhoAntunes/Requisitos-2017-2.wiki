@@ -1,3 +1,10 @@
+| Data       | Versão | Descrição            | Autor             |
+|:----------:|:------:|:--------------------:|:-----------------:|
+| 27/09/2017 | 1.0 | Criação do Documento | Victor Moura | 
+| 27/09/2017 | 1.1 | Refatorando Formatação | Romeu Antunes | 
+| 10/11/2017 | 1.2 | Criação do Histórico de Revisão| Arthur Assis | 
+<br />
+
 ##### Duração da Sprint: 2 Semanas
 
 ##### Scrum Master: Victor Moura
