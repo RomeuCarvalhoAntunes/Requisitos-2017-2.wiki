@@ -4,11 +4,15 @@
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 31/08/2017 | 1.0 | Criação do Documento  | Romeu Antunes | 
 | 31/08/2017 | 1.1 | Atualização dos Links de RichPicture | Romeu Antunes | 
-| 5/10/2017 | 2.0 | Atualização dos Links e adição do RichPicture de Visitante | Lucas Malta | 
+| 5/10/2017 | 2.0 | Atualização dos Links e adição do RichPicture de Visitante | Lucas Henrique | 
 | 08/11/2017 | 2.1 | Criação do Histórico de Revisão | Romeu Antunes | 
+| 10/11/2017 | 2.2 | Atualizando imagens e criando versionamento | Lucas Henrique
 
 ---
 ## RichPicture Geral
+#### Versões anteriores
+- [Versão 1.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Geral_1.0.jpg?raw=true)
+- [Versão 1.1](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Geral_1.1.jpg?raw=true)
 <p align="justify">
 Este RichPicture tem como o objetivo mostrar para usuários não familiarizados com o steam 
 um pouco do contexto em que está inserida

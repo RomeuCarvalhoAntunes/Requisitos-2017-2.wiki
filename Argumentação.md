@@ -2,7 +2,7 @@
 
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
-| 28/10/2017  | 1.0    | Criação do Documento e Implementação | Lucas Malta | 
+| 28/10/2017  | 1.0    | Criação do Documento e Implementação | Lucas Henrique | 
 | 08/11/2017 | 2.0 | Criação do Histórico de Revisão | Romeu Antunes | 
 ---
 ## Argumentações
