@@ -2,7 +2,7 @@
 |:----------:|:------:|:-----------------------:|:-----------------:|
 | 29/10/2017 | 1.0    | Criação do documento    | Lucas Henrique    |
 | 29/10/2017 | 1.1    | Criando verificação do documento de <br /> especificação de casos de uso |  Lucas Henrique     |
-| 29/10/2017 | 1.2    | Refatorando verificação do documento de <br /> especificação de casos de uso | Victor Mora    |
+| 29/10/2017 | 1.2    | Refatorando verificação do documento de <br /> especificação de casos de uso | Victor Moura    |
 | 10/11/2017 | 1.3    | Histórico de revisões   | Arthur Assis      |
 <br />
 
