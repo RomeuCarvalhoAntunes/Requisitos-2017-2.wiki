@@ -5,6 +5,8 @@
 | 10/11/2017 | 1.2 | Criação do Histórico de Revisão| Arthur Assis | 
 <br />
 
+---
+
 ##### Duração da Sprint: 2 Semanas
 
 ##### Scrum Master: Victor Moura
