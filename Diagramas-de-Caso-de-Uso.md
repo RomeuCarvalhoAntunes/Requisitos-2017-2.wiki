@@ -3,16 +3,24 @@
 | 20/09/2017 | 1.0    | Criação do documento         | Victor Moura      |
 | 20/09/2017 | 2.0    | Alterando diagrama ecommerce | Victor Moura      |
 | 08/11/2017 | 2.1    | Histórico de revisões        | Arthur Assis      |
+| 10/11/2017 | 2.2    | Adicionando versionamento    | Lucas Henrique
 <br />
 
 ## Diagrama Steam
+#### Versões anteriores
+- [Versão 1.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteam.JPG?raw=true)
 
 ![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteam3.png?raw=true)
 
 ## Diagrama Steam E-Commerce
+#### Versões anteriores
+- [Versão 1.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteamECommerce.JPG?raw=true)
+- [Versão 2.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteamECommerce2.png?raw=true)
 
 ![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteamECommerce3.png?raw=true)
 
 ## Diagrama Steam Plataforma de Jogos
+#### Versões anteriores
+- [Versão 1.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteamPlataformaJogos.JPG?raw=true)
 
 ![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Casos%20de%20Uso/UCDiagramSteamPlataformaJogos2.png?raw=true)
