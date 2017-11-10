@@ -11,6 +11,8 @@ Já os softgoals tem um viés mais subjetivo, de modo que o seu cumprimento poss
 Ambos foram obtidos por meio de observação participativa e instrospecção
 </p>
 
+---
+
 # Steam
 
 ## Hardgoals 
