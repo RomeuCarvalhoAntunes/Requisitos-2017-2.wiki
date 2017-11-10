@@ -18,6 +18,7 @@
 Inicialmente, para o projeto steam, foram levantados 14 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
 
 
+---
 
 ## Cenários Geral.
 Aqui estão listados e descritos os cenários que não necessitam de especificação de Ator.
