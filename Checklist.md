@@ -2,9 +2,9 @@
 
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
-| 03/11/2017 | 1.0 | Criação do Documento | Lucas Henrique | 
-| 08/11/2017 | 1.1 | Adicionando Commit corrigindo léxicos | Arthur Assis | 
-| 10/11/2017 | 1.2 | Criação do Histórico de Versão | Arthur Assis | 
+| 03/11/2017 | 1.0 | Criação do Documento | Lucas Henrique |
+| 08/11/2017 | 1.1 | Adicionando Commit corrigindo léxicos | Arthur Assis |
+| 10/11/2017 | 1.2 | Criação do Histórico de Versão | Arthur Assis |
 <br />
 
 ### Richpicture
@@ -25,9 +25,9 @@
  - Resposta? Não
  - Modificações: Foi criado um novo questionário para melhor elicitação de requisitos. [questionário](https://goo.gl/forms/JEHTA4tNZqwH94Ve2).
 ---
-### Cenário 
+### Cenário
 
-1 - Todos os cenários possuem título? 
+1 - Todos os cenários possuem título?
  - Resposta: Sim
 
 
@@ -37,7 +37,7 @@
 3 - Estão inseridos em um contexto?
  - Resposta: Sim
 
-4 - Todos os atores estão devidamente definidos? 
+4 - Todos os atores estão devidamente definidos?
  - Resposta: Não
  - Modificações: O ator Comunidade não estava definido no cenário de avaliar produto. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios/_compare/b4878bd7fe9cff58d0d2f3b146315ed36127e5ff...ae47c0cebd8b3f35157d0258f3a813143648b49b)
 
@@ -49,7 +49,7 @@
  - Modificações: Atualização dos cenários. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios/_compare/1228537782632edab3f807449ad180002e3d0e34...c45e021e68a2d941c57cce48befe0ab4b104daa6)
 
 7 - Existem padrões entre as descrições de cada subtópicos dos cenários?
- - Resposta: Sim 
+ - Resposta: Sim
 
 8 - Todos os cenários estão linkados com os léxicos?
  - Resposta: Sim
@@ -140,7 +140,7 @@
  - Modificações: A fazer.
 
 
---- 
+---
 ### Especificação suplementar
 
 1 - A especificação suplementar segue o modelo FURPS+?
@@ -166,16 +166,16 @@
 3 - Todas as histórias possuem responsáveis?
  - Resposta: Sim
 
-4 - Para cada task existe um critério de aceitação? 
+4 - Para cada task existe um critério de aceitação?
  - Resposta: Sim
 
-5 - Os critérios de aceitação estão referenciados aos seus respectivos critérios de aceitação? 
+5 - Os critérios de aceitação estão referenciados aos seus respectivos critérios de aceitação?
  - Resposta: Não
  - Modificações: Sprint 1 e 2 (todas as US)
 
-6 - Todas os critérios de aceitação estão de acordo com os requisitos da história? 
+6 - Todas os critérios de aceitação estão de acordo com os requisitos da história?
  - Resposta: Não
- - Modificações: 
+ - Modificações:
 
 7 - Todas as tasks englobam o que as histórias devem fazer?
  - Resposta: Sim
@@ -189,7 +189,7 @@
 10 - Todas as sprints possuem identificador?
  - Resposta: Sim
 
-11 - Todas o product backlog foi planejados dentro de sprints? 
+11 - Todas o product backlog foi planejados dentro de sprints?
  - Resposta: Sim
 
 ---
@@ -225,28 +225,115 @@
 
 ---
 ### iStar
-#todo
+
+1 - Os Atores estão bem definidos ?
+ - Resposta: Sim.
+
+2 - Os Hardgoals estão bem definidos ?
+ - Resposta: Sim.
+
+3 - Os Softgoals estão bem definidos ?
+ - Resposta: Não.
+ -  - Defeitos:
+      <br />&emsp; Existem poucos softgoals.
+   - Modificações: A fazer.
+
+4 - As tasks estão bem definidos ?
+ - Resposta: Sim.
+
+5 - Os Resources estão bem definidos ?
+ - Resposta: Não.
+ - Defeitos:
+    <br />&emsp;Não existem resources no diagrama.   
+ - Modificações: A fazer.
+
+6 - Todos os Hardgoals do diagrama estão listados no [iStar Goals](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-iStar---Goals) ?
+ - Resposta: Não.
+ - Defeitos:
+    <br />&emsp; Comercializar itens de jogo no mercado da comunidade.
+    <br />&emsp; Adicionar jogo à biblioteca do jogador.
+    <br />&emsp; Jogar online com amigos.
+ - Modificações: A fazer.
+
+7 - Todos os Softgoals do diagrama estão listados no [iStar Goals](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-iStar---Goals) ?
+  - Resposta: Não.
+  - Defeitos:
+     <br />&emsp; Boa experiêcia de uso.
+     <br />&emsp; Adicionar jogo à biblioteca do jogador.
+     <br />&emsp; Jogar online com amigos.
+  - Modificações: A fazer.
+
+8 - Os Hardgoals tem bons nomes ?
+ - Resposta: Não.
+ - Defeitos:
+    <br />&emsp; Comercializar itens de jogo no mercado da comunidade.
+    <br />&emsp; Adicionar jogo à biblioteca do jogador.
+    <br />&emsp; Jogar online com amigos.
+ - Modificações: A fazer.
+
+9 - Os Softgoals tem bons nomes ?
+ - Resposta: Não.  
+ - Defeitos:
+      <br />&emsp; Boa experiêcia de uso.
+ - Modificações: A fazer.
+
+10 - As tasks tem bons nomes ?
+ - Resposta: Não.
+ - Defeitos:
+      <br />&emsp; Pagamento de taxas.
+ - Modificações: A fazer.
+
+11 - Os Resources tem bons nomes ?
+ - Resposta: Sim.
+
+12 - Todos os links entre elementos internos e externos do rationale são de dependencia.
+ - Resposta: Não.
+ - Defeitos:
+    <br />&emsp; Pagamento de taxas > hurt > satisfação de desenvolvedor.
+    <br />&emsp; Comercializar itens de jogo no mercado da comunidade > Means-End > Itens sejam Comercializar
+    <br />&emsp; Adicionar jogo a biblioteca do jogador > Means-End >   Jogo seja jogado
+    <br />&emsp; Comprar jogo pela loja steam > Means-End > Jogo seja comprado
+    <br />&emsp; Confirmar email > hurt > Boa experiência de uso
+    <br />&emsp; Jogar online com amigos > Means-End > Jogo seja jogado online
+    <br />&emsp; Jogar online com jogadores aleatórios > Means-End > Jogo seja jogado online
+    <br />&emsp; Avaliar jogo > Means-End > Jogo seja avaliado
+    <br />&emsp; Remover jogo da lista de desejos > Means-End > Lista de desejos seja gerenciada
+    <br />&emsp; Adicionar jogo a lista de desejos > Means-End > Lista de desejos seja gerenciada.
+ - Modificações: A fazer.
+
+13 - Todos os links entre Hardgoals e outros elementos estão corretos ?
+ - Resposta: Sim.
+
+14 - Todos os links entre Softgoals e outros elementos estão corretos ?
+ - Resposta: Sim.
+
+15 - Todos os links entre Tasks e outros elementos  estão corretos ?
+ - Resposta: Sim.
+
+16 - Todos os links de dependencia estão corretos ?
+ - Resposta: Sim.
+
+17 - Todos as associações entre atores estão corretas ?
+ - Resposta: Sim.
 
 ---
 ### NFR Framework
 1 - Ambos diagramas SIG (check e uncheck) estão definidos?
  - Resposta: Sim
 
-2 - Todos os requisitos não funcionais possuem operationalizing softgoals? 
+2 - Todos os requisitos não funcionais possuem operationalizing softgoals?
  - Resposta: Sim
 
 3 - O caminho para os operationalizing soft goals possuem claim softgoals suficientes?
  - Resposta: Sim
 
 4 - As contributions (make, help, hurt, etc) estão bem definidas nos diagramas SIG?
- - Resposta: Sim 
+ - Resposta: Sim
 
 5 - As relações AND e OR estão bem definidas nos diagramas SIG?
  - Resposta: Sim
- 
+
 ---
 
 ### Referência extra:
 - [Checklist grupo tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist)
-
- 
