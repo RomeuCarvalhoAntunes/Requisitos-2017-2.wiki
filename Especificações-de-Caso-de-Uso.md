@@ -12,6 +12,7 @@
 | 29/10/2017 | 1.6    | UC17, revisões       | Lucas Henrique    |
 | 29/10/2017 | 1.7    | Trocando termo Usuário -> Jogador   | Lucas Henrique    |
 | 03/11/2017 | 1.8    | Revisão da formatação   | Lucas Henrique e Romeu Antunes    |
+| 10/11/2017 | 1.9    | Adicionando fluxo alternativo de jogar jogo: Jogar offline | Victor Moura | 
 
 ---
 # Índice
