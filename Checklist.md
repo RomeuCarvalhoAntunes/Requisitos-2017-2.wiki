@@ -5,6 +5,7 @@
 | 03/11/2017 | 1.0 | Criação do Documento | Lucas Henrique |
 | 08/11/2017 | 1.1 | Adicionando Commit corrigindo léxicos | Arthur Assis |
 | 10/11/2017 | 1.2 | Criação do Histórico de Versão | Arthur Assis |
+| 10/11/2017 | 1.3 | Criação do Checklist do iStar | Arthur Assis |
 <br />
 
 ### Richpicture
