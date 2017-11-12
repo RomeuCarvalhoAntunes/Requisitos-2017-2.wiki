@@ -8,7 +8,7 @@
 | 10/11/2017 | 1.5    | Adicionando coluna "implementação" na Forward-from de requisitos de usuário | Victor Moura |
 | 12/11/2017 | 1.6 | Criando a matriz de requisitos não-funcionais | Arthur Assis |
 | 12/11/2017 | 1.7 | Completando tabela (Autenticação em 2 Fatores ) | Romeu Antunes| 
-| 12/11/2017 | 1.7 | Completando tabela (pesquisa de análise de hardware ) | Arthur Assis |
+| 12/11/2017 | 1.8 | Completando tabela (pesquisa de análise de hardware ) | Arthur Assis |
 <br />
 
 ---
