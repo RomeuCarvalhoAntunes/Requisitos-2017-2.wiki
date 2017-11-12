@@ -3,7 +3,8 @@
 | 03/10/2017 | 1.0 | Criação do Documento | Lucas Henrique  | 
 | 04/10/2017 | 1.1 | Refatorando Formatação | Romeu Antunes |
 | 08/10/2017 | 1.3 | Refatorando Goals | Lucas Henrique | 
-| 10/11/2017 | 1.4 | Criação do Histórico de Revisão| Arthur Assis | 
+| 10/11/2017 | 1.4 | Criação do Histórico de Revisão| Arthur Assis |
+| 12/11/2017 | 1.5 | Atualizando com os goals do diagrama| Victor Moura | 
 <br />
 <p align="justify"> De acordo com a metodologia iStar, os requisitos foram classificados como "Objetivos". Esses objetivos foram divididos entre Hardgoals e Softgoals.
 Os Hardgoals são definidos como objetivos binários, ou seja, objetivos que são ou não cumpridos, sem nenhum tipo de contestação. 
@@ -17,15 +18,15 @@ Ambos foram obtidos por meio de observação participativa e instrospecção
 
 ## Hardgoals 
 - Conta seja criada por visitante
-- Jogo seja jogado por jogador
+- Jogo seja publicado por desenvolvedor
 - Jogo seja comprado por jogador
+- Jogo seja jogado por jogador
+- Itens sejam comercializados por jogador
 - Jogo seja avaliado por jogador
 - Jogo seja jogado online por jogadores
-- Itens sejam comercializados por jogador
-- Jogo seja publicado por desenvolvedor
 - Lista de desejos seja gerenciada por jogador
 
 ## Softgoals
-- Satisfação do jogador
-- Satisfação do desenvolvedor
-- responsividade da aplicação
+- Sistema satisfaça bem o desenvolvedor
+- Sistema satisfaça bem o jogador
+- Sistema tenha uma boa experiência de uso
