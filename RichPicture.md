@@ -6,18 +6,21 @@
 | 31/08/2017 | 1.1 | Atualização dos Links de RichPicture | Romeu Antunes | 
 | 5/10/2017 | 2.0 | Atualização dos Links e adição do RichPicture de Visitante | Lucas Henrique | 
 | 08/11/2017 | 2.1 | Criação do Histórico de Revisão | Romeu Antunes | 
-| 10/11/2017 | 2.2 | Atualizando imagens e criando versionamento | Lucas Henrique
+| 10/11/2017 | 2.2 | Atualizando imagens e criando versionamento | Lucas Henrique |
+| 12/11/2017 | 2.3 | Colocando RichPicture geral com Visitante | Victor Moura |
 
 ---
 ## RichPicture Geral
 #### Versões anteriores
 - [Versão 1.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Geral_1.0.jpg?raw=true)
 - [Versão 1.1](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Geral_1.1.jpg?raw=true)
+- [Versão 1.2](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Geral_2.0.jpg)
 <p align="justify">
 Este RichPicture tem como o objetivo mostrar para usuários não familiarizados com o steam 
 um pouco do contexto em que está inserida
 </p>
-[[https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPicture-Steam-Geral_2.0.jpg]]
+
+![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/RichPicture/RichPictureIndividual_VictorMoura_150150792_COM_VISITANTE.png?raw=true)
 
 
 ## RichPicture Fluxo de Desenvolvedor
