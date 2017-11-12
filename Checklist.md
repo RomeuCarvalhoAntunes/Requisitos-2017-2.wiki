@@ -6,7 +6,8 @@
 | 08/11/2017 | 1.1 | Adicionando Commit corrigindo léxicos | Arthur Assis |
 | 10/11/2017 | 1.2 | Criação do Histórico de Versão | Arthur Assis |
 | 10/11/2017 | 1.3 | Criação do Checklist do iStar | Arthur Assis |
-| 12/11/2017 | 1.4 | Adicionando inspeção dos casos de uso | Lucas Henrique |
+| 12/11/2017 | 1.4 | Adicionando inspeção do diagrama de casos de uso | Lucas Henrique |
+| 12/11/2017 | 1.5 | Adicionando inspeção da especificação de casos de uso | Lucas Henrique |
 <br />
 
 ### Richpicture
@@ -98,11 +99,11 @@
 
 1 - Todas as pré-condições estão devidamente informadas nas regras de negócio?
  - Resposta: Não
- - Modificações: Regras de negócio serão criadas (Nem estavam presentes no documento).
+ - Modificações: Regras de negócio foram criadas. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%B5es-de-Caso-de-Uso/_compare/82c12e3be16cf0082c16c20c4484a44a2473d3f3...e79b29622b04e1dd043479ea1ed5dae69e3fba15)
 
 2 - Nas regras de negócio existentes em cada especificação, é especificado de que fluxo provém?
  - Resposta: Não
- - Modificações: Regras de negócio serão criadas (Nem estavam presentes no documento).
+ - Modificações: Regras de negócio foram devidamente especificadas. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%B5es-de-Caso-de-Uso/_compare/82c12e3be16cf0082c16c20c4484a44a2473d3f3...e79b29622b04e1dd043479ea1ed5dae69e3fba15)
 
 3 - Os atores estão padronizados em cada especificação?
  - Resposta: Sim
@@ -112,7 +113,7 @@
 
 5 - Todas as especificações que necessitam de regras de negócio, possuem?
  - Resposta: Não
- - Modificações: Regras de negócio serão criadas (Nem estavam presentes no documento).
+ - Modificações: Regras de negócio foram especificadas.  [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%B5es-de-Caso-de-Uso/_compare/82c12e3be16cf0082c16c20c4484a44a2473d3f3...e79b29622b04e1dd043479ea1ed5dae69e3fba15)
 
 6 - Os fluxos básicos, alternativos e de exceção estão devidamente indexados?
  - Resposta: Sim
