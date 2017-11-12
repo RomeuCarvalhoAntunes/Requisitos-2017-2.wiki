@@ -4,79 +4,162 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| | Lista de desejos | jogador | adicionar jogo à lista de desejos | poder salvar meus produtos desejados e comprá-los posteriormente | | Baixa | Não implementado |
-| | Lista de desejos | jogador | visualizar a minha lista de desejos | poder comprar um item previamente salvo | | Baixa | Não implementado |
-| | Lista de desejos | jogador | visualizar a lista de desejos dos meus amigos | poder comprar um item previamente salvo por ele | | Baixa | Não implementado |
+| US01| Lista de desejos | jogador | adicionar jogo à lista de desejos | poder salvar meus produtos desejados e comprá-los posteriormente | | Baixa | Não implementado |
+| US02 | Lista de desejos | jogador | visualizar a minha lista de desejos | poder comprar um item previamente salvo | | Baixa | Não implementado |
+| US03 | Lista de desejos | jogador | visualizar a lista de desejos dos meus amigos | poder comprar um item previamente salvo por ele | | Baixa | Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT01 | Lista de desejos | US01, US02, US03   |  
+
+---
+
 
 #### - Como um usuário, eu desejo jogar jogos para meu entretenimento.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| 2 | Jogos | jogador | instalar um jogo no meu computador | que eu possa jogá-lo | | Alta | Não implementado |
-| 2 | Jogos | jogador | desinstalar um jogo do meu computador | que eu possa liberar armazenamento | | Alta | Não implementado |
-| | Jogos | jogador | iniciar um jogo da minha biblioteca | que eu possa jogar o jogo | | Alta | Não implementado |
+| US04 | Jogos | jogador | instalar um jogo no meu computador | que eu possa jogá-lo | | Alta | Não implementado |
+| US05 | Jogos | jogador | desinstalar um jogo do meu computador | que eu possa liberar armazenamento | | Alta | Não implementado |
+| US06 | Jogos | jogador | iniciar um jogo da minha biblioteca | que eu possa jogar o jogo | | Alta | Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT02 | Instalador de jogos Steam | US04, US05  |  
+| FT03 | Iniciador de jogos Steam | US06 |
+
+---
 
 #### - Como um usuário, eu desejo convidar meus amigos para jogar comigo.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| | Jogos | jogador | ver a lista de amigos que possuem os jogos que eu quero jogar | convidá-los a jogar comigo | | Media | Não implementado |
-| | Jogos | jogador | enviar convite para um amigo | que possamos jogar juntos | | Media | Não implementado |
-| | Jogos | jogador | aceitar convite de um amigo | que possamos jogar juntos | | Media | Não implementado |
-| | Jogos | jogador | adicionar um amigo | que possamos interagir por meio da Steam | | Media | Não implementado |
+| US07 | Jogos | jogador | ver a lista de amigos que possuem os jogos que eu quero jogar | convidá-los a jogar comigo | | Media | Não implementado |
+| US08 | Jogos | jogador | enviar convite para um amigo | que possamos jogar juntos | | Media | Não implementado |
+| US09 | Jogos | jogador | aceitar convite de um amigo | que possamos jogar juntos | | Media | Não implementado |
+| US10 | Jogos | jogador | adicionar um amigo | que possamos interagir por meio da Steam | | Media | Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT04 | Lista de amigos | US07, US08, US09, US10  |  
+
+---
 
 #### - Como um usuário, eu desejo comprar jogos do meu interesse.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| 1 | Loja | visitante | visualizar loja Steam | poder ter acesso aos produtos oferecidos | | Alta | Não implementado |
-| 2 | Loja | jogador | comprar jogo | poder ter acesso à ele | | Alta | Não implementado |
-| | Loja | jogador | realizar pagamento | poder finalizar minha compra | | Alta | Não implementado |
-| | Loja | visitante | buscar jogos do meu interesse | que eu possa ter acesso à página do jogo | | Alta | Não implementado |
-| 1 | Loja | jogador | adicionar um jogo ao meu carrinho de compras | poder comprar o jogo | | Alta | Não implementado |
-| | Loja | jogador | solicitar reembolso de um jogo | poder ter meu dinheiro de volta | | Media | Não implementado |
-| | Loja | jogador | ativar um jogo por chave externa | não precisar comprar o jogo pela loja Steam | | Media | Não implementado |
+| US11 | Loja | visitante | visualizar loja Steam | poder ter acesso aos produtos oferecidos | | Alta | Não implementado |
+| US12 | Loja | jogador | comprar jogo | poder ter acesso à ele | | Alta | Não implementado |
+| US13 | Loja | jogador | realizar pagamento | poder finalizar minha compra | | Alta | Não implementado |
+| US14 | Loja | visitante | buscar jogos do meu interesse | que eu possa ter acesso à página do jogo | | Alta | Não implementado |
+| US15 | Loja | jogador | adicionar um jogo ao meu carrinho de compras | poder comprar o jogo | | Alta | Não implementado|
+| US16 | Loja | jogador | solicitar reembolso de um jogo | poder ter meu dinheiro de volta | | Media | Não implementado |
+| US17 | Loja | jogador | ativar um jogo por chave externa | não precisar comprar o jogo pela loja Steam | | Media | Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT04 | Loja Steam | US11, US12, US13, US14  | 
+| FT05 | Reembolso Steam | US16 |
+| FT06 | Ativação por chave externa | US17 | 
+
+---
 
 #### - Como um usuário, eu desejo comprar jogos para os meus amigos.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
-| - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| 2 | Loja | jogador | buscar jogos de interesse dos meus amigos | poder comprar o jogo para ele | | Baixa | Não implementado |
-| | Loja | jogador | comprar jogo como presente | poder presentear um amigo | | Baixa | Não implementado |
+| ---- | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
+| US18 | Loja | jogador | buscar jogos de interesse dos meus amigos | poder comprar o jogo para ele | | Baixa | Não implementado | 
+| US19 | Loja | jogador | comprar jogo como presente | poder presentear um amigo | | Baixa | Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT04 | Loja Steam | US18, US19 | 
+
+---
 
 #### - Como um usuário, eu desejo ter uma conta Steam.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| 1 | Conta Steam | usuário | criar uma conta Steam | ter acesso aos recursos exclusivos para clientes | | Alta | Não implementado |
-| 1 | Conta Steam | usuário | realizar login na minha conta Steam | ter acesso aos recursos do meu interesse | | Alta | Não implementado |
+| US20 | Conta Steam | usuário | criar uma conta Steam | ter acesso aos recursos exclusivos para clientes | | Alta | Não implementado |
+| US21 | Conta Steam | usuário | realizar login na minha conta Steam | ter acesso aos recursos do meu interesse | | Alta | Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT04 | Criação de contas Steam | US20 | 
+| FT07 | Login Steam | US21 |
+
+---
 
 #### - Como um usuário, desejo compartilhar minha biblioteca steam
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| 1 | Jogos | usuário | compartilhar meus jogos | que meus amigos possam jogá-los | | Média| Não implementado |
+| US22 | Jogos | usuário | compartilhar meus jogos | que meus amigos possam jogá-los | | Média| Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT08 | Compartilhamento de biblioteca Steam | US22 | 
+
+---
 
 #### - Como um desenvolvedor, desejo integrar meu jogo com os serviços Steam.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| | Steamworks | desenvolvedor | vincular meu jogo aos serviços Steam | tornar meu jogo compatível com a Steam | | Alta | Não implementado |
+| US23 | Steamworks | desenvolvedor | vincular meu jogo aos serviços Steam | tornar meu jogo compatível com a Steam | | Alta | Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT09 | Steam Direct | US23 | 
+
+---
 
 #### - Como um desenvolvedor, desejo disponibilizar um jogo meu na Steam.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| | Steam Direct | desenvolvedor | participar de um processo de envio de jogo à Steam | disponibilizar meu produto na Steam | | Alta | Não implementado |
+| US24 | Steam Direct | desenvolvedor | participar de um processo de envio de jogo à Steam | disponibilizar meu produto na Steam | | Alta | Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT09 | Steam Direct | US24 | 
+
+---
 
 #### - Como um usuário, desejo participar de um sistema de avaliação de jogos.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| | Loja | jogador | visualizar avaliação dos jogos que eu pretendo comprar | ter acesso à opinião de outros jogadores | | Media | Não implementado |
-| | Loja | jogador | avaliar um jogo que eu comprei | outros jogadores terem acesso à minha opinião | | Media | Não implementado |
-| | Loja | desenvolvedor | responder às avaliações do meu jogo | responder questionamentos dos avaliadores | | Media | Não implementado |
+| US25 | Loja | jogador | visualizar avaliação dos jogos que eu pretendo comprar | ter acesso à opinião de outros jogadores | | Media | Não implementado |
+| US26 | Loja | jogador | avaliar um jogo que eu comprei | outros jogadores terem acesso à minha opinião | | Media | Não implementado |
+| US27 | Loja | desenvolvedor | responder às avaliações do meu jogo | responder questionamentos dos avaliadores | | Media | Não implementado |
 
-#### - Como um usuário, desejo ter um mecanismo de segurança a mais  
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT10 | Página do jogo | US25, US26, US27 | 
+
+---
+
+#### - Como um usuário, desejo ter um mecanismo de segurança a mais para realizar transações monetárias 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
-| | Transações Monetárias | Usuário | ter um mecanismo de segurança a mais para realizar transações monetárias e autenticação de Login | evitar fraudes ou erros previstos | | Media | Implementado |
+| US28 | Transações Monetárias | Usuário | ter um mecanismo de segurança a mais para realizar transações monetárias | evitar fraudes ou erros previstos | | Media | Implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT11 | Autenticação em dois fatores | US28 | 
+
+---
+
