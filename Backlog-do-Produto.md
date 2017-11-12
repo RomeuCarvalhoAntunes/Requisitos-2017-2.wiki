@@ -8,7 +8,7 @@
 | 12/11/2017 | 1.3 | Adicionando épica: Como um usuário, desejo ter um mecanismo de segurança a mais | Romeu Antunes | 
 | 12/11/2017 | 2.0 | Adicionando features e linkando-as com as respectivas user stories | Lucas Henrique |
 | 12/11/2017 | 2.1 | Adicionando imagens aos features | Lucas Henrique |
-| 12/11/2017 | 2.2 | Adicionando épica: Como usuário, eu desejo fornecer meus dados de hardware à steam |
+| 12/11/2017 | 2.2 | Adicionando épica: Como usuário, eu desejo fornecer meus dados de hardware à steam | Lucas Henrique |
 
 
 Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor Falcão
