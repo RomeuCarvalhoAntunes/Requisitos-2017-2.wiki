@@ -75,3 +75,8 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 | | Loja | jogador | visualizar avaliação dos jogos que eu pretendo comprar | ter acesso à opinião de outros jogadores | | Media | Não implementado |
 | | Loja | jogador | avaliar um jogo que eu comprei | outros jogadores terem acesso à minha opinião | | Media | Não implementado |
 | | Loja | desenvolvedor | responder às avaliações do meu jogo | responder questionamentos dos avaliadores | | Media | Não implementado |
+
+#### - Como um usuário, desejo ter um mecanismo de segurança a mais para realizar transações monetárias 
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+| - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
+| | Transações Monetárias | Usuário | ter um mecanismo de segurança a mais para realizar transações monetárias | evitar fraudes ou erros previstos | | Media | Implementado |
