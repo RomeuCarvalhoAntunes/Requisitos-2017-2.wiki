@@ -27,4 +27,4 @@
 - [Versão 6.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/iStar/Rationale/iStarChecklist9.png?raw=true)
 - [Versão 7.0](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/iStar/Rationale/iStarChecklist8.png?raw=true)
 
-- ![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/iStar/Rationale/iStarChecklist5.png?raw=true)
+![](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/iStar/Rationale/iStarChecklist5.png?raw=true)
