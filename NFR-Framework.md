@@ -5,7 +5,7 @@
 | 10/11/2017 | 1.2    | Histórico de revisões   | Arthur Assis      |
 | 10/11/2017 | 1.3    | Atualizando imagens e criando links para versionamento | Lucas Henrique |
 | 12/11/2017 | 1.4    | Refatorando NFR         | Arthur Assis      |
-| 12/11/2017 | 1.5    | Refatoração             | Vitor Falcão      |
+| 12/11/2017 | 1.5    | Refatoração do NFR      | Vitor Falcão      |
 
 <br />
 
