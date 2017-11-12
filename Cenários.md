@@ -13,7 +13,7 @@
 | 08/11/2017 | 2.0    | Refatorando links   | Arthur Assis      |
 | 08/11/2017 | 2.1    |Adicionando cenário<br /> Autenticação em dois fatores | Romeu Antunes |
 | 08/11/2017 | 2.2    | Histórico de revisões   | Arthur Assis      |
-| 08/11/2017 | 2.2    | Criando cenário <br /> Responder questionario de analize de hardware   | Arthur Assis      |
+| 08/11/2017 | 2.2    | Criando cenário <br /> Responder pesquisa de analize de hardware   | Arthur Assis      |
 <br />
 
 Inicialmente, para o projeto steam, foram levantados 14 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
@@ -159,7 +159,7 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 
 <br/>
 
-###### Responder questionario de analize de hardware
+###### Responder pesquisa de analize de hardware
 
 | Título | Responder pesquisa de análise de hardware |
 | -------- | ----------------------------------------------------------------------------- |
