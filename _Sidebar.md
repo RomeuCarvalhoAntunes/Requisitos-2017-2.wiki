@@ -1,20 +1,20 @@
 ![logo](http://lh6.ggpht.com/_HIpCa12V_M0/S7qUtGOHRzI/AAAAAAAABiI/GTTgrCjn5GM/steam.png)
 
-### [Módulo I - Engenharia de Requisitos (Visão Geral) :white_check_mark:](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-I---Engenharia-de-Requisitos-(Vis%C3%A3o-Geral))
+### [Módulo I - Engenharia de Requisitos (Visão Geral)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-I---Engenharia-de-Requisitos-(Vis%C3%A3o-Geral))
 ---
 
 
-### [Módulo II - Engenharia de Requisitos (Pré-Rastreabilidade - Gerência I) :white_check_mark:](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-II---Engenharia-de-Requisitos-(Pr%C3%A9-Rastreabilidade---Ger%C3%AAncia-I))
+### [Módulo II - Engenharia de Requisitos (Pré-Rastreabilidade - Gerência I)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-II---Engenharia-de-Requisitos-(Pr%C3%A9-Rastreabilidade---Ger%C3%AAncia-I))
   * [RichPicture](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/RichPicture)
   * [Argumentação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Argumenta%C3%A7%C3%A3o)
 ---
 
-### [Módulo III - Engenharia de Requisitos (Elicitação) :white_check_mark:](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/T%C3%A9cnica-de-Elicita%C3%A7%C3%A3o)
+### [Módulo III - Engenharia de Requisitos (Elicitação)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/T%C3%A9cnica-de-Elicita%C3%A7%C3%A3o)
   * [Questionários](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Question%C3%A1rio)
   * [Requisitos e pre rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-e-pr%C3%A9-rastreabilidade)
 ---
 
-### [Módulo IV - Engenharia de Requisitos (Modelagem) :x:](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-IV---Engenharia-de-Requisitos-(Modelagem))
+### [Módulo IV - Engenharia de Requisitos (Modelagem)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-IV---Engenharia-de-Requisitos-(Modelagem))
 
   * [Cenários](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios)
   * [Léxicos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico)
@@ -31,10 +31,10 @@
 
 
 
-### [Módulo V - Engenharia de Requisitos (Análise) :white_check_mark: ](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-V---Engenharia-de-Requisitos-(An%C3%A1lise))
+### [Módulo V - Engenharia de Requisitos (Análise)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-V---Engenharia-de-Requisitos-(An%C3%A1lise))
   * [Políticas de Verificação e Validação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Pol%C3%ADticas-de-Verifica%C3%A7%C3%A3o-e-Valida%C3%A7%C3%A3o)
   * [Checklist](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Checklist)
 ---
-### [Módulo VI - Engenharia de Requisitos (Pós-Rastreabilidade - Gerência II) :soon: ](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-VI---Engenharia-de-Requisitos-(P%C3%B3s-Rastreabilidade---Ger%C3%AAncia-II))
+### [Módulo VI - Engenharia de Requisitos (Pós-Rastreabilidade - Gerência II)](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-VI---Engenharia-de-Requisitos-(P%C3%B3s-Rastreabilidade---Ger%C3%AAncia-II))
   * [Matrizes de Rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade)
 ---

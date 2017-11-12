@@ -6,8 +6,11 @@
 | 08/11/2017 | 1.3    | Inserindo link para Cenário | Romeu Antunes    |
 | 10/11/2017 | 1.4    | Histórico de revisões   | Arthur Assis      |
 | 10/11/2017 | 1.5    | Adicionando coluna "implementação" na Forward-from de requisitos de usuário | Victor Moura |
-|12/11/2017|1.4| Criando a matriz de requisitos não-funcionais | Arthur Assis |
+| 12/11/2017 | 1.6 | Criando a matriz de requisitos não-funcionais | Arthur Assis |
+| 12/11/2017 | 1.7 | Completando tabela (Autenticação em 2 Fatores ) | Romeu Antunes 
 <br />
+
+---
 
 # Requisitos Funcionais
 
@@ -43,7 +46,7 @@
 |O sistema deve possuir plataforma para pesquisa e análise estatística do hardware de seus usuários|-|-|-|-|-|
 |O sistema deve permitir que os jogadores utilizem seus produtos sem que estejam conectados à internet|[Jogar um jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#jogar-um-jogo)|[UC03 - Jogar jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc03---jogar-jogo)|[Como um usuário, eu desejo jogar jogos para meu entretenimento](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-usu%C3%A1rio-eu-desejo-jogar-jogos-para-meu-entretenimento)|[Eu, como jogador, desejo iniciar um jogo da minha biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-usu%C3%A1rio-eu-desejo-jogar-jogos-para-meu-entretenimento)|[Opção para iniciar o jogo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-11-10%2014-19-41.png?raw=true)|
 |O sistema deve fornecer sistema anti-trapaça|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[UC12 - Submeter jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc12---submeter-jogo)|[Como um desenvolvedor, desejo integrar meu jogo com os serviços Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-desenvolvedor-desejo-integrar-meu-jogo-com-os-servi%C3%A7os-steam)|[Eu, como desenvolvedor, desejo vincular meu jogo aos serviços Steam para tornar meu jogo compatível com a Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-desenvolvedor-desejo-integrar-meu-jogo-com-os-servi%C3%A7os-steam)|[Instruções de ativação do VAC usando a SDK da Steam](https://support.steampowered.com/kb_article.php?ref=6911-PLXV-6818)|
-|O sistema deve fornecer mecanismo adicional de segurança para seus usuários|[Autenticação em dois fatores](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#autentica%C3%A7%C3%A3o-em-dois-fatores)|-|-|-|-|
+|O sistema deve fornecer mecanismo adicional de segurança para seus usuários|[Autenticação em dois fatores](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cen%C3%A1rios#autentica%C3%A7%C3%A3o-em-dois-fatores)|[UC19-Autenticar Operação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especifica%C3%A7%C3%B5es-de-Caso-de-Uso#uc19-autenticar-opera%C3%A7%C3%A3o)|-|-|-|
 
 ### Backward-from
 ##### Requisitos de Usuário
