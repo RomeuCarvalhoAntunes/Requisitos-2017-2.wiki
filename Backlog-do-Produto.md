@@ -162,7 +162,15 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 | FT13 | Autenticação em dois fatores | US28 | 
 
 ---
+#### - Como usuário, eu desejo fornecer meus dados de hardware à steam
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+| - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
+| US29 | Steamworks | Usuário | fornecer meus dados de hardware à steam  | que eu possa auxiliar na melhora da plataforma | | Baixa | Implementado |
 
+##### _Features envolvidas_
+ #todo
+
+---
 ## Features
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
