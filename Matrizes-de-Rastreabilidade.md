@@ -6,6 +6,7 @@
 | 08/11/2017 | 1.3    | Inserindo link para Cenário | Romeu Antunes    |
 | 10/11/2017 | 1.4    | Histórico de revisões   | Arthur Assis      |
 | 10/11/2017 | 1.5    | Adicionando coluna "implementação" na Forward-from de requisitos de usuário | Victor Moura |
+|12/11/2017|1.4| Criando a matriz de requisitos não-funcionais | Arthur Assis |
 <br />
 
 # Requisitos Funcionais
@@ -79,9 +80,10 @@
 |O sistema deve fornecer mecanismo adicional de segurança para seus usuários|[Página oficial informando sobre o sistema de segurança adicional implementado na Steam](https://support.steampowered.com/kb_article.php?ref=4020-ALZM-5519)|Observação participativa e introspecção|Segurança|
 
 # Requisitos Não-Funcionais
-### Forward-from
 
 | Requisito | Especificação Suplementar | _iStar_ | _NFR_ | Implementação |
 |---------- | ------- | ----------- | ------ |-----------|
-|Os servidores para download dos jogos devem suportar uma grande quantidade de dados| [Desenpenho](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificação-Suplementar#4-desempenho)|-|-|-|
-|           |         |             |        |           |
+| O Sistema deve apresentar uma boa usabilidade | [Usabilidade](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificação-Suplementar#2-usabilidade) | Boa experiência de usuário | Usabilidade do Sistema |[Disponibilização de tutoriais](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Martix-NFR/Disponibiliza%C3%A7%C3%A3o-dos-tutoriais-de-uso.png), [Menu fixo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Martix-NFR/Menu-Fixo.png?raw=true) e [Sistema de e-commerce universal](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Martix-NFR/Ecommerce-Universal.png?raw=true)|
+|O Sistema deve ser confiavel|[Confiabilidade](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificação-Suplementar#3-confiabilidade)| - | Confiabilidade do Sistema |[Uso de verificação por dispositivo móvel](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Martix-NFR/Confirma%C3%A7%C3%A3o-pelo-Dispositivel-movel.png?raw=true), [Uso de senhas](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Martix-NFR/Uso-de-Senhas-Acessar-Conta.png?raw=true) e [Uso de padrão próprio de segurança](https://partner.steamgames.com/documentation/operations) |
+| O Sistema deve apresentar um bom desempenho | [Desempenho](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificação-Suplementar#4-desempenho)| - | Desempenho do Sistema | [Informar requisitos mínimos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Martix-NFR/Requisitos-minimos-steam.png?raw=true), [Pausar downloads enquanto](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Martix-NFR/Pausar-download.png?raw=true) e [Cancelar instalação de jogo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Martix-NFR/Cancelar-Download-quando-outro-estiver-sendo-jogado.png) |
+|Os servidores para download dos jogos devem suportar uma grande quantidade de dados| [Desempenho](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificação-Suplementar#4-desempenho)|-|Uso de servidores com alta capacidade de armazenamento|-|
