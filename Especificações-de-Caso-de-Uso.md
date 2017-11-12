@@ -14,6 +14,7 @@
 | 03/11/2017 | 1.8    | Revisão da formatação   | Lucas Henrique e Romeu Antunes    |
 | 10/11/2017 | 1.9    | Adicionando fluxo alternativo de jogar jogo: Jogar offline | Victor Moura | 
 | 12/11/2017 | 2.0    | Adicionando regras de negócio | Lucas Henrique |
+| 12/11/2017 | 2.1    | Adicionando UC19 | Romeu Antunes | 
 
 ---
 # Índice
@@ -36,6 +37,7 @@
 - [UC16 - Responder avaliação](#uc16-responder-avaliação)
 - [UC17 - Criar conta](#uc17-criar-conta)
 - [UC18 - Compartilhar jogo](#uc18-compartilhar-jogo)
+- [UC19 - Autenticar operação](#uc19-autenticar-operação)
 
 <br />
 <br />
@@ -768,3 +770,40 @@ Referências:
       1. Uma mensagem de erro é dirigida ao usuário beneficiado sobre uma das contas não serem confirmadas.
 
 <br />
+
+## UC18 Autenticar Operação
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição:** Sistema solicita ao usuário que confirme a alteração por meio de seu dispositivo móvel.
+
+**Ator:** Usuário(s).
+
+**Pré-condições:**
+
+* Conexão estável com a internet
+* Aplicativo móvel logado em sua conta Steam [FE01]
+* Conta na Steam
+* Realizar alguma operação de transação monetária no mercado Steam
+
+**Pós-condições:**
+
+* O usuário recebe a notificação para confirmar a operação.
+
+**Fluxo principal:**
+
+1. Usuário loga na Steam com a sua conta.
+2. Usuário usuário abre o mercado steam
+3. Usuário seleciona um item para compra ou venda.
+4. Usuário recebe a notificação de confirmação. [FA01]
+
+<br />
+
+  **Fluxo alternativo FA01:** Usuário cancela a operação.
+      1. Usuário cancela a operação por meio do seu dispositivo móvel.
+
+  **Fluxo de Exceção FE01:** Usuário não logado ou não possui o aplicativo no seu dispositivo móvel.
+      1. A autenticação em 2 fatores não ocorre. 
+
+<br />
+
