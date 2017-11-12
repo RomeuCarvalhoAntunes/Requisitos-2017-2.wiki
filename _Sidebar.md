@@ -38,5 +38,3 @@
 ### [Módulo VI - Engenharia de Requisitos (Pós-Rastreabilidade - Gerência II) :soon: ](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/M%C3%B3dulo-VI---Engenharia-de-Requisitos-(P%C3%B3s-Rastreabilidade---Ger%C3%AAncia-II))
   * [Matrizes de Rastreabilidade](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade)
 ---
-
-
