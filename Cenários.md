@@ -13,6 +13,7 @@
 | 08/11/2017 | 2.0    | Refatorando links   | Arthur Assis      |
 | 08/11/2017 | 2.1    |Adicionando cenário<br /> Autenticação em dois fatores | Romeu Antunes |
 | 08/11/2017 | 2.2    | Histórico de revisões   | Arthur Assis      |
+| 08/11/2017 | 2.2    | Criando cenário <br /> Responder questionario de analize de hardware   | Arthur Assis      |
 <br />
 
 Inicialmente, para o projeto steam, foram levantados 14 cenários que consideramos como necessários para melhor visualizar o fluxo do sistema. São eles:
@@ -107,12 +108,12 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Título    	| Autenticação em dois fatores |
 | -------- | ----------------------------------------------------------------------------- |
 | Obejtivo | Ao realizar uma transação tanto no [Mercado Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#mercado-steam) quanto em outra parte da plataforma, desejo ser notificado para confirmar se estou realizando de fato aquela operação |
-| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário. <br/> Pré condição 1 - Realizar uma operação no [Mercado Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#mercado-steam) . <br/> Pós Condição 1 - Mensagem de confirmação enviada para o dispositvo do usuário | 
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário. <br/> Pré condição 1 - Realizar uma operação no [Mercado Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#mercado-steam) . <br/> Pós Condição 1 - Mensagem de confirmação enviada para o dispositvo do usuário |
 | Atores | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
 | Recursos | 1 - Acesso à internet. <br/> 2 - Conta validada Steam. <br/> 3 - Possuir o [aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#aplicativo) da Steam no seu dispositvo móvel |
 | Episódios |  [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) acessa o [Mercado Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#mercado-steam). <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona o produto que deseja comprar ou vender. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) confirma a operação de acordo com os termos da Steam. <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) recebe a notificação em seu Possuir o [aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#aplicativo) móvel <br/>  [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) Confirma a operação no [aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#aplicativo) móvel <br/> Operação é processada corretamente. |
-| Restrições | 1 - Falta de conexão com a internet  <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem o [aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#aplicativo) móvel | 
-| Exceção | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) não autentica a operação no [aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#aplicativo) móvel. | 
+| Restrições | 1 - Falta de conexão com a internet  <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem o [aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#aplicativo) móvel |
+| Exceção | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) não autentica a operação no [aplicativo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/L%C3%A9xico#aplicativo) móvel. |
 
 <br/>
 
@@ -155,6 +156,20 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](/RomeuCarval
 | Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) seleciona método de pagamento <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) preenche os dados de pagamento <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) tem o pagamento realizado com sucesso |
 | Restrições | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem conta da Steam <br/> 2 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem forma de pagamento válida <br/> 3 - Falta de conexão com a internet|
 | Exceções | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) com o pagamento rejeitado |  
+
+<br/>
+
+###### Responder questionario de analize de hardware
+
+| Título | Responder pesquisa de análise de hardware |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Responder questionario de analize de hardware, de forma que o suas respostas sejam enviadas para a Steam |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário <br/> Pré condição 1 - O [usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) não pode ter respondido o questionario anteriormente . <br/> Pós Condição 1 - As respostas do questionario são enviadas. |
+| Atores   | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) |
+| Recursos | 1 - Acesso à internet <br/> 2 - Conta validada Steam <br/> |
+| Episódios | [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) aceita participar da pesquisa de análise de hardware <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) preenche todas as questões obrigatórias <br/> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) preenche todas as questões optativas que desejar <br /> [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) clica em enviar |
+| Restrições | 1 - [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) sem conta da Steam <br/> 2 - Falta de conexão com a internet|
+| Exceções | 1 - O [Usuário](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Léxico#usuário) não responder todos as  questões obrigatórias  |  
 
 <br/>
 
