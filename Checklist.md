@@ -9,6 +9,7 @@
 | 12/11/2017 | 1.4 | Adicionando inspeção do diagrama de casos de uso | Lucas Henrique |
 | 12/11/2017 | 1.5 | Adicionando inspeção da especificação de casos de uso | Lucas Henrique |
 | 12/11/2017 | 1.6 | Adicionando inspeção do iStar | Victor Moura |
+| 12/11/2017 | 1.7 | Adicionando inspeção das epics/user stories | Lucas Henrique |
 <br />
 
 ### Richpicture
@@ -212,7 +213,7 @@
 
 4 - Todos os épicos, features e user stories estão identificadas de forma padronizada?
  - Resposta: Não
- - Modificações: Não há features.
+ - Modificações: Features foram adicionadas. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto/_compare/061c38d3cfedaa516547bc52949b0d4666a154dd...47eb644187d5fa30dc144978dcaaa775fbcca767)
 
 
 5 - Todos os épicos relacionados ao projeto estão listados?
@@ -225,8 +226,8 @@
  - Resposta: Sim
 
 9 - Existem Épicas e user stories que cobrem todos os requisitos?
- - Resposta: Não [Requisitos de desenvolvedor da aplicação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade#requisitos-de-desenvolvedor-da-aplica%C3%A7%C3%A3o)
- - Modificações: A fazer.
+ - Resposta: Não. [Requisitos de desenvolvedor da aplicação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade#requisitos-de-desenvolvedor-da-aplica%C3%A7%C3%A3o)
+ - Modificações: Épicas e user stories foram adicionadas. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto/_compare/2cd40755ec7c782ab7564e5039a39c27df92df6b...e1216c8e6e54b1a716832c7d1c1b983a255efe08) e [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto/_compare/20455bc1c2def32139fe84d83f5ed4092a40f576...061c38d3cfedaa516547bc52949b0d4666a154dd)
 
 
 ---
