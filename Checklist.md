@@ -6,6 +6,7 @@
 | 08/11/2017 | 1.1 | Adicionando Commit corrigindo léxicos | Arthur Assis |
 | 10/11/2017 | 1.2 | Criação do Histórico de Versão | Arthur Assis |
 | 10/11/2017 | 1.3 | Criação do Checklist do iStar | Arthur Assis |
+| 12/11/2017 | 1.4 | Adicionando inspeção dos casos de uso | Lucas Henrique |
 <br />
 
 ### Richpicture
@@ -131,10 +132,12 @@
  - Resposta: Sim
 
 2 - As relações include e extend estão definidas corretamente?
- - Resposta:
+ - Resposta: Não.
+ - Modificações: Os extends e includes foram revisados. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Diagramas-de-Caso-de-Uso/_compare/63aa23dc2752def0d5cd2bef4084057b51e6c03c...ae4f77abd758ad39188d7f9426ce895905f16c7c)
 
 3 - O diagrama de cada escopo do projeto está definido?
- - Resposta: Sim.
+ - Resposta: Não.
+ - Modificações: Adicionou-se o escopo de rede social. [commit](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Diagramas-de-Caso-de-Uso/_compare/6870c8ead5e7e4370b2670d8e445e19564dbeca1...63aa23dc2752def0d5cd2bef4084057b51e6c03c)
 
 4 - Existem diagramas para todos os requisitos?
  - Resposta: Não [Requisitos de desenvolvedor da aplicação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade#requisitos-de-desenvolvedor-da-aplica%C3%A7%C3%A3o)
