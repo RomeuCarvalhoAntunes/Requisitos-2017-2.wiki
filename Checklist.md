@@ -259,7 +259,7 @@
     <br />&emsp; Comercializar itens de jogo no mercado da comunidade.
     <br />&emsp; Adicionar jogo à biblioteca do jogador.
     <br />&emsp; Jogar online com amigos.
- - Modificações: A fazer.
+ - Modificações: [Hardgoals atualizados](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-iStar---Goals/9e4ed289a90b97855e37d2c27c5109df2d62fd6d).
 
 7 - Todos os Softgoals do diagrama estão listados no [iStar Goals](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-iStar---Goals) ?
   - Resposta: Não.
@@ -267,7 +267,7 @@
      <br />&emsp; Boa experiêcia de uso.
      <br />&emsp; Adicionar jogo à biblioteca do jogador.
      <br />&emsp; Jogar online com amigos.
-  - Modificações: A fazer.
+  - Modificações: [Softgoals atualizados](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-iStar---Goals/9e4ed289a90b97855e37d2c27c5109df2d62fd6d).
 
 8 - Os Hardgoals tem bons nomes ?
  - Resposta: Não.
