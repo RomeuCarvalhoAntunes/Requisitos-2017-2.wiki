@@ -13,6 +13,7 @@
 | 29/10/2017 | 1.7    | Trocando termo Usuário -> Jogador   | Lucas Henrique    |
 | 03/11/2017 | 1.8    | Revisão da formatação   | Lucas Henrique e Romeu Antunes    |
 | 10/11/2017 | 1.9    | Adicionando fluxo alternativo de jogar jogo: Jogar offline | Victor Moura | 
+| 12/11/2017 | 2.0    | Adicionando regras de negócio | Lucas Henrique |
 
 ---
 # Índice
@@ -186,6 +187,12 @@ Referências:
     1. Não é exibido nenhum resultado na tela
     2. Retoma-se o fluxo principal na etapa 2
 
+**Regras de negócio:**
+
+| Id      | Descrição | Campo      | Passo do fluxo associado |
+|:----------:|:------:|:--------------------:|:------------------------:|
+| RN01 | O usuário deve entrar com um nome válido para adicionar o seu amigo | nome de usuário (String)| FE01 |
+
 <br />
 <br />
 
@@ -335,6 +342,12 @@ Referências:
 
 <br />
 
+**Regras de negócio:**
+
+| Id      | Descrição | Campo      | Passo do fluxo associado |
+|:----------:|:------:|:--------------------:|:------------------------:|
+| RN01 | O usuário deve entrar com um nome válido para enviar o presente à seu amigo | nome de usuário (String)| FE01 |
+
 Referências:
 - [UC15 - Realizar pagamento](#uc15-realizar-pagamento)
 
@@ -378,7 +391,6 @@ Referências:
 
       1. O download é pausado enquanto a conexão permanece instável
       2. Quando a conexão é estabilizada o download é reiniciado
-
 
 <br />
 <br />
@@ -533,7 +545,26 @@ Referências:
 
       1. Desenvolvedor acessa o Steamworks
       2. Desenvolvedor clica no botão para cadastrar-se como desenvolvedor ou distribuidora de jogos
-      3. Desenvolvedor preenche formulário com dados da empresa
+      3. Desenvolvedor preenche formulário com dados da empresa [FE01]
+
+ **Fluxo de exceção FE01:** Campo inválido
+
+    1. Desenvolvedor preenche o formulário com algum campo inválido
+    2. Desenvolvedor recebe uma mensagem de aviso
+    3. Desenvolvedor preenche o formulário novamente
+
+**Regras de negócio:**
+
+| Id      | Descrição | Campo      | Passo do fluxo associado |
+|:----------:|:------:|:--------------------:|:------------------------:|
+| RN01 | O desenvolvedor deve entrar com a razão social da empresa | Razão social (String)| FE01 |
+| RN02 | O desenvolvedor deve entrar com a natureza jurídica da empresa | natureza jurídica (String)| FE01 |
+| RN03 | O desenvolvedor deve entrar com o endereço da empresa | Endereço (String)| FE01 |
+| RN04 | O desenvolvedor deve entrar com CEP da empresa | CEP (Numérico)| FE01 |
+| RN05 | O desenvolvedor deve entrar com o email de notificação da empresa | Razão social (Email)| FE01 |
+| RN06 | O desenvolvedor deve entrar com número de fax da empresa | Razão social (Numérico)| FE01 |
+
+
 
 ## UC14 Ativar jogo por chave externa
 
@@ -570,6 +601,12 @@ Referências:
       1. jogador recebe mensagem informando que sua chave é inválida.
       2. O campo de inserção de chave é limpo.
       3. Vota para passo 5 do Fluxo principal.
+
+**Regras de negócio:**
+
+| Id      | Descrição | Campo      | Passo do fluxo associado |
+|:----------:|:------:|:--------------------:|:------------------------:|
+| RN01 | O usuário deve entrar com a chave de jogo válida | Chave de jogo (String)| FE01 |
 
 <br />
 <br />
@@ -636,6 +673,14 @@ Referências:
 2. Desenvolvedor escolhe a analize que deseja responder.
 3. Desenvolvedor escreve a resposta para a analize selecionada.
 4. A analize é enviada.
+
+
+**Regras de negócio:**
+
+| Id      | Descrição | Campo      | Passo do fluxo associado |
+|:----------:|:------:|:--------------------:|:------------------------:|
+| RN01 | O desenvolvedor deve entrar com um comentário | Comentário (String)| FP |
+
 <br />
 
 ## UC17 Criar Conta
@@ -669,6 +714,16 @@ Referências:
   **Fluxo de Exceção FE01:** Conta já existente.
       1. Visitante recebe mensagem informando que o e-mail utilizado no cadastro já possui uma conta Steam.
       2. A conta não é criada e a página é mantida para que o jogador faça as devidas alterações.
+
+**Regras de negócio:**
+
+| Id      | Descrição | Campo      | Passo do fluxo associado |
+|:----------:|:------:|:--------------------:|:------------------------:|
+| RN01 | O usuário deve entrar com o nome de usuário | Nome de usuário(String)| FP |
+| RN02 | O usuário deve entrar com a sua senha | Senha(String)| FP |
+| RN03 | O usuário deve entrar com o seu Email | Email(email)| FP |
+| RN04 | O usuário deve entrar com o captcha | captcha(String)| FP |
+
 
 <br />
 
