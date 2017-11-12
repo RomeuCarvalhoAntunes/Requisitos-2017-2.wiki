@@ -242,7 +242,7 @@
  - Resposta: Não.
  -  - Defeitos:
       <br />&emsp; Existem poucos softgoals.
-   - Modificações: A fazer.
+   - Modificações: Os softgoals estão bem definidos e de acordo com a especificação suplementar.
 
 4 - As tasks estão bem definidos ?
  - Resposta: Sim.
