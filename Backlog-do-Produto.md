@@ -168,7 +168,9 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 | US29 | Steamworks | Usuário | fornecer meus dados de hardware à steam  | que eu possa auxiliar na melhora da plataforma | | Baixa | Implementado |
 
 ##### _Features envolvidas_
- #todo
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT14 | Pesquisa de hardware Steam | US29 |  
 
 ---
 ## Features
@@ -186,3 +188,5 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 | FT10 | [Compartilhamento de biblioteca Steam](http://store.steampowered.com/promotion/familysharing?l=brazilian) | US22 | 
 | FT11 | [Steam Direct](https://partner.steamgames.com/steamdirect) | US23, US24 |
 | FT12 | [Página do jogo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/pagina_de_jogo.png?raw=true) | US25, US26, US27 | 
+| FT13 | [Autenticação em dois fatores](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/autenticacao_2_fatores_steam.png?raw=true) | US28 | 
+| FT14 | [Pesquisa de hardware Steam](http://store.steampowered.com/hwsurvey/?l=portuguese) | US29 |  
