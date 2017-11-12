@@ -3,7 +3,8 @@
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 03/11/2017 | 1.0 | Criação do Documento | Romeu Antunes |
 | 10/11/2017 | 1.1 | Implementação do Documento | Vitor Falcão |
-| 10/11/2017 | 1.2 | Finalização e Formatação | Vitor Falcão |
+| 12/11/2017 | 1.2 | Finalização e Formatação | Vitor Falcão |
+| 12/11/2017 | 1.3 | Melhoria da Formatação | Vitor Falcão |
 
 ---
 
@@ -15,6 +16,7 @@ Já temos noção de pré-rastreabilidade que envolve o plano de negócios e alg
 <p align="justify"> &emsp;&emsp;  
 Vamos destacar os quatro tipos de rastrabilidade:
 </p>
+
 - Backward-from
   - A partir dos requisitos ligamos eles às fontes de informação.
 - Backward-to
