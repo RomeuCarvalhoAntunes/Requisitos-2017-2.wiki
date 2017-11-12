@@ -8,6 +8,7 @@
 | 10/11/2017 | 1.3 | Criação do Checklist do iStar | Arthur Assis |
 | 12/11/2017 | 1.4 | Adicionando inspeção do diagrama de casos de uso | Lucas Henrique |
 | 12/11/2017 | 1.5 | Adicionando inspeção da especificação de casos de uso | Lucas Henrique |
+| 12/11/2017 | 1.6 | Adicionando inspeção do iStar | Victor Moura |
 <br />
 
 ### Richpicture
