@@ -15,6 +15,7 @@
 | 10/11/2017 | 1.9    | Adicionando fluxo alternativo de jogar jogo: Jogar offline | Victor Moura |
 | 12/11/2017 | 2.0    | Adicionando regras de negócio | Lucas Henrique |
 | 12/11/2017 | 2.1    | Adicionando UC19 | Romeu Antunes |
+| 13/11/2017 | 2.2    | Adicionando UC20 | Arthur Assis | 
 
 ---
 # Índice
@@ -38,6 +39,7 @@
 - [UC17 - Criar conta](#uc17-criar-conta)
 - [UC18 - Compartilhar jogo](#uc18-compartilhar-jogo)
 - [UC19 - Autenticar operação](#uc19-autenticar-operação)
+- [UC20 Responder pesquisa de análise de hardware](Especificações-de-Caso-de-Uso#uc20-responder-pesquisa-de-an%C3%A1lise-de-hardware)
 
 <br />
 <br />
