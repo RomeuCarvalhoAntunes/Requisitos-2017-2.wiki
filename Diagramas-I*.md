@@ -4,6 +4,7 @@
 | 20/09/2017 | 2.0    | Alterando diagramas          | Romeu Antunes     |
 | 08/11/2017 | 2.1    | Histórico de revisões        | Arthur Assis      |
 | 10/11/2017 | 2.2    | Atualizando imagens e criando links para versões anteriores | Lucas Henrique |
+| 12/11/2017 | 2.3    | Atualizando imagens e criando links para versões anteriores | Victor Moura |
 <br />
 
 ---
