@@ -775,14 +775,14 @@ Referências:
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição:** Sistema solicita ao usuário que confirme a alteração por meio de seu dispositivo móvel.
+**Descrição:** Sistema solicita ao usuário que confirme a alteração por meio de seu dispositivo móvel ou email.
 
 **Ator:** Usuário(s).
 
 **Pré-condições:**
 
 * Conexão estável com a internet
-* Aplicativo móvel logado em sua conta Steam [FE01]
+* Aplicativo móvel logado em sua conta Steam ou email cadastrado [FE01]
 * Conta na Steam
 * Realizar alguma operação de transação monetária no mercado Steam
 
@@ -792,14 +792,17 @@ Referências:
 
 **Fluxo principal:**
 
-1. Usuário loga na Steam com a sua conta.
+1. Usuário loga na Steam com a sua conta.[FA01]
 2. Usuário usuário abre o mercado steam
 3. Usuário seleciona um item para compra ou venda.
-4. Usuário recebe a notificação de confirmação. [FA01]
+4. Usuário recebe a notificação de confirmação. [FA02]
 
 <br />
 
-  **Fluxo alternativo FA01:** Usuário cancela a operação.
+  **Fluxo alternativo FA01:** Usuário realiza o login em outro aparelho que não foi autenticado.
+      1. Uma senha gerada automaticamente é enviada para realizar a autenticação em 2 fatores
+
+  **Fluxo alternativo FA02:** Usuário cancela a operação.
       1. Usuário cancela a operação por meio do seu dispositivo móvel.
 
   **Fluxo de Exceção FE01:** Usuário não logado ou não possui o aplicativo no seu dispositivo móvel.
