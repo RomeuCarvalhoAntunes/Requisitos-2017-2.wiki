@@ -250,7 +250,7 @@
  - Resposta: Não.
  - Defeitos:
     <br />&emsp;Não existem resources no diagrama.   
- - Modificações: A fazer.
+ - Modificações: [Resources adicionados ao diagrama de dependencia](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/commit/e43a2803450ae013b282905f2461ea2497f0a90e) e [Resources adicionados ao Rationale](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/commit/7e8d986f8e191884af40481ce6947ac962a500de).
 
 6 - Todos os Hardgoals do diagrama estão listados no [iStar Goals](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Requisitos-iStar---Goals) ?
  - Resposta: Não.
@@ -274,19 +274,19 @@
     <br />&emsp; Comercializar itens de jogo no mercado da comunidade.
     <br />&emsp; Adicionar jogo à biblioteca do jogador.
     <br />&emsp; Jogar online com amigos.
- - Modificações: A fazer.
+ - Modificações: [Nomes de hardgoals foram modificados](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/commit/4e71eef3487d1a171cb9d9badf034aca0c5dd0a2).
 
 9 - Os Softgoals tem bons nomes ?
  - Resposta: Não.  
  - Defeitos:
       <br />&emsp; Boa experiêcia de uso.
- - Modificações: A fazer.
+ - Modificações: [Nomes dos softgoals foram modificados](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/commit/83f2d0b8fbc35ffd32ff654e3286744158b9b8ae).
 
 10 - As tasks tem bons nomes ?
  - Resposta: Não.
  - Defeitos:
       <br />&emsp; Pagamento de taxas.
- - Modificações: A fazer.
+ - Modificações: [Nomes das tasks foram modificados](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/commit/4b8580af504dd708f6a759d7ca8a0d9f89f16036).
 
 11 - Os Resources tem bons nomes ?
  - Resposta: Sim.
@@ -304,7 +304,7 @@
     <br />&emsp; Avaliar jogo > Means-End > Jogo seja avaliado
     <br />&emsp; Remover jogo da lista de desejos > Means-End > Lista de desejos seja gerenciada
     <br />&emsp; Adicionar jogo a lista de desejos > Means-End > Lista de desejos seja gerenciada.
- - Modificações: A fazer.
+ - Modificações: [Links entre elementos internos e externos foram restringidos para dependência, apenas](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/commit/4f52635f5cd266d9a463ecd008c9cdf3c67ce567).
 
 13 - Todos os links entre Hardgoals e outros elementos estão corretos ?
  - Resposta: Sim.
