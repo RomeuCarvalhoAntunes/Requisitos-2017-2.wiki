@@ -3,6 +3,9 @@
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 03/11/2017 | 1.0 | Criação do Documento | Romeu Antunes |
 | 10/11/2017 | 1.1 | Implementação do Documento | Vitor Falcão |
+| 10/11/2017 | 1.2 | Finalização e Formatação | Vitor Falcão |
+
+---
 
 ## Pós-rastreabilidade
 <p align="justify"> &emsp;&emsp;  
@@ -41,6 +44,8 @@ Por causa do fato de haver tantas mudanças nos próprios requisitos até em pro
 É sempre bom deixar claro que a rastreabilidade não é apenas um fator auxiliador na gerência de requisitos mas também na gerência de qualidade do <i>software</i>.
 </p>
 
+---
+
 ### Tipos de Elos de Rastreabilidade
 
 <p align="justify"> &emsp;&emsp;  
@@ -76,7 +81,26 @@ Os principais elos de rastreabilidade são:
 - Alocado: classe origem está relacionada à classe destino, que representa um subsistema.
 - Agregação: indica “composição” de elementos.
 
+---
+
 ### Suportes à Rastreabilidade
+#### Matrizes de Rastreabilidade
 <p align="justify"> &emsp;&emsp;  
-Vamos ter algumas ferramentas para nos auxiliar na pós-rastreabilidade, mas utilizamos a que tem maior uso e que as pessoas costumam preferir: a matriz de rastreabilidade.
+Vamos ter algumas ferramentas para nos auxiliar na pós-rastreabilidade, mas utilizamos a que tem maior uso e que as pessoas costumam preferir: a matriz de rastreabilidade. A matriz em si é fácil de ser feita pelos inúmeros <i>softwares</i> de planilha que existem, além disso ela pode se tornar o quão complexa for necessária criando os elos do requisito com os casos de uso, os elementos de <i>design</i>, os casos de teste, os <i>stakeholders</i>, a atividade de elicitação, os documentos fonte de informações, etc. Destes é importante dizer que uma boa matriz de rastreabilidade vai manter os elos com os casos de teste da implementação.
+</p>
+
+#### EAP
+<p align="justify"> &emsp;&emsp;
+Algumas pessoas preferem o EAP como usado na matéria de GPP. A Estrutura Analítica do Projeto vem a ser um pouco mais complexa a primeira vista porém pode vir a ser de grande utilidade se for bem construído.
+</p>
+
+---
+
+### Considerações Finais e Conclusão
+<p align="justify"> &emsp;&emsp;
+Um requisito vai ser rastreável se for possível seguir os elos definidos até achar sua origem, da mesma maneira você partir da fonte de informações e achar todos requisitos relacionados a ela, interessante mencionar que o I* e o NFR atendem a estas expectativas.
+</p>
+
+<p align="justify"> &emsp;&emsp;
+É importante mencionar como uma consideração final que os elos são basicamente a pós-rastreabilidade e logo é de extrema importância manter a evolução deles da mesma maneira seguir algumas heurísticas como por exemplo a de registrar todos os tipos de elos que serão registrados, entidades a serem rastreadas, fazer a verificação como garantia de que tudo esteja sendo registrado, etc.
 </p>
