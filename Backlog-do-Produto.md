@@ -63,9 +63,9 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 ##### _Features envolvidas_
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
-| FT04 | Loja Steam | US11, US12, US13, US14  | 
-| FT05 | Reembolso Steam | US16 |
-| FT06 | Ativação por chave externa | US17 | 
+| FT05 | Loja Steam | US11, US12, US13, US14  | 
+| FT06 | Reembolso Steam | US16 |
+| FT07 | Ativação por chave externa | US17 | 
 
 ---
 
@@ -79,7 +79,7 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 ##### _Features envolvidas_
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
-| FT04 | Loja Steam | US18, US19 | 
+| FT05 | Loja Steam | US18, US19 | 
 
 ---
 
@@ -93,8 +93,8 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 ##### _Features envolvidas_
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
-| FT04 | Criação de contas Steam | US20 | 
-| FT07 | Login Steam | US21 |
+| FT08 | Criação de contas Steam | US20 | 
+| FT09 | Login Steam | US21 |
 
 ---
 
@@ -106,7 +106,7 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 ##### _Features envolvidas_
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
-| FT08 | Compartilhamento de biblioteca Steam | US22 | 
+| FT10 | Compartilhamento de biblioteca Steam | US22 | 
 
 ---
 
@@ -119,7 +119,7 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 ##### _Features envolvidas_
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
-| FT09 | Steam Direct | US23 | 
+| FT11 | Steam Direct | US23 | 
 
 ---
 
@@ -132,7 +132,7 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 ##### _Features envolvidas_
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
-| FT09 | Steam Direct | US24 | 
+| FT11 | Steam Direct | US24 | 
 
 ---
 
@@ -147,7 +147,7 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 ##### _Features envolvidas_
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
-| FT10 | Página do jogo | US25, US26, US27 | 
+| FT12 | Página do jogo | US25, US26, US27 | 
 
 ---
 
@@ -159,7 +159,22 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 ##### _Features envolvidas_
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
-| FT11 | Autenticação em dois fatores | US28 | 
+| FT13 | Autenticação em dois fatores | US28 | 
 
 ---
 
+## Features
+|  ID  | Descrição | User stories relacionadas | 
+| ---- | --------- | ------------------------- |
+| FT01 | Lista de desejos | US01, US02, US03   |
+| FT02 | Instalador de jogos Steam | US04, US05  |  
+| FT03 | Iniciador de jogos Steam | US06 |
+| FT04 | Lista de amigos | US07, US08, US09, US10  |  
+| FT05 | Loja Steam | US11, US12, US13, US14, US18, US19  | 
+| FT06 | Reembolso Steam | US16 |
+| FT07 | Ativação por chave externa | US17 | 
+| FT08 | Criação de contas Steam | US20 | 
+| FT09 | Login Steam | US21 |
+| FT10 | Compartilhamento de biblioteca Steam | US22 | 
+| FT11 | Steam Direct | US23, US24 |
+| FT12 | Página do jogo | US25, US26, US27 | 
