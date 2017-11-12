@@ -771,7 +771,7 @@ Referências:
 
 <br />
 
-## UC18 Autenticar Operação
+## UC18 Autenticar operação
 
 [Clique aqui para voltar ao índice](#Índice)
 
