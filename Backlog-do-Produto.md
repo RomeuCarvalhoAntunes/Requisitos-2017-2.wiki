@@ -1,3 +1,16 @@
+### Histórico de Revisões
+
+| Data       | Versão | Descrição            | Autor             |
+|:----------:|:------:|:--------------------:|:-----------------:|
+| 27/09/2017 | 1.0 | Criação do Documento e adição de user stories  | Victor Moura | 
+| 29/10/2017 | 1.1 | Vinculando user stories às épicas | Victor Moura | 
+| 05/11/2017 | 1.2 | Adicionando épica: Como um usuário, desejo compartilhar minha biblioteca steam | Lucas Henrique | 
+| 12/11/2017 | 1.3 | Adicionando épica: Como um usuário, desejo ter um mecanismo de segurança a mais | Romeu Antunes | 
+| 12/11/2017 | 2.0 | Adicionando features e linkando-as com as respectivas user stories | Lucas Henrique |
+| 12/11/2017 | 2.1 | Adicionando imagens aos features | Lucas Henrique |
+| 12/11/2017 | 2.2 | Adicionando épica: Como usuário, eu desejo fornecer meus dados de hardware à steam |
+
+
 Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor Falcão
 ## _Épicas e suas user stories_
 #### - Como um usuário, eu desejo ter uma lista de desejos para poder manter meus produtos favoritos e comprá-los mais tarde.
