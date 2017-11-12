@@ -12,9 +12,9 @@
 | 29/10/2017 | 1.6    | UC17, revisões       | Lucas Henrique    |
 | 29/10/2017 | 1.7    | Trocando termo Usuário -> Jogador   | Lucas Henrique    |
 | 03/11/2017 | 1.8    | Revisão da formatação   | Lucas Henrique e Romeu Antunes    |
-| 10/11/2017 | 1.9    | Adicionando fluxo alternativo de jogar jogo: Jogar offline | Victor Moura | 
+| 10/11/2017 | 1.9    | Adicionando fluxo alternativo de jogar jogo: Jogar offline | Victor Moura |
 | 12/11/2017 | 2.0    | Adicionando regras de negócio | Lucas Henrique |
-| 12/11/2017 | 2.1    | Adicionando UC19 | Romeu Antunes | 
+| 12/11/2017 | 2.1    | Adicionando UC19 | Romeu Antunes |
 
 ---
 # Índice
@@ -803,7 +803,38 @@ Referências:
       1. Usuário cancela a operação por meio do seu dispositivo móvel.
 
   **Fluxo de Exceção FE01:** Usuário não logado ou não possui o aplicativo no seu dispositivo móvel.
-      1. A autenticação em 2 fatores não ocorre. 
+      1. A autenticação em 2 fatores não ocorre.
 
 <br />
 
+## UC20 Responder pesquisa de análise de hardware
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição:** Permite que o usuário participe das pesquisas de análise de hardware da Steam.
+
+**Ator:** Usuário(s).
+
+**Pré-condições:**
+
+* Conexão estável com a internet
+* Conta na Steam
+
+**Pós-condições:**
+
+* O usuário recebe a notificação para confirmar a operação.
+
+**Fluxo principal:**
+
+1. Usuário loga na Steam com a sua conta.
+2. Usuário aceita participar da pesquisa de análise de hardware.
+3. Usuário responde todas as perguntas obrigatórias.[FE01]
+4. Usuário responde as perguntas optativas que desejar.
+5. Usuário envia suas respostas.
+
+<br />
+
+  **Fluxo  de Exceção FE01:** Usuário não respode todas as perguntas obrigatórias.
+      1. Usuário recebe uma mensagem informando do ocorrido se repete o passo 2 do Fluxo principal.
+
+<br />
