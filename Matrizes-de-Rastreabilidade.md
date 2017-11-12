@@ -8,6 +8,8 @@
 | 10/11/2017 | 1.5    | Adicionando coluna "implementação" na Forward-from de requisitos de usuário | Victor Moura |
 <br />
 
+# Requisitos Funcionais
+
 ### Forward-from
 ##### Requisitos de Usuário
 
@@ -37,7 +39,6 @@
 
 | Requisito | Cenário | Caso de Uso | _Epic_ | _User Story_ | Implementação |
 |---------- | ------- | ----------- | ------ | ------------ | ------------- |
-|Os servidores para download dos jogos devem suportar uma grande quantidade de dados|-|-|-|-|-|
 |O sistema deve possuir plataforma para pesquisa e análise estatística do hardware de seus usuários|-|-|-|-|-|
 |O sistema deve permitir que os jogadores utilizem seus produtos sem que estejam conectados à internet|[Jogar um jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#jogar-um-jogo)|[UC03 - Jogar jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc03---jogar-jogo)|[Como um usuário, eu desejo jogar jogos para meu entretenimento](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-usu%C3%A1rio-eu-desejo-jogar-jogos-para-meu-entretenimento)|[Eu, como jogador, desejo iniciar um jogo da minha biblioteca](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-usu%C3%A1rio-eu-desejo-jogar-jogos-para-meu-entretenimento)|[Opção para iniciar o jogo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-11-10%2014-19-41.png?raw=true)|
 |O sistema deve fornecer sistema anti-trapaça|[Submeter jogo à Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Cenários#submeter-jogo-%C3%A0-steam)|[UC12 - Submeter jogo](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificações-de-Caso-de-Uso#uc12---submeter-jogo)|[Como um desenvolvedor, desejo integrar meu jogo com os serviços Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-desenvolvedor-desejo-integrar-meu-jogo-com-os-servi%C3%A7os-steam)|[Eu, como desenvolvedor, desejo vincular meu jogo aos serviços Steam para tornar meu jogo compatível com a Steam](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Backlog-do-Produto#--como-um-desenvolvedor-desejo-integrar-meu-jogo-com-os-servi%C3%A7os-steam)|[Instruções de ativação do VAC usando a SDK da Steam](https://support.steampowered.com/kb_article.php?ref=6911-PLXV-6818)|
@@ -76,3 +77,11 @@
 |O sistema deve permitir que os jogadores utilizem seus produtos sem que estejam conectados à internet|[Informações oficiais sobre o Modo Offline](https://support.steampowered.com/kb_article.php?ref=3160-AGCB-2555)|Obsevação participativa|Experiência de usuário|
 |O sistema deve fornecer sistema anti-trapaça|[Informações oficiais sobre o VAC (Valve Anti Cheat)](https://support.steampowered.com/kb_article.php?ref=7849-Radz-6869)|Observação participativa e introspecção|Experiência de usuário|
 |O sistema deve fornecer mecanismo adicional de segurança para seus usuários|[Página oficial informando sobre o sistema de segurança adicional implementado na Steam](https://support.steampowered.com/kb_article.php?ref=4020-ALZM-5519)|Observação participativa e introspecção|Segurança|
+
+# Requisitos Não-Funcionais
+### Forward-from
+
+| Requisito | Especificação Suplementar | _iStar_ | _NFR_ | Implementação |
+|---------- | ------- | ----------- | ------ |-----------|
+|Os servidores para download dos jogos devem suportar uma grande quantidade de dados| [Desenpenho](/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Especificação-Suplementar#4-desempenho)|-|-|-|
+|           |         |             |        |           |
