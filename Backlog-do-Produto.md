@@ -166,15 +166,15 @@ Product Owners: Arthur Assis, Lucas Malta, Romeu Carvalho, Victor Moura e Vitor 
 ## Features
 |  ID  | Descrição | User stories relacionadas | 
 | ---- | --------- | ------------------------- |
-| FT01 | Lista de desejos | US01, US02, US03   |
-| FT02 | Instalador de jogos Steam | US04, US05  |  
-| FT03 | Iniciador de jogos Steam | US06 |
-| FT04 | Lista de amigos | US07, US08, US09, US10  |  
-| FT05 | Loja Steam | US11, US12, US13, US14, US18, US19  | 
-| FT06 | Reembolso Steam | US16 |
-| FT07 | Ativação por chave externa | US17 | 
-| FT08 | Criação de contas Steam | US20 | 
-| FT09 | Login Steam | US21 |
-| FT10 | Compartilhamento de biblioteca Steam | US22 | 
-| FT11 | Steam Direct | US23, US24 |
-| FT12 | Página do jogo | US25, US26, US27 | 
+| FT01 | [Lista de desejos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/lista_de_desejos.png?raw=true) | US01, US02, US03   |
+| FT02 | [Instalador de jogos Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/instalar_jogo.png?raw=true) | US04, US05  |  
+| FT03 | [Iniciador de jogos Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/iniciador_de_jogos.png?raw=true) | US06 |
+| FT04 | [Lista de amigos](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/lista_de_amigos.png?raw=true) | US07, US08, US09, US10  |  
+| FT05 | [Loja Steam](https://raw.githubusercontent.com/RomeuCarvalhoAntunes/Requisitos-2017-2/master/Features/loja_steam.png) | US11, US12, US13, US14, US18, US19  | 
+| FT06 | [Reembolso Steam](http://store.steampowered.com/steam_refunds/?l=brazilian) | US16 |
+| FT07 | [Ativação por chave externa](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/chave_de_jogo.png?raw=true) | US17 | 
+| FT08 | [Criação de contas Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/criar_conta.png?raw=true) | US20 | 
+| FT09 | [Login Steam](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/login.png?raw=true) | US21 |
+| FT10 | [Compartilhamento de biblioteca Steam](http://store.steampowered.com/promotion/familysharing?l=brazilian) | US22 | 
+| FT11 | [Steam Direct](https://partner.steamgames.com/steamdirect) | US23, US24 |
+| FT12 | [Página do jogo](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Features/pagina_de_jogo.png?raw=true) | US25, US26, US27 | 
