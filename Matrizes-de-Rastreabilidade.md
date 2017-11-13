@@ -9,10 +9,15 @@
 | 12/11/2017 | 1.6 | Criando a matriz de requisitos não-funcionais | Arthur Assis |
 | 12/11/2017 | 1.7 | Completando tabela (Autenticação em 2 Fatores ) | Romeu Antunes| 
 | 12/11/2017 | 1.8 | Completando tabela (pesquisa de análise de hardware ) | Arthur Assis |
+| 13/11/2017 | 2.0 | Inserindo Link versão inicial da matriz | Romeu Antunes | 
 <br />
 
 ---
 
+## Versão Anterior
+[Primeira Versão](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/wiki/Matrizes-de-Rastreabilidade/e708db5232f3fc00b54a05ebcdd828815ac643cd)
+
+---
 # Requisitos Funcionais
 
 ### Forward-from
