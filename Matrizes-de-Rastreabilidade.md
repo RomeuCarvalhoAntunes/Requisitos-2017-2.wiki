@@ -60,7 +60,7 @@
 
 | Requisito | Documento fonte | Técnica de Elicitação | Contexto |
 |---------- | --------------- | --------------------- | -------- |
-|O sistema deve fornecer registro de conta para os usuários e, através dessa conta, permitir a compra de jogos|[Campos de criação de conta](https://raw.githubusercontent.com/RomeuCarvalhoAntunes/Requisitos-2017-2/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-53-45.png)|Obeservação participativa|Criação de conta Steam|
+|O sistema deve fornecer registro de conta para os usuários e, através dessa conta, permitir a compra de jogos|[Campos de criação de conta](https://raw.githubusercontent.com/RomeuCarvalhoAntunes/Requisitos-2017-2/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-53-45.png)|Observação participativa|Criação de conta Steam|
 |O sistema deve oferecer possibilidade de pagamento online|[Formas de pagamento oferecidas](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Printscreens/Captura%20de%20tela%20de%202017-09-04%2010-57-02.png?raw=true)|Observação participativa|Compra de produto|
 |O sistema deve permitir que usuários enviem presentes para outros usuários|[Artigo oficial da Steam informando sobre o envio de presentes](https://support.steampowered.com/kb_article.php?ref=6262-QXCN-0755)|Introspecção|Compra de produto|
 |O sistema deve fornecer, periodicamente, acesso gratuito e limitado a jogos pagos|[Artigos oficiais da Steam informando sobre o acesso gratuito a jogos pagos](http://store.steampowered.com/news/search/?term=free+weekend)|Introspecção|Compra de produto|
