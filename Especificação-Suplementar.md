@@ -63,7 +63,7 @@ Este documento contém uma breve introdução ao software Steam, levantando algu
 </p>
 
 #### 1.4 Definições, Acrônimos e Abreviações
-* <p align="justify">FURPS+ - Acrônimo para Funcionalidade, Usabilidade, _Reliability_ (Confiabilidade), Performance e Suportabilidade, o “+” do acrônimo engloba outros requisitos não-funcionais.
+* <p align="justify">FURPS+ - Acrônimo para Funcionalidade, Usabilidade, Reliability (Confiabilidade), Performance e Suportabilidade, o “+” do acrônimo engloba outros requisitos não-funcionais.
 
 
  
