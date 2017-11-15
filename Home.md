@@ -4,6 +4,8 @@
 GitHub criado com o intuito de garantir o versionamento dos artefatos
 que forem solicitados pelos professores, na matéria de Engenharia de 
 Requisitos da Universidade de Brasília (UnB) 2017.2.
+
+Um breve resumo dos trabalhos foi apresentado na disciplina. A [apresentação](https://github.com/RomeuCarvalhoAntunes/Requisitos-2017-2/blob/master/Requisitos%20-%20Semin%C3%A1rio%20Steam.pdf) está disponível no repositório.
 </p>
 
 ## Equipe de Requisitos.
